@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T07:00:00-03:00",
-  "edition": "28 de novembro de 2026",
-  "summary": "Sem mudança relevante da Meta em anúncios desde a edição de 27/11: as buscas desta semana não acharam nada novo que mexa em entrega, custo, rastreamento ou cobrança. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente (desde 12/11) segue ligada por padrão. No fim de semana pós-Black Friday, evite mudanças grandes nas campanhas, acompanhe frequência e custo por resultado e compare as compras do pixel com as vendas reais antes de cortar ou escalar.",
+  "updatedAt": "2026-11-30T07:00:00-03:00",
+  "edition": "30 de novembro de 2026",
+  "summary": "Semana sem mudança grande da Meta em anúncios: o único item novo é um relato de que anúncios de catálogo ganharam uma opção para otimizar só pelas vendas dos produtos escolhidos, de impacto baixo. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente (desde 12/11) segue ligada por padrão. Depois da Black Friday, compare as compras do pixel com as vendas reais antes de cortar ou escalar campanhas e reduza o orçamento aos poucos para não reiniciar o aprendizado.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -15,20 +15,19 @@
   },
   "watch": [
     {
-      "date": "2026-11-27",
-      "title": "Black Friday",
-      "text": "Revise antes as melhorias automáticas do Advantage+ criativo e a navegação de produtos. Escalar com uma edição automática indesejada no ar multiplica o problema.",
-      "sources": [
-        1,
-        2
-      ]
-    },
-    {
       "date": "2027-02-02",
       "title": "Expansão para outros aparelhos vale em todas as versões da API (data aproximada)",
       "text": "Cerca de 90 dias após a v27.0, conjuntos de vendas novos criados por qualquer versão da API passam a expandir para outros celulares se o campo de aparelho não for informado. A Meta fala em fevereiro de 2027; a data exata é cálculo do PPC Land.",
       "sources": [
         40
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "title": "Agências e ferramentas de compra de mídia devem abrir gasto e taxas ao anunciante que pedir",
+      "text": "Entra em vigor a regra 10.6.a da política de desenvolvedores da Meta: quem compra anúncios da Meta para terceiros por meio de soluções de compra de mídia precisa, se o anunciante pedir, informar quanto foi gasto na Meta, a estrutura de taxas e as configurações das campanhas. Anunciada em abril de 2026. Deixe relatórios de investimento por cliente prontos.",
+      "sources": [
+        66
       ]
     },
     {
@@ -41,6 +40,25 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-11-04-otimizacao-produtos-promovidos",
+      "date": "2026-11-04",
+      "firstSeen": "2026-11-30",
+      "title": "Relato: anúncios de catálogo ganham opção de otimizar só pelas vendas do conjunto de produtos",
+      "category": "anuncios",
+      "impact": "baixo",
+      "status": "em-teste",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Um especialista mostrou no Gerenciador a chave 'Promoted Products Optimisation', que faz o anúncio de catálogo aprender só com as conversões dos produtos escolhidos.",
+      "what": "Em anúncios de catálogo, o padrão continua sendo otimizar a entrega com as conversões do catálogo inteiro, mesmo que o anúncio mostre só um conjunto de produtos. A nova chave, vista por Bram Van der Hallen nas configurações do anúncio, faz a otimização usar apenas as conversões dos produtos do conjunto selecionado. Vem desligada. A Meta não anunciou a novidade nem disse quem tem acesso; a documentação oficial da API descreve uma 'otimização de produtos promovidos' em beta, com acesso limitado e liberada pelo representante da Meta.",
+      "effect": "Para lojas e varejo com catálogo, pode alinhar melhor o aprendizado a uma linha de produtos específica (ex.: uma marca ou categoria em promoção), mas com menos conversões para aprender, o que tende a deixar o aprendizado mais lento. Para os demais nichos, não muda nada.",
+      "action": "Em contas com anúncios de catálogo, confira nas configurações do anúncio se a chave aparece e em que estado está. Só ligue em teste A/B e em conjuntos de produtos com volume de vendas suficiente; se a opção não aparecer, não há nada a fazer.",
+      "sources": [
+        64,
+        65
+      ]
+    },
     {
       "id": "2026-11-21-conector-meta-ads-aws-quick",
       "date": "2026-11-21",
@@ -977,24 +995,6 @@
       ]
     },
     {
-      "id": "2026-02-19-views",
-      "date": "2026-02-19",
-      "firstSeen": "2026-10-29",
-      "title": "Métricas de alcance antigas foram trocadas por visualizações",
-      "category": "medicao",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Alcance de publicação e de página, impressões de vídeo e de stories e espectadores de 3 segundos saíram da API.",
-      "what": "Com a v25.0 a Meta padronizou os relatórios orgânicos em visualizações e retirou as métricas antigas de alcance e impressões de páginas e publicações em todas as versões da API.",
-      "effect": "Relatórios orgânicos de ferramentas antigas mudam de número. Métricas de anúncios do Gerenciador não foram retiradas.",
-      "action": "Ao comparar orgânico de antes e depois de 2026 nos relatórios dos clientes, explique a troca de métrica.",
-      "sources": [
-        13
-      ]
-    },
-    {
       "id": "2026-01-01-impostos-brasil",
       "date": "2026-01-01",
       "firstSeen": "2026-10-29",
@@ -1085,11 +1085,6 @@
       "id": 12,
       "title": "Canaltech: anunciar no Instagram e Facebook fica mais caro no Brasil",
       "url": "https://canaltech.com.br/apps/anunciar-no-instagram-e-facebook-ficara-mais-caro-no-brasil-entenda/"
-    },
-    {
-      "id": 13,
-      "title": "Mobile Marketing Reads: Meta troca métricas de alcance por visualizações",
-      "url": "https://mobilemarketingreads.com/?p=50224"
     },
     {
       "id": 14,
@@ -1200,21 +1195,6 @@
       "id": 35,
       "title": "AP (News4JAX) — Meta delays new business terms after outcry over potential web scraping of news sites",
       "url": "https://www.news4jax.com/business/2026/11/02/meta-delays-new-business-terms-after-outcry-over-potential-web-scraping-of-news-sites/"
-    },
-    {
-      "id": 36,
-      "title": "CME Media — Marketing Changes in November 2026: Meta and Google Ads",
-      "url": "https://cmemedia.com/digital-marketing-changes-november-2026/"
-    },
-    {
-      "id": 37,
-      "title": "AdManage — Meta Ads Updates 2026: November News & Rollout Status",
-      "url": "https://admanage.ai/blog/meta-ads-update"
-    },
-    {
-      "id": 38,
-      "title": "Meta for Developers — Graph API: versões",
-      "url": "https://developers.facebook.com/docs/graph-api/changelog/versions"
     },
     {
       "id": 39,
@@ -1340,6 +1320,21 @@
       "id": 63,
       "title": "Agile Brand Guide — Notícias de marketing e IA de 23/11/2026 (conector Meta Ads no AWS Quick)",
       "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-23-2026/"
+    },
+    {
+      "id": 64,
+      "title": "UAGeek: Meta Ads ganha a configuração Promoted Products Optimisation (PPO)",
+      "url": "https://en.uageek.media/news/meta-ads-promoted-products-optimisation-ppo/"
+    },
+    {
+      "id": 65,
+      "title": "Meta for Developers: otimização de produtos promovidos (beta)",
+      "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/product-set-optimization/promoted-products-optimization"
+    },
+    {
+      "id": 66,
+      "title": "PPC Land: Meta obriga divulgação do gasto em anúncios ao anunciante a partir de fevereiro de 2027",
+      "url": "https://ppc.land/meta-forces-ad-spend-disclosure-to-advertisers-starting-february-2027/"
     }
   ]
 }
