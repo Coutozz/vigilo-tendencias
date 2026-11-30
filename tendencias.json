@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T10:30:00-03:00",
-  "edition": "27 de novembro de 2026",
-  "summary": "Black Friday hoje: o que está rodando segue até segunda (30/11) e, a partir de 1/12, a mensagem troca de desconto para presente, prazo e retirada na loja. O Gerenciador agora mostra uma nota de diversidade criativa (baixa, média ou alta) e o resultado de cada imagem e vídeo: use isso para cortar cópias e manter de 3 a 5 conceitos realmente diferentes por conjunto. Nesta edição, ideias novas para academias (janeiro começa a ser vendido em dezembro) e para odontologia (depoimento em vídeo curto), além do anúncio feito com posts do próprio perfil.",
+  "updatedAt": "2026-11-30T10:30:00-03:00",
+  "edition": "30 de novembro de 2026",
+  "summary": "Hoje fecha a Black Friday: a partir de amanhã (1/12) o criativo muda de desconto para presente, prazo e \"retire hoje\", e a última reta do Natal pede urgência e conveniência. Vídeo vertical curto com texto na tela segue liderando, e agora também aparece na busca do Instagram. Nesta edição, ideias novas para restaurantes (prato do dia no horário certo) e imobiliárias (tour de 30 s), além de Natal de última hora, guia de presentes com criador local e versões do mesmo anúncio por idade e gênero.",
   "rules": [
     {
-      "title": "Até segunda não mexa; a partir de 1/12, mensagem de presente",
-      "text": "Os anúncios de Black Friday que estão dando venda ficam como estão até 30/11: criativo novo entra em conjunto novo, para não voltar ao aprendizado. De 1/12 em diante, troque desconto por presente, prazo real de entrega, retirada na loja e vale-presente. Em academia e clínica, dezembro é o mês de gravar e aprovar as peças de janeiro: a Stackmatix recomenda subir a campanha de academia entre 26 e 28/12, não no dia 1º.",
-      "source": 90
+      "title": "Amanhã a mensagem muda: de desconto para presente, prazo e conveniência",
+      "text": "A Black Friday termina hoje (30/11). Os anúncios que estão vendendo podem seguir no ar, mas o criativo de dezembro entra em conjunto novo a partir de 1/12, sem mexer no que já saiu do aprendizado. A Smartly divide o fim de ano em fases: depois da semana de promoções vem a de presentes e, na reta final do Natal, ganham urgência e conveniência (\"retire hoje\", \"entrega até dia 23\", vale-presente). Em academia e clínica, dezembro é o mês de gravar e aprovar as peças de janeiro: a Stackmatix recomenda subir a campanha de academia entre 26 e 28/12.",
+      "source": 101
     },
     {
       "title": "Olhe a nota de diversidade criativa de cada conjunto",
@@ -15,9 +15,9 @@
       "source": 93
     },
     {
-      "title": "Termos de IA da Meta adiados: confira a prévia mesmo assim",
-      "text": "A Meta pausou em 5/11 os novos termos que deixariam o anunciante \"único responsável\" pelo que a IA gerar; a data de 20/11 caiu e não há data nova, então seguem valendo os termos atuais. Ao mesmo tempo, a Meta liga mais coisas sozinha: desde 6/11 pode puxar descontos do seu site e de outros anúncios para dentro do anúncio (desligue em Commerce Manager > Merchandising de ofertas se o preço for diferente na loja), e desde 28/10 a navegação de produtos vem ligada. Abra a prévia de cada anúncio e desligue retoque visual, fundo gerado e oferta detectada em saúde, estética e anúncio com preço.",
-      "source": 87
+      "title": "Termos de IA e recursos automáticos: confira a prévia de cada anúncio",
+      "text": "O calendário dos termos de IA da Meta mudou mais de uma vez: a Segwise (atualizada em 25/11) registra que em 20/11 entraram em vigor os novos Termos de Anúncios de autoatendimento, que passam a incluir os termos de IA generativa para criativos. Na prática, trate o que a IA da Meta gerar como responsabilidade da conta. A Meta também liga recursos sozinha, como a navegação de produtos dentro do anúncio desde 28/10 (desligável por anúncio nas configurações de criativo Advantage+). Abra a prévia e desligue retoque visual, fundo gerado e oferta detectada em saúde, estética e anúncio com preço.",
+      "source": 102
     },
     {
       "title": "Texto na tela no primeiro segundo, gancho sem pergunta",
@@ -39,7 +39,7 @@
     {
       "name": "Vídeo vertical curto (até 15 s) ou explicado (30 a 60 s)",
       "trend": "up",
-      "note": "Na Black Friday de 2025, em dados da AppLovin, vídeos com menos de 16 s tiveram o maior ganho de ROAS (83%). Fora de data de oferta, o vídeo pode ser mais longo: entre 10.000 anúncios que escalaram em 2026 (Winning Hunter), a mediana foi de 27 s, 58% eram 9:16 e o vídeo superou a imagem em cerca de 3 para 1. Grave primeiro em 9:16, com legenda em todas as falas."
+      "note": "Na Black Friday de 2025, em dados da AppLovin, vídeos com menos de 16 s tiveram o maior ganho de ROAS (83%). Fora de data de oferta, o vídeo pode ser mais longo: entre 10.000 anúncios que escalaram em 2026 (Winning Hunter), a mediana foi de 27 s, 58% eram 9:16 e o vídeo superou a imagem em cerca de 3 para 1. Grave primeiro em 9:16, com legenda em todas as falas. Desde 6/10, a Meta está liberando aos poucos anúncios de vídeo também nos resultados de busca do Instagram (vídeo único e carrossel de vídeos)."
     },
     {
       "name": "UGC / cara de orgânico",
@@ -74,7 +74,7 @@
     {
       "name": "Imagem estática",
       "trend": "steady",
-      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro."
+      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem."
     }
   ],
   "niches": [
@@ -129,7 +129,7 @@
       "formatLabel": "Posts do perfil (orgânico como anúncio)",
       "duration": "—",
       "ratio": "4:5 e 9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Todos"
       ],
@@ -252,66 +252,6 @@
       ]
     },
     {
-      "id": "imovel-corretor-conta-a-historia",
-      "title": "Imobiliária: o corretor conta a história do imóvel, não só mostra os cômodos",
-      "format": "ugc",
-      "formatLabel": "Vídeo UGC (corretor)",
-      "duration": "30 a 60 s",
-      "ratio": "9:16",
-      "status": "em-alta",
-      "niches": [
-        "Imobiliárias"
-      ],
-      "why": "Corretores que gravam, editam e postam os próprios vídeos curtos estão vendendo pelo Instagram: em Porto Alegre, uma corretora relata ter vendido um apartamento que não ficou nem 24 horas no sistema, com a primeira visita no dia seguinte ao vídeo. Especialistas ouvidos pela reportagem recomendam contar uma história curta em vez de fazer só o tour. Numa apresentação da agência Rise, a incorporadora Melnick diz ter crescido 30% em indicadores de engajamento e lembrança de marca em 90 dias de conteúdo humanizado e UGC. Pessoa falando também é o que a Meta tem mostrado mais.",
-      "how": [
-        "Escolha um imóvel e UMA razão forte (vista, rua tranquila, perto da escola, parcela).",
-        "Grave o corretor na porta, falando para a câmera, e entre no imóvel contando para quem ele serve (\"casal com filho pequeno\", \"quem trabalha de casa\").",
-        "Mostre o detalhe que a foto não mostra: luz da tarde, barulho da rua, a vista da janela.",
-        "Feche com bairro, valor ou parcela na tela e \"me chama no WhatsApp para visitar\".",
-        "Crie um bordão próprio e repita em todos os vídeos: vira marca do corretor."
-      ],
-      "hooks": [
-        "\"E olha essa oportunidade: [bairro], [x] quartos, e eu vou te mostrar por que ele não vai durar.\"",
-        "\"Esse apartamento é para quem trabalha de casa. Vem ver o porquê.\"",
-        "\"O que a foto do anúncio não te mostra deste imóvel.\""
-      ],
-      "avoid": "Prometer valorização ou \"investimento garantido\". Mostrar morador, vizinho ou documento sem autorização. Vídeo longo sem razão para continuar assistindo: se a história acabou, corte. Vídeo raramente substitui a visita: o objetivo é marcar a visita, não vender pelo vídeo.",
-      "sources": [
-        62,
-        63
-      ]
-    },
-    {
-      "id": "pet-problema-solucao",
-      "title": "Pet shop: vídeo \"problema e solução\" com o pelo pela casa",
-      "format": "video",
-      "formatLabel": "Vídeo curto (problema e solução)",
-      "duration": "20 a 40 s",
-      "ratio": "9:16 e 4:5",
-      "status": "em-alta",
-      "niches": [
-        "Pet"
-      ],
-      "why": "Na Biblioteca de Anúncios, anúncios de produtos de tosa e escovação com gancho de problema e solução (\"cansado de pelo pela casa?\") estão no ar desde fevereiro de 2026, cerca de nove meses, segundo a listagem da Atria de 18/11. Em datas de oferta, esses mesmos anunciantes só trocaram a frase de abertura e mantiveram o vídeo. Para pet shop local, o problema do tutor (pelo no sofá, cheiro, nó no pelo) mostra o serviço sem depender de desconto, e a mediana de vida de anúncios de pet é de 30 dias: planeje uma versão nova por mês.",
-      "how": [
-        "Comece mostrando o problema que o tutor reconhece: pelo no sofá, na roupa preta, no rolo adesivo.",
-        "Corte para o pet no banho com remoção de subpelo ou escovação, em cenas rápidas.",
-        "Mostre o resultado: a escova cheia de pelo solto e o pet saindo leve.",
-        "Na tela, bairro, preço do banho com remoção de subpelo e se tem leva e traz.",
-        "No Natal, troque só a primeira frase (\"banho e tosa para chegar cheiroso na ceia\") e mantenha o resto."
-      ],
-      "hooks": [
-        "\"Pelo no sofá todo dia? Isso aqui resolve por semanas.\"",
-        "\"Olha quanto pelo saiu só desse banho.\"",
-        "\"Sabe aquele cheiro que volta dois dias depois do banho? Vem ver o que a gente faz diferente.\""
-      ],
-      "avoid": "Prometer tratamento de pele, queda de pelo ou alergia: isso é com o veterinário. Pet assustado ou contido de forma que pareça maus-tratos. Usar pet de cliente sem autorização do tutor.",
-      "sources": [
-        65,
-        51
-      ]
-    },
-    {
       "id": "restaurante-encomenda-fim-de-ano",
       "title": "Restaurante: encomendas de Natal e confraternização com prazo real",
       "format": "carrossel",
@@ -377,7 +317,7 @@
       "formatLabel": "Vídeo UGC (depoimento)",
       "duration": "até 15 s (versão longa até 30 s)",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Saúde e odontologia",
         "Estética"
@@ -401,41 +341,13 @@
       ]
     },
     {
-      "id": "odonto-primeira-consulta",
-      "title": "Clínica odontológica: \"como é a sua primeira consulta\" com a equipe de verdade",
-      "format": "video",
-      "formatLabel": "Vídeo curto (equipe e consultório)",
-      "duration": "15 a 30 s",
-      "ratio": "9:16 e 4:5",
-      "status": "em-alta",
-      "niches": [
-        "Saúde e odontologia"
-      ],
-      "why": "O que trava o agendamento é o receio de não saber o que vai acontecer. Vídeo da equipe e do consultório reais ganha da foto de banco de imagens, e mostrar o passo a passo da primeira visita responde ao medo sem falar do medo de quem assiste, o que a regra de atributos pessoais proíbe. Na Biblioteca de Anúncios, há clínicas de implante com o mesmo anúncio ativo desde novembro de 2025. Lead não é paciente: nos EUA, só 36,2% dos contatos vindos do Facebook viraram consulta marcada (Liine, 2024), então o vídeo precisa levar a um agendamento rápido.",
-      "how": [
-        "Grave a recepcionista e o dentista mostrando o caminho: chegada, conversa, avaliação, explicação do plano e do pagamento.",
-        "Use o consultório real, luz boa e legenda grande; nada de close clínico.",
-        "Primeira linha do texto: oferta e bairro (\"Avaliação em [bairro] esta semana\").",
-        "Leve para o WhatsApp ou formulário curto e responda em minutos, com horário já sugerido."
-      ],
-      "hooks": [
-        "\"Vou te mostrar exatamente o que acontece na sua primeira consulta aqui.\"",
-        "\"Aqui a gente explica tudo antes de começar, inclusive quanto custa.\"",
-        "\"Atendimento com calma, no seu tempo. Olha como funciona.\""
-      ],
-      "avoid": "\"Tem medo de dentista?\", \"Seus dentes te envergonham?\" e qualquer frase sobre a condição de quem assiste. Close de boca, sangue ou procedimento. Promessa absoluta como \"implante sem dor\". Mandar dado de saúde para a Meta (nome do tratamento no evento do pixel, lista de pacientes).",
-      "sources": [
-        42
-      ]
-    },
-    {
       "id": "academia-janeiro-sem-culpa",
       "title": "Academia em janeiro: aula experimental com data marcada, vendida desde dezembro (sem \"ano novo, corpo novo\")",
       "format": "video",
       "formatLabel": "Vídeo curto (professor + ambiente)",
       "duration": "15 a 30 s",
       "ratio": "9:16 e 4:5",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Academias"
       ],
@@ -456,37 +368,6 @@
       "sources": [
         90,
         92
-      ]
-    },
-    {
-      "id": "academia-professor-celular",
-      "title": "Academia: professor mostra o treino no celular (e já prepara janeiro)",
-      "format": "ugc",
-      "formatLabel": "Vídeo UGC (professor)",
-      "duration": "15 a 30 s",
-      "ratio": "9:16",
-      "status": "em-alta",
-      "niches": [
-        "Academias"
-      ],
-      "why": "Em fitness, vídeo simples do professor costuma vencer comercial caprichado: num levantamento da Web Tonic, conteúdo com o professor teve 1,7 vez o engajamento de conteúdo falado pela marca, e vídeo de demonstração de treino converteu 34% mais que conteúdo de estilo de vida (números de fornecedor, sem método publicado). No Reels do Instagram, a faixa citada de CTR foi de 1,1% a 2,3%, a mais alta entre os posicionamentos. Janeiro costuma ser a melhor janela do ano para academia (1 a 21/1, segundo a Stackmatix): grave em dezembro e deixe as peças aprovadas antes da virada. Num caso divulgado pela Meta, a rede GymNation teve 64% mais cadastros e custo por cadastro 39% menor com formulário instantâneo do que com formulário no site: aula experimental com horário marcado converte mais que semana grátis solta.",
-      "how": [
-        "Peça a 2 ou 3 professores para gravarem no celular, na vertical, um exercício ou uma parte da aula explicando para quem nunca treinou.",
-        "Texto na tela no primeiro segundo com o que a pessoa vai ver (\"Seu primeiro treino aqui, em 20 segundos\").",
-        "Mostre o ambiente de verdade: recepção, área de musculação, a turma da aula coletiva.",
-        "Feche com a oferta e o bairro (\"3 aulas grátis\", \"primeira aula com avaliação\") e leve para o formulário instantâneo com a pergunta \"Quando você quer começar?\"; responda em minutos já sugerindo dia e hora.",
-        "Grave em dezembro a versão \"comece em janeiro\" e deixe aprovada antes do Natal (veja a ideia de janeiro nesta edição)."
-      ],
-      "hooks": [
-        "\"Nunca treinou? Esse é o primeiro exercício que eu passo para todo aluno novo.\"",
-        "\"20 segundos para você ver como é uma aula de [modalidade] aqui em [bairro].\"",
-        "\"Janeiro começa aqui: primeira semana com acompanhamento do professor.\""
-      ],
-      "avoid": "Antes e depois de corpo, promessa de quilos ou de resultado garantido e frase que sugira que o corpo de quem assiste precisa ser consertado (\"Cansado da barriga?\"): fere a política de atributos pessoais e pode levar a conta a revisão. Close de barriga ou gordura. Perguntar peso, IMC, lesão ou remédio no formulário, ou mandar isso para o pixel.",
-      "sources": [
-        77,
-        78,
-        48
       ]
     },
     {
@@ -516,6 +397,131 @@
       "sources": [
         44,
         46
+      ]
+    },
+    {
+      "id": "restaurante-prato-do-dia-horario-certo",
+      "title": "Restaurante: prato do dia com preço, no ar no horário em que a fome bate",
+      "format": "video",
+      "formatLabel": "Vídeo curto (Reels)",
+      "duration": "10 a 15 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Restaurantes"
+      ],
+      "why": "Para restaurante e delivery, o criativo que mais funciona é simples: foto ou vídeo curto do prato com preço claro e pouco texto, levando direto para o link do delivery ou para o WhatsApp. A ValorFinal sugere concentrar a verba no almoço (anúncio a partir das 10h) e no jantar (18h às 22h), com mais peso no fim de semana, e acompanhar o custo por pedido. A Sovran recomenda a estrutura de 15 s: gancho de 1 a 3 s, prato de 5 a 10 s e chamada de 1 a 2 s.",
+      "how": [
+        "Grave o prato saindo da cozinha ou sendo montado, de perto, com o celular na vertical.",
+        "Coloque o nome do prato e o preço na tela já no primeiro segundo.",
+        "Feche com a chamada certa: \"Peça agora\" (delivery), \"Reserve\" (salão) ou \"Como chegar\" (balcão).",
+        "Programe o anúncio do almoço para começar perto das 10h e o do jantar para 18h às 22h; raio pequeno em volta da cozinha.",
+        "Faça uma versão por dia da semana e troque o prato, não a campanha."
+      ],
+      "hooks": [
+        "\"Almoço de hoje: [prato] por R$ [x], pronto em 20 minutos.\"",
+        "\"Olha o que sai da nossa cozinha às 11h.\"",
+        "\"Jantar resolvido em [bairro]: peça até as 22h.\""
+      ],
+      "avoid": "Foto de banco de imagens ou prato que não é o servido. Oferta que come a margem depois da taxa do aplicativo e do anúncio. Raio de entrega maior do que a cozinha atende.",
+      "sources": [
+        96,
+        97
+      ]
+    },
+    {
+      "id": "imovel-tour-30s-texto-na-tela",
+      "title": "Imobiliária: tour de 30 s com as informações-chave escritas nos 3 primeiros segundos",
+      "format": "video",
+      "formatLabel": "Vídeo tour",
+      "duration": "15 a 30 s (Reels) ou 30 a 60 s (feed)",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Imobiliárias"
+      ],
+      "why": "No levantamento da Benly com 1.672 anúncios de imobiliárias na Biblioteca de Anúncios (1º trimestre de 2026), vídeo era só 23% das peças, mas ficou no ar mais tempo: mediana de 16 dias contra 10 da imagem. Os ganchos de afirmação forte e de imagem curiosa foram os mais usados. A Stackmatix recomenda 15 a 30 s para Reels e 30 a 60 s no feed, com bairro, quartos e valor escritos na tela nos 3 primeiros segundos, e legenda sempre, porque a maioria assiste sem som.",
+      "how": [
+        "Abra com a melhor cena do imóvel (vista, sala com luz, varanda) e escreva bairro, quartos e valor ou parcela na tela.",
+        "Percorra os cômodos em sequência, sem cortes bruscos, 2 a 3 s por ambiente.",
+        "Corte duas versões: 15 a 30 s para Reels e Stories, 30 a 60 s para o feed.",
+        "Feche com \"agende sua visita\" e WhatsApp ou formulário de cadastro.",
+        "Se o corretor aparecer, deixe para o fim; a abertura é do imóvel."
+      ],
+      "hooks": [
+        "\"3 quartos com varanda em [bairro], parcela de R$ [x]. Vem ver por dentro.\"",
+        "\"A vista dessa sala vale o vídeo inteiro.\"",
+        "\"Esse imóvel em [bairro] não vai ficar muito tempo.\""
+      ],
+      "avoid": "Prometer valorização ou investimento garantido. Vídeo sem legenda. Mostrar morador, vizinho ou documento sem autorização. Verifique se a campanha se enquadra em categoria especial de anúncio (habitação) e respeite as restrições de público que ela impõe.",
+      "sources": [
+        98,
+        99,
+        100
+      ]
+    },
+    {
+      "id": "natal-ultima-hora-retire-hoje",
+      "title": "Natal de última hora: \"ainda dá tempo\" com data-limite e retirada no mesmo dia",
+      "format": "stories",
+      "formatLabel": "Stories / Reels curto",
+      "duration": "6 a 10 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Varejo e lojas",
+        "Pet",
+        "Restaurantes",
+        "Estética"
+      ],
+      "why": "Na reta final do Natal a mensagem que pesa é urgência e conveniência, não desconto: a Smartly descreve a sequência descoberta, valor, urgência e conveniência ao longo do fim de ano. Para negócio local isso é uma vantagem sobre o e-commerce: dá para prometer \"retire hoje\" e vale-presente na hora, quando a entrega pela internet já não chega a tempo.",
+      "how": [
+        "Grave 3 a 4 telas curtas: produto ou serviço na mão, a data-limite grande na tela, o balcão ou a vitrine, o endereço.",
+        "Suba a partir de 15/12 num conjunto novo, separado das peças de presente.",
+        "Atualize a data na tela conforme o prazo encurta (\"até dia 23\", \"hoje até as 18h\").",
+        "Em estética, salão e restaurante, ofereça vale-presente digital enviado pelo WhatsApp.",
+        "Use a chamada de mensagem e responda rápido: quem compra em cima da hora não espera."
+      ],
+      "hooks": [
+        "\"Esqueceu alguém? Retira hoje aqui em [bairro].\"",
+        "\"Vale-presente em 5 minutos pelo WhatsApp.\"",
+        "\"Pedidos até dia 23, a gente embrulha.\""
+      ],
+      "avoid": "Contagem regressiva falsa ou prazo que a loja não cumpre. Mudar a campanha que está vendendo em vez de só subir criativo novo. Em estética, vale-presente sem descrever o serviço incluído.",
+      "sources": [
+        101
+      ]
+    },
+    {
+      "id": "guia-presentes-criador-local",
+      "title": "Guia de presentes gravado por um criador da cidade, rodando como anúncio em parceria",
+      "format": "ugc",
+      "formatLabel": "Vídeo UGC com criador",
+      "duration": "20 a 40 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Varejo e lojas",
+        "Estética",
+        "Pet",
+        "Restaurantes"
+      ],
+      "why": "O guia de fim de ano da Meta para 2026, resumido pela House of Marketers, coloca o criador no centro das compras de presente: guias de presentes para a descoberta, avaliação do produto para a decisão e aviso de promoção para a compra. Segundo a Meta, 94% dos compradores buscam criadores para orientação de fim de ano e os anúncios em parceria tiveram CTR 50% maior que os anúncios comuns. Para negócio local, um microcriador do bairro resolve.",
+      "how": [
+        "Escolha um criador da cidade com público parecido com o cliente (não precisa ser grande).",
+        "Dê direção, não roteiro: \"3 presentes até R$ 100 da loja, um para cada tipo de pessoa\".",
+        "Ele grava na loja, pegando e usando os produtos, e posta no perfil dele.",
+        "Rode o post como anúncio em parceria (perfil dele + o da loja) num conjunto com outros conceitos.",
+        "Acompanhe o resultado por criador no relatório e repita com quem trouxe mais conversas."
+      ],
+      "hooks": [
+        "\"Vim na [loja] montar presentes até R$ 100 para três pessoas difíceis.\"",
+        "\"Se você não sabe o que dar para [mãe/sogra/amigo secreto], anota aí.\"",
+        "\"Presente que eu mesma compraria, e fica aqui em [bairro].\""
+      ],
+      "avoid": "Roteiro decorado que tira a cara de orgânico. Criador sem relação com a cidade. Esquecer o selo de parceria paga. Em estética, criador falando de resultado no corpo dele ou de quem assiste.",
+      "sources": [
+        103
       ]
     }
   ],
@@ -561,16 +567,6 @@
       "url": "https://prioritypixels.co.uk/insights/facebook-ads-for-b2b-what-works-in-2026/"
     },
     {
-      "id": 48,
-      "title": "Facebook Ads para academias: custos, ofertas e conformidade (AdsUploader, 19/10/2026)",
-      "url": "https://adsuploader.com/pt/blog/facebook-ads-for-gyms"
-    },
-    {
-      "id": 51,
-      "title": "Pets & Animals — Creative DNA Benchmarks Q1 2026 (Benly)",
-      "url": "https://benly.ai/benchmarks/pets-animals"
-    },
-    {
       "id": 58,
       "title": "How Medical Spa & Aesthetics Businesses Use Ad Creative in 2026 (Web Tonic, atualizado 9/10/2026)",
       "url": "https://www.webtonic.io/blog/medical-spa-ad-creative-statistics"
@@ -579,21 +575,6 @@
       "id": 61,
       "title": "Tráfego pago para clínica, estética e saúde (ValorFinal, atualizado 6/11/2026)",
       "url": "https://valorfinal.com.br/cursos/trafego-pago/estrategia-por-tipo-de-negocio/clinica-estetica-saude"
-    },
-    {
-      "id": 62,
-      "title": "Vídeos impulsionam compra de imóveis em Porto Alegre (Portas, atualizado 19/10/2026)",
-      "url": "https://portas.com.br/noticias/videos-impulsionam-compra-de-imoveis-em-porto-alegre/"
-    },
-    {
-      "id": 63,
-      "title": "Mercado imobiliário de alto padrão mira o TikTok para transformar atenção em venda (ABC da Comunicação, 11/9/2026)",
-      "url": "https://www.abcdacomunicacao.com.br/mercado-imobiliario-de-alto-padrao-mira-o-tiktok-para-transformar-atencao-em-venda/"
-    },
-    {
-      "id": 65,
-      "title": "Pet Grooming Ads on Meta: Examples & Ideas (Atria, consultado em 18/11/2026)",
-      "url": "https://tryatria.com/ads/meta/pet-grooming-ads"
     },
     {
       "id": 66,
@@ -614,16 +595,6 @@
       "id": 70,
       "title": "Black Friday Facebook Ads 2026: Q4 Meta Playbook (Segwise, 3/11/2026)",
       "url": "https://segwise.ai/blog/black-friday-facebook-ads-2026"
-    },
-    {
-      "id": 77,
-      "title": "Fitness Ad Creative Statistics: UGC, Video & Testing Benchmarks 2026 (Web Tonic, atualizado 9/10/2026)",
-      "url": "https://www.webtonic.io/blog/fitness-ad-creative-statistics"
-    },
-    {
-      "id": 78,
-      "title": "Facebook Ads for Gyms: Membership Campaign Structures (Stackmatix, 6/9/2026)",
-      "url": "https://www.stackmatix.com/blog/gym-facebook-ads-membership-campaigns"
     },
     {
       "id": 80,
@@ -649,11 +620,6 @@
       "id": 84,
       "title": "12 vehicle ad Dos and Don'ts (Phyron, atualizado 13/11/2026)",
       "url": "https://www.phyron.com/resources/twelve-vehicle-ad-dos-and-donts-you-need-to-know-before-your-next-campaign"
-    },
-    {
-      "id": 87,
-      "title": "Meta Ads Updates and News: November 2026 (AdsUploader, atualizado 25/11/2026)",
-      "url": "https://adsuploader.com/blog/meta-ads-updates"
     },
     {
       "id": 89,
@@ -684,6 +650,46 @@
       "id": 95,
       "title": "Meta Ads Now Show How Each Creative Performs (Fit Small Business)",
       "url": "https://fitsmallbusiness.com/sales-marketing/meta-ads-creative-performance-by-asset/"
+    },
+    {
+      "id": 96,
+      "title": "Restaurante e delivery: estratégia de tráfego pago (ValorFinal, atualizado 6/11/2026)",
+      "url": "https://valorfinal.com.br/cursos/trafego-pago/estrategia-por-tipo-de-negocio/restaurante-e-delivery"
+    },
+    {
+      "id": 97,
+      "title": "Restaurant Facebook Ads: A 2026 ROI Playbook (Sovran, atualizado 25/10/2026)",
+      "url": "https://sovran.ai/blog/restaurant-facebook-ads"
+    },
+    {
+      "id": 98,
+      "title": "Real Estate Video Tour Advertising (Stackmatix, 6/9/2026)",
+      "url": "https://stackmatix.com/blog/real-estate-video-tour-advertising"
+    },
+    {
+      "id": 99,
+      "title": "Real Estate — Creative DNA Benchmarks Q1 2026 (Benly)",
+      "url": "https://benly.ai/benchmarks/real-estate"
+    },
+    {
+      "id": 100,
+      "title": "Facebook Ads for Real Estate: Advanced 2026 Guide (Stape, atualizado 19/11/2026)",
+      "url": "https://stape.io/blog/real-estate-facebook-ads"
+    },
+    {
+      "id": 101,
+      "title": "2026 holiday advertising trends: 5 ways to adapt (Smartly, 4/9/2026)",
+      "url": "https://www.smartly.io/resources/2026-holiday-advertising-trends-5-ways-to-adapt"
+    },
+    {
+      "id": 102,
+      "title": "Meta Ads Updates 2026: What They Mean for Your Creative (Segwise, atualizado 25/11/2026)",
+      "url": "https://segwise.ai/blog/meta-ads-updates"
+    },
+    {
+      "id": 103,
+      "title": "Inside Meta's 2026 Holiday Guide (House of Marketers, atualizado 19/11/2026)",
+      "url": "https://houseofmarketers.com/meta-2026-holiday-marketing-guide/"
     }
   ]
 }
