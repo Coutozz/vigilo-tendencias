@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T07:00:00-03:00",
-  "edition": "30 de novembro de 2026",
-  "summary": "Semana sem mudança grande da Meta em anúncios: o único item novo é um relato de que anúncios de catálogo ganharam uma opção para otimizar só pelas vendas dos produtos escolhidos, de impacto baixo. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente (desde 12/11) segue ligada por padrão. Depois da Black Friday, compare as compras do pixel com as vendas reais antes de cortar ou escalar campanhas e reduza o orçamento aos poucos para não reiniciar o aprendizado.",
+  "updatedAt": "2026-12-01T07:00:00-03:00",
+  "edition": "1 de dezembro de 2026",
+  "summary": "Semana sem mudança grande da Meta em anúncios: o único item novo é a Atribuição personalizada no Gerenciador de Eventos, que deixa e-commerces com ferramenta de atribuição própria otimizar pelo próprio modelo — impacto baixo para negócios locais. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente segue ligada por padrão. Com a Black Friday encerrada, compare as compras do pixel com as vendas reais e reduza orçamentos aos poucos para não reiniciar o aprendizado antes das campanhas de Natal.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -40,6 +40,26 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-11-23-atribuicao-personalizada",
+      "date": "2026-11-23",
+      "firstSeen": "2026-12-01",
+      "title": "Gerenciador de Eventos ganha 'Fonte de atribuição personalizada' para otimizar pelo modelo de atribuição da própria empresa",
+      "category": "medicao",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Quem usa uma ferramenta de atribuição própria (Adobe, Northbeam, Rockerbox, Triple Whale) agora pode mandar esse crédito para a Meta e otimizar campanhas com ele.",
+      "what": "A Meta documentou a Atribuição personalizada: pela API de Conversões, o anunciante envia um evento 'AppendAttribution' que acrescenta ao evento original (ex.: Compra) o crédito dado pelo seu próprio modelo de atribuição. Para isso é preciso criar uma 'Fonte de atribuição personalizada' no Gerenciador de Eventos (conjunto de dados > Criar). Os eventos precisam chegar em até 48 horas após o evento original, e a Meta indica cerca de 14 dias de dados para o modelo aprender. Adobe, Northbeam, Rockerbox e Triple Whale podem enviar os dados pelo anunciante; a Triple Whale diz que o recurso está liberado para todos os anunciantes e que funciona melhor com pelo menos 15 conversões atribuídas pela Meta por dia.",
+      "effect": "Para a maioria dos negócios locais (restaurantes, clínicas, imobiliárias, academias) não muda nada: exige ferramenta de atribuição paga e volume alto de vendas. Para lojas virtuais maiores, permite que a entrega aprenda com o crédito que a loja realmente reconhece, e não só com o que o pixel atribui.",
+      "action": "Só considere em e-commerce que já usa uma dessas ferramentas de atribuição e tem volume diário de vendas. Nesse caso, teste em campanhas selecionadas contra a configuração atual antes de trocar tudo; nas demais contas, não há o que fazer.",
+      "sources": [
+        67,
+        68,
+        69
+      ]
+    },
     {
       "id": "2026-11-04-otimizacao-produtos-promovidos",
       "date": "2026-11-04",
@@ -88,11 +108,12 @@
       "region": "EUA",
       "confirmed": true,
       "summary": "A Meta colocou o agente de IA Muse dentro das mensagens do Instagram em alguns países; o Brasil ainda não está na lista.",
-      "what": "Desde 24/11 o Muse funciona no Direct do Instagram (iOS e Android) nos EUA, Canadá, México, Japão e Singapura. Ele transforma publicações salvas em planos e listas, encontra Reels salvos, responde perguntas sobre um post e resume conversas. Com permissão, ajuda a criar posts e Stories.",
+      "what": "Desde 24/11 o Muse funciona no Direct do Instagram (iOS e Android) nos EUA, Canadá, México, Japão e Singapura. Ele transforma publicações salvas em planos e listas, encontra Reels salvos, responde perguntas sobre um post e resume conversas. Com permissão, ajuda a criar posts e Stories. Em 24/11 o Muse também chegou ao Reino Unido, com 15 parceiros de lançamento; segundo a Meta, as conversas com o Muse não são compartilhadas com os sistemas de anúncios.",
       "effect": "Nada muda agora nas contas brasileiras. O movimento mostra que a Meta quer que o Muse ajude o usuário a decidir compras a partir do que ele salvou, o que tende a valorizar anúncios e posts que as pessoas salvam.",
       "action": "Não há o que fazer agora nas contas do Brasil. Vale acompanhar quando o Muse chegar aqui e, nos criativos, continuar estimulando o 'salvar' (cardápios, tabelas de preço, antes e depois, listas).",
       "sources": [
-        62
+        62,
+        70
       ]
     },
     {
@@ -1335,6 +1356,26 @@
       "id": 66,
       "title": "PPC Land: Meta obriga divulgação do gasto em anúncios ao anunciante a partir de fevereiro de 2027",
       "url": "https://ppc.land/meta-forces-ad-spend-disclosure-to-advertisers-starting-february-2027/"
+    },
+    {
+      "id": 67,
+      "title": "Meta for Developers: guia de integração do AppendAttribution (Atribuição personalizada)",
+      "url": "https://developers.facebook.com/documentation/ads-commerce/conversions-api/guides/append-attribution"
+    },
+    {
+      "id": 68,
+      "title": "Sweat Pants Agency: Meta Ads Updates (atualizado em 27/11/2026)",
+      "url": "https://sweatpantsagency.com/meta-ads-updates"
+    },
+    {
+      "id": 69,
+      "title": "Triple Whale: guia rápido da Atribuição personalizada da Meta (attribution passback)",
+      "url": "https://kb.triplewhale.com/en/articles/16302115-quick-start-guide-set-up-meta-custom-attribution-attribution-passback"
+    },
+    {
+      "id": 70,
+      "title": "PPC Land: Muse da Meta chega ao Reino Unido com 15 parceiros (01/12/2026)",
+      "url": "https://ppc.land/metas-muse-reaches-the-uk-with-15-partners-from-marks-spencer-to-easyjet/"
     }
   ]
 }
