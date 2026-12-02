@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T07:00:00-03:00",
-  "edition": "1 de dezembro de 2026",
-  "summary": "Semana sem mudança grande da Meta em anúncios: o único item novo é a Atribuição personalizada no Gerenciador de Eventos, que deixa e-commerces com ferramenta de atribuição própria otimizar pelo próprio modelo — impacto baixo para negócios locais. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente segue ligada por padrão. Com a Black Friday encerrada, compare as compras do pixel com as vendas reais e reduza orçamentos aos poucos para não reiniciar o aprendizado antes das campanhas de Natal.",
+  "updatedAt": "2026-12-02T07:00:00-03:00",
+  "edition": "2 de dezembro de 2026",
+  "summary": "Sem mudança grande da Meta em anúncios desde a última edição: o único item novo é a troca automática da Central de Contas pela “Conta Meta”, com login único — impacto baixo, mas vale checar a verificação em duas etapas de quem administra as contas. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente segue ligada por padrão. Para o Natal, evite mexer forte em orçamento e criativos ao mesmo tempo, para não reiniciar o aprendizado na reta final de vendas.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -40,6 +40,24 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-11-05-meta-account-login-unico",
+      "date": "2026-11-05",
+      "firstSeen": "2026-12-02",
+      "title": "Contas da Central de Contas viram “Conta Meta” com login único",
+      "category": "gerenciador",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "A Meta está convertendo aos poucos a Central de Contas em uma “Conta Meta”, com um só login e preferências de anúncios compartilhadas entre Facebook, Instagram e Threads.",
+      "what": "A Meta começou a avisar por e-mail (aviso de 5/11/2026) que a Central de Contas do usuário foi atualizada para uma “Conta Meta”: um login e uma senha para os apps, suporte a chaves de acesso (passkeys) e privacidade, segurança e preferências de anúncios num lugar só. A troca é automática, sem opção de recusar, dentro de uma liberação gradual anunciada em abril que dura cerca de um ano e só vale em alguns locais. Os perfis incluídos são os que já estavam na mesma Central de Contas e podem ser tirados ou colocados a qualquer momento.",
+      "effect": "Não muda entrega nem métricas das campanhas. No dia a dia, o perfil pessoal usado para entrar no Gerenciador de Anúncios pode passar a ter login unificado, e as preferências de anúncios que o público escolhe num app passam a valer para os outros perfis da mesma conta.",
+      "action": "Quando o aviso da Conta Meta chegar, confira quais perfis ficaram juntos e se a verificação em duas etapas continua ativa nos perfis que administram as contas de anúncio. Mantenha pelo menos dois administradores em cada portfólio empresarial para não perder acesso durante a troca.",
+      "sources": [
+        71
+      ]
+    },
     {
       "id": "2026-11-23-atribuicao-personalizada",
       "date": "2026-11-23",
@@ -1376,6 +1394,11 @@
       "id": 70,
       "title": "PPC Land: Muse da Meta chega ao Reino Unido com 15 parceiros (01/12/2026)",
       "url": "https://ppc.land/metas-muse-reaches-the-uk-with-15-partners-from-marks-spencer-to-easyjet/"
+    },
+    {
+      "id": 71,
+      "title": "PPC Land — Meta passa usuários para a Conta Meta sem opção de recusar",
+      "url": "https://ppc.land/meta-forces-users-onto-meta-accounts-with-no-opt-out-offered/"
     }
   ]
 }
