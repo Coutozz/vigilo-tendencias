@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T10:30:00-03:00",
-  "edition": "30 de novembro de 2026",
-  "summary": "Hoje fecha a Black Friday: a partir de amanhã (1/12) o criativo muda de desconto para presente, prazo e \"retire hoje\", e a última reta do Natal pede urgência e conveniência. Vídeo vertical curto com texto na tela segue liderando, e agora também aparece na busca do Instagram. Nesta edição, ideias novas para restaurantes (prato do dia no horário certo) e imobiliárias (tour de 30 s), além de Natal de última hora, guia de presentes com criador local e versões do mesmo anúncio por idade e gênero.",
+  "updatedAt": "2026-12-02T10:30:00-03:00",
+  "edition": "2 de dezembro de 2026",
+  "summary": "Dezembro começou: o criativo agora vende presente, prazo e \"retire hoje\", e é o mês de gravar as peças de janeiro de academias. Vídeo vertical curto com gente real segue liderando, mas o que mais pesa no Andromeda é variar de verdade (pessoa, gancho, formato), não multiplicar cores do mesmo anúncio. Nesta edição, ideias novas para pet shop (reação real do pet e banho e tosa passo a passo) e academias (um anúncio por perfil de aluno), e o Natal de última hora entrou na ideia de varejo.",
   "rules": [
     {
-      "title": "Amanhã a mensagem muda: de desconto para presente, prazo e conveniência",
-      "text": "A Black Friday termina hoje (30/11). Os anúncios que estão vendendo podem seguir no ar, mas o criativo de dezembro entra em conjunto novo a partir de 1/12, sem mexer no que já saiu do aprendizado. A Smartly divide o fim de ano em fases: depois da semana de promoções vem a de presentes e, na reta final do Natal, ganham urgência e conveniência (\"retire hoje\", \"entrega até dia 23\", vale-presente). Em academia e clínica, dezembro é o mês de gravar e aprovar as peças de janeiro: a Stackmatix recomenda subir a campanha de academia entre 26 e 28/12.",
+      "title": "Dezembro: presente, prazo e conveniência; janeiro se grava agora",
+      "text": "A semana de descontos acabou. Até o Natal, o que pesa é presente, prazo de entrega e conveniência (\"retire hoje\", vale-presente), e na reta final a urgência: a Smartly descreve essa sequência de descoberta, valor, urgência e conveniência no fim de ano. Suba as peças de dezembro em conjunto novo, sem mexer no que já está vendendo. Para academia e clínica, use as próximas duas semanas para gravar e aprovar os criativos de janeiro.",
       "source": 101
     },
     {
       "title": "Olhe a nota de diversidade criativa de cada conjunto",
-      "text": "O Gerenciador ganhou a coluna \"Diversidade criativa\" (Colunas > Personalizar colunas), com nota baixa, média ou alta, ainda em desenvolvimento. Ela mede quanto as imagens e vídeos se parecem: 20 anúncios com a mesma foto, a mesma abertura e a mesma pessoa falando contam como pequenas edições do mesmo criativo. Para subir a nota, troque o gancho, a pessoa, o estilo visual, o ângulo da mensagem ou a oferta, não só a cor ou o título. Mesmo contas com bastante variedade aparecem como \"baixa\" nos testes iniciais, então use a nota como alerta, não como meta.",
+      "text": "O Gerenciador ganhou a coluna \"Diversidade criativa\" (Colunas > Personalizar colunas), com nota baixa, média ou alta, ainda em desenvolvimento. Ela mede quanto as imagens e vídeos se parecem: 20 anúncios com a mesma foto, a mesma abertura e a mesma pessoa falando contam como pequenas edições do mesmo criativo. Para subir a nota, troque o gancho, a pessoa, o estilo visual, o ângulo da mensagem ou a oferta, não só a cor ou o título. Mesmo contas com bastante variedade aparecem como \"baixa\" nos testes iniciais, então use a nota como alerta, não como meta. Na prática, o que conta como criativo diferente é mudar pelo menos dois destes pontos: estilo do conteúdo, tema da mensagem, tipo de gancho, formato e a pessoa que aparece.",
       "source": 93
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "UGC / cara de orgânico",
       "trend": "up",
-      "note": "Dono, professor, vendedor ou cliente falando para a câmera, gravado no celular. No levantamento da Winning Hunter, 64% dos anúncios que escalaram tinham cara de UGC; o melhor padrão foi o híbrido: abre como UGC, mostra o produto bem filmado e fecha de novo com a pessoa. Em academias, vídeo do professor no celular costuma render mais que comercial produzido."
+      "note": "Dono, professor, vendedor ou cliente falando para a câmera, gravado no celular. No levantamento da Winning Hunter, 64% dos anúncios que escalaram tinham cara de UGC; o melhor padrão foi o híbrido: abre como UGC, mostra o produto bem filmado e fecha de novo com a pessoa. Em academias, vídeo do professor no celular costuma render mais que comercial produzido. Em academias, a Web Tonic reúne dados de que UGC de alunos reais tem CPC 20% a 40% menor que peça de estúdio."
     },
     {
       "name": "Vídeo com especialista, educativo ou de bastidor",
@@ -54,7 +54,7 @@
     {
       "name": "Imagem para vídeo e edição com IA da Meta",
       "trend": "up",
-      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Os novos termos de responsabilidade sobre IA foram pausados em 5/11, mas confira a prévia: em saúde, estética e anúncio com preço, desligue retoque, fundo gerado e oferta detectada automaticamente."
+      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Desde 20/11 os termos de IA generativa para criativos fazem parte dos Termos de anúncios de autoatendimento: o que a IA da Meta gerar é responsabilidade da conta. Confira a prévia: em saúde, estética e anúncio com preço, desligue retoque, fundo gerado e oferta detectada automaticamente."
     },
     {
       "name": "Anúncio com criador ou com posts do próprio perfil",
@@ -74,7 +74,7 @@
     {
       "name": "Imagem estática",
       "trend": "steady",
-      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem."
+      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5."
     }
   ],
   "niches": [
@@ -123,37 +123,8 @@
       ]
     },
     {
-      "id": "posts-do-perfil-como-anuncio",
-      "title": "Anuncie o que já deu certo no perfil: até 5 posts orgânicos num anúncio só",
-      "format": "carrossel",
-      "formatLabel": "Posts do perfil (orgânico como anúncio)",
-      "duration": "—",
-      "ratio": "4:5 e 9:16",
-      "status": "em-alta",
-      "niches": [
-        "Todos"
-      ],
-      "why": "Em novembro, a Meta passou a aceitar até cinco posts orgânicos num mesmo anúncio. Post que já teve comentários e salvamentos no perfil traz prova social pronta e tem cara de conteúdo, não de propaganda, o que ajuda a variar o conjunto: os guias sobre diversidade criativa citam posts orgânicos da marca, depoimentos e anúncios com criador como tipos diferentes do vídeo de oferta.",
-      "how": [
-        "Liste os 5 posts com mais comentários e salvamentos dos últimos 90 dias (Reels, carrossel ou foto).",
-        "Escolha posts sem preço ou data vencida e com o serviço ou produto aparecendo bem.",
-        "Monte o anúncio com esses posts e um texto curto com a oferta e o bairro; chamada para o WhatsApp ou rota.",
-        "Rode como mais um conceito no conjunto, ao lado do vídeo de oferta, e compare no detalhamento por criativo depois de 7 dias."
-      ],
-      "hooks": [
-        "\"O post que mais deu o que falar aqui em [bairro].\"",
-        "\"Vocês pediram, a gente mostrou: [produto/serviço].\"",
-        "\"Mais de [número] comentários: é por isso que o pessoal volta.\""
-      ],
-      "avoid": "Post com promoção vencida, preço antigo ou música que não pode ser usada em anúncio. Em saúde e estética, post com antes e depois ou que fale da condição de quem assiste.",
-      "sources": [
-        89,
-        93
-      ]
-    },
-    {
       "id": "varejo-natal-presente-prazo",
-      "title": "Varejo no Natal: guia de presentes por faixa de preço, com prazo e retirada na loja",
+      "title": "Varejo no Natal: guia de presentes por faixa de preço e, a partir de 15/12, \"ainda dá tempo, retire hoje\"",
       "format": "carrossel",
       "formatLabel": "Carrossel ou Reels + WhatsApp",
       "duration": "—",
@@ -161,7 +132,9 @@
       "status": "em-alta",
       "niches": [
         "Varejo e lojas",
-        "Pet"
+        "Pet",
+        "Restaurantes",
+        "Estética"
       ],
       "why": "A partir de 1/12, quem compra presente quer resolver rápido: preço, prazo e onde pegar. A orientação para dezembro é falar de vale-presente, retirada na loja e prazos claros de entrega, e testar Reels contra imagem com ideias de presente e demonstração do produto. Segundo o guia de fim de ano da Meta para 2026, 1 em cada 3 compradores costuma comprar na loja física depois de ver o produto nas redes: para loja de bairro, dizer \"retire hoje\" pesa tanto quanto o desconto.",
       "how": [
@@ -169,17 +142,19 @@
         "Carrossel: 1º cartão com a faixa de preço e \"retire hoje na loja\" ou o prazo de entrega real; um cartão por produto com foto real e preço; último cartão com endereço e WhatsApp.",
         "Versão Reels: vendedor pegando os produtos na prateleira e mostrando na mão, com a faixa de preço na tela no primeiro segundo.",
         "Troque o criativo, não a campanha: suba a peça de Natal num conjunto novo da mesma campanha a partir de 1/12.",
-        "Perto do dia 20, troque o prazo de entrega por \"retire na loja até dia 24\" e lance o vale-presente."
+        "A partir de 15/12, suba em conjunto separado um Stories de 6 a 10 s com a data-limite grande na tela (\"pedidos até dia 23\", \"hoje até as 18h\") e o vale-presente enviado pelo WhatsApp (bom também para salão, estética e restaurante)."
       ],
       "hooks": [
         "\"Presente até R$ 100 que ninguém vai trocar: arrasta pro lado.\"",
         "\"Comprou hoje, retira hoje aqui em [bairro].\"",
-        "\"Ainda falta o presente de alguém? A gente embrulha e você leva na hora.\""
+        "\"Ainda falta o presente de alguém? A gente embrulha e você leva na hora.\"",
+        "\"Esqueceu alguém? Vale-presente em 5 minutos pelo WhatsApp.\""
       ],
-      "avoid": "Prazo de entrega que a loja não cumpre. Papai Noel de banco de imagens e arte cheia de texto. Usar a mesma peça de desconto da Black Friday em dezembro: o motivo de compra mudou.",
+      "avoid": "Prazo de entrega que a loja não cumpre ou contagem regressiva falsa. Papai Noel de banco de imagens e arte cheia de texto. Usar a mesma peça de desconto da Black Friday em dezembro: o motivo de compra mudou.",
       "sources": [
         80,
-        81
+        81,
+        101
       ]
     },
     {
@@ -351,7 +326,7 @@
       "niches": [
         "Academias"
       ],
-      "why": "Janeiro é a janela mais forte do ano para academia: a Stackmatix aponta o pico de procura entre 1 e 7/1 e recomenda subir a campanha entre 26 e 28/12, com verba de 2 a 3 vezes a de um mês normal, concentrada até dia 14. As ofertas que mais convertem nessa época são de entrada fácil (semana grátis, primeiro mês com desconto sem fidelidade, aula com o professor, traga um amigo); plano anual à vista é citado como o que não funciona. Em dezembro, o vale-presente de academia vende como presente de Natal e traz aluno novo (segundo a Zenoti, 25% de quem usa vale-presente é novo na academia; dado da própria fornecedora).",
+      "why": "Janeiro é a janela mais forte do ano para academia: a Stackmatix aponta o pico de procura entre 1 e 7/1 e recomenda subir a campanha entre 26 e 28/12, com verba de 2 a 3 vezes a de um mês normal, concentrada até dia 14. As ofertas que mais convertem nessa época são de entrada fácil (semana grátis, primeiro mês com desconto sem fidelidade, aula com o professor, traga um amigo); plano anual à vista é citado como o que não funciona. Em dezembro, o vale-presente de academia vende como presente de Natal e traz aluno novo (segundo a Zenoti, 25% de quem usa vale-presente é novo na academia; dado da própria fornecedora). Segundo a Web Tonic, em janeiro o CPC de academia sobe de 15% a 30%, mas é também o mês com a maior taxa de conversão do ano; e pedir cartão de crédito logo na oferta de teste derruba a conversão em 40% a 60%.",
       "how": [
         "Até 20/12: grave 2 ou 3 vídeos curtos com professores mostrando o ambiente real, a turma e o primeiro treino de quem está começando.",
         "Na tela, no primeiro segundo, a oferta e a data: \"Semana grátis a partir de 2/1\" ou \"Primeiro mês sem fidelidade\".",
@@ -364,10 +339,11 @@
         "\"Nunca treinou? A primeira aula é comigo, em [bairro].\"",
         "\"Presente de Natal que dura o ano: um mês de academia.\""
       ],
-      "avoid": "\"Ano novo, corpo novo\", \"chega de desculpas\" e qualquer frase que sugira que o corpo de quem assiste está errado: pode cair na política de imagem corporal e de atributos pessoais da Meta. Antes e depois de corpo, promessa de quilos e foto de barriga. Desconto anual à vista como oferta principal.",
+      "avoid": "\"Ano novo, corpo novo\", \"chega de desculpas\" e qualquer frase que sugira que o corpo de quem assiste está errado: pode cair na política de imagem corporal e de atributos pessoais da Meta. Antes e depois de corpo, promessa de quilos e foto de barriga. Desconto anual à vista como oferta principal. Pedir cartão para liberar a semana grátis.",
       "sources": [
         90,
-        92
+        92,
+        108
       ]
     },
     {
@@ -406,7 +382,7 @@
       "formatLabel": "Vídeo curto (Reels)",
       "duration": "10 a 15 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Restaurantes"
       ],
@@ -436,7 +412,7 @@
       "formatLabel": "Vídeo tour",
       "duration": "15 a 30 s (Reels) ou 30 a 60 s (feed)",
       "ratio": "9:16 e 4:5",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Imobiliárias"
       ],
@@ -461,67 +437,92 @@
       ]
     },
     {
-      "id": "natal-ultima-hora-retire-hoje",
-      "title": "Natal de última hora: \"ainda dá tempo\" com data-limite e retirada no mesmo dia",
-      "format": "stories",
-      "formatLabel": "Stories / Reels curto",
-      "duration": "6 a 10 s",
-      "ratio": "9:16",
+      "id": "pet-reacao-real",
+      "title": "O pet é o protagonista: reação real ao produto ou ao petisco, e só depois a prova",
+      "format": "video",
+      "formatLabel": "Vídeo curto / UGC do tutor",
+      "duration": "10 a 20 s",
+      "ratio": "9:16 e 4:5",
       "status": "novo",
       "niches": [
-        "Varejo e lojas",
         "Pet",
-        "Restaurantes",
-        "Estética"
+        "Varejo e lojas"
       ],
-      "why": "Na reta final do Natal a mensagem que pesa é urgência e conveniência, não desconto: a Smartly descreve a sequência descoberta, valor, urgência e conveniência ao longo do fim de ano. Para negócio local isso é uma vantagem sobre o e-commerce: dá para prometer \"retire hoje\" e vale-presente na hora, quando a entrega pela internet já não chega a tempo.",
+      "why": "Em pet, quem para a rolagem é o bicho, não a embalagem. A MHI Media (guia de 1/11/2026) recomenda o pet como herói do anúncio, com reações reais, como o cachorro indo até o pacote de petisco ou o gato relaxando na escova, e só depois a prova (ingrediente, garantia, explicação do vendedor). Esse tipo de anúncio também dura: num levantamento da ShortsIntel com anúncios dos EUA na Biblioteca de Anúncios, os de ração ficaram no ar mediana de 115 dias, entre as categorias mais duradouras.",
       "how": [
-        "Grave 3 a 4 telas curtas: produto ou serviço na mão, a data-limite grande na tela, o balcão ou a vitrine, o endereço.",
-        "Suba a partir de 15/12 num conjunto novo, separado das peças de presente.",
-        "Atualize a data na tela conforme o prazo encurta (\"até dia 23\", \"hoje até as 18h\").",
-        "Em estética, salão e restaurante, ofereça vale-presente digital enviado pelo WhatsApp.",
-        "Use a chamada de mensagem e responda rápido: quem compra em cima da hora não espera."
+        "Peça a 3 ou 4 clientes (ou à equipe, com os próprios pets) vídeos de celular do bicho recebendo o produto: petisco, brinquedo, cama, ração nova.",
+        "Use os 2 primeiros segundos só com a reação, sem logo; coloque o texto na tela com o produto e o preço.",
+        "Feche com o tutor ou o vendedor dizendo em uma frase por que escolheu o produto e onde comprar no bairro.",
+        "Rode cada pet como um anúncio diferente no mesmo conjunto e deixe ficar no ar o que continuar trazendo conversas."
       ],
       "hooks": [
-        "\"Esqueceu alguém? Retira hoje aqui em [bairro].\"",
-        "\"Vale-presente em 5 minutos pelo WhatsApp.\"",
-        "\"Pedidos até dia 23, a gente embrulha.\""
+        "\"Olha a cara do [nome do pet] quando ouviu o pacote.\"",
+        "\"Testamos o petisco novo com 3 cachorros da loja.\"",
+        "\"Seu gato também é exigente? Esse aqui ele comeu tudo.\""
       ],
-      "avoid": "Contagem regressiva falsa ou prazo que a loja não cumpre. Mudar a campanha que está vendendo em vez de só subir criativo novo. Em estética, vale-presente sem descrever o serviço incluído.",
+      "avoid": "Reação forçada ou animal assustado para render vídeo. Só a foto da embalagem. Prometer que ração ou suplemento trata ou cura doença; fale em \"ajuda\" ou \"contribui\" e só com base no fabricante.",
       "sources": [
-        101
+        107,
+        104
       ]
     },
     {
-      "id": "guia-presentes-criador-local",
-      "title": "Guia de presentes gravado por um criador da cidade, rodando como anúncio em parceria",
-      "format": "ugc",
-      "formatLabel": "Vídeo UGC com criador",
-      "duration": "20 a 40 s",
+      "id": "pet-banho-tosa-passo-a-passo",
+      "title": "Banho e tosa mostrado passo a passo: o tutor vê como o pet é tratado",
+      "format": "video",
+      "formatLabel": "Reels de bastidor / tutorial",
+      "duration": "20 a 30 s",
       "ratio": "9:16",
       "status": "novo",
       "niches": [
-        "Varejo e lojas",
-        "Estética",
-        "Pet",
-        "Restaurantes"
+        "Pet"
       ],
-      "why": "O guia de fim de ano da Meta para 2026, resumido pela House of Marketers, coloca o criador no centro das compras de presente: guias de presentes para a descoberta, avaliação do produto para a decisão e aviso de promoção para a compra. Segundo a Meta, 94% dos compradores buscam criadores para orientação de fim de ano e os anúncios em parceria tiveram CTR 50% maior que os anúncios comuns. Para negócio local, um microcriador do bairro resolve.",
+      "why": "O medo do tutor é como o pet será tratado longe dele. A MHI Media aponta o conteúdo em formato de tutorial, passo a passo, como o que funciona em tosa porque tranquiliza o dono ansioso. A Graphed lembra que vídeo curto segura mais a atenção que imagem parada em pet shop e recomenda trocar o criativo a cada 3 ou 4 semanas e não deixar a frequência passar de 3 a 4.",
       "how": [
-        "Escolha um criador da cidade com público parecido com o cliente (não precisa ser grande).",
-        "Dê direção, não roteiro: \"3 presentes até R$ 100 da loja, um para cada tipo de pessoa\".",
-        "Ele grava na loja, pegando e usando os produtos, e posta no perfil dele.",
-        "Rode o post como anúncio em parceria (perfil dele + o da loja) num conjunto com outros conceitos.",
-        "Acompanhe o resultado por criador no relatório e repita com quem trouxe mais conversas."
+        "Grave um atendimento real em 4 ou 5 cenas curtas: chegada, banho, secagem, tosa, entrega ao tutor.",
+        "Na tela, o que está sendo feito em cada etapa (\"água morna\", \"secador em temperatura baixa\") e o nome do profissional.",
+        "Termine com o pet pronto e o tutor buscando, e a chamada para agendar pelo WhatsApp com o bairro.",
+        "Grave um vídeo novo por mês com outro pet e outra raça para renovar o conjunto."
       ],
       "hooks": [
-        "\"Vim na [loja] montar presentes até R$ 100 para três pessoas difíceis.\"",
-        "\"Se você não sabe o que dar para [mãe/sogra/amigo secreto], anota aí.\"",
-        "\"Presente que eu mesma compraria, e fica aqui em [bairro].\""
+        "\"Do banho à entrega: é assim que o [nome do pet] passa a tarde aqui.\"",
+        "\"Primeira vez no banho e tosa? Mostra o passo a passo pra você.\"",
+        "\"Tosa higiênica em [bairro], com hora marcada.\""
       ],
-      "avoid": "Roteiro decorado que tira a cara de orgânico. Criador sem relação com a cidade. Esquecer o selo de parceria paga. Em estética, criador falando de resultado no corpo dele ou de quem assiste.",
+      "avoid": "Pet amarrado, assustado ou sendo contido de forma brusca em cena. Prometer resultado de pele ou pelo que dependa de veterinário. Usar sempre o mesmo vídeo: com frequência alta o custo sobe.",
       "sources": [
-        103
+        107,
+        106
+      ]
+    },
+    {
+      "id": "academia-um-anuncio-por-perfil",
+      "title": "Academia: um anúncio para cada perfil de aluno, com \"objetivo + mas\"",
+      "format": "imagem",
+      "formatLabel": "Imagem e vídeo curto (3 conceitos)",
+      "duration": "— ou até 15 s",
+      "ratio": "4:5 e 9:16",
+      "status": "novo",
+      "niches": [
+        "Academias"
+      ],
+      "why": "Depois do Andromeda, rodar o mesmo anúncio em três cores conta como um só criativo. A Two-Brain Business recomenda pensar em perfis de aluno (o pai sem energia, a mãe sem tempo, quem treina e não vê resultado) e montar a mensagem juntando objetivo e objeção. Ela cita três tipos de peça que funcionam: pessoas sorrindo para a câmera fora do treino e sem texto, um bloco de texto com uma pergunta direta, e foto com texto por cima. É o jeito simples de subir a nota de diversidade criativa antes de janeiro.",
+      "how": [
+        "Escolha 3 perfis reais de aluno da academia e escreva uma frase de \"objetivo + mas\" para cada.",
+        "Faça 3 peças diferentes: foto de alunos sorrindo no espaço (sem texto), arte só com a pergunta em letra grande, e vídeo curto do professor respondendo a objeção.",
+        "Use alunos e professores de verdade, com autorização de imagem; nada de banco de imagens.",
+        "Suba os 3 no mesmo conjunto com a mesma oferta de entrada (semana grátis, aula experimental) e compare no detalhamento por criativo.",
+        "Responda o contato em até 5 minutos e diga o preço quando perguntarem."
+      ],
+      "hooks": [
+        "\"Quer começar a treinar, mas não sabe por onde começar?\"",
+        "\"Pouco tempo entre trabalho e filhos? Treino de 40 minutos com horário marcado.\"",
+        "\"Treina sozinho há meses? Uma aula com professor muda o plano.\""
+      ],
+      "avoid": "Ganchos que falem do corpo ou da saúde de quem assiste (\"quer perder peso?\", \"fora de forma?\"): podem cair na política de atributos pessoais. Trocar só a cor ou o título e chamar de anúncio novo. Fugir do preço no atendimento.",
+      "sources": [
+        109,
+        105
       ]
     }
   ],
@@ -687,9 +688,34 @@
       "url": "https://segwise.ai/blog/meta-ads-updates"
     },
     {
-      "id": 103,
-      "title": "Inside Meta's 2026 Holiday Guide (House of Marketers, atualizado 19/11/2026)",
-      "url": "https://houseofmarketers.com/meta-2026-holiday-marketing-guide/"
+      "id": 104,
+      "title": "How Long Do Facebook Ads Run? Meta Ad Statistics 2026 (ShortsIntel, 1/11/2026)",
+      "url": "https://www.shortsintel.com/statistics/meta-ad-longevity"
+    },
+    {
+      "id": 105,
+      "title": "Meta's New Creative Diversity Score Is Live in Ads Manager (Common Thread Collective, 9/9/2026)",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/metas-new-creative-diversity-score-is-live-in-ads-manager-what-ecommerce-brands-must-act-on-now"
+    },
+    {
+      "id": 106,
+      "title": "Facebook Ads For Pet Stores: The Complete 2026 Strategy Guide (Graphed, 6/6/2026)",
+      "url": "https://graphed.com/blog/facebook-ads-for-pet-stores"
+    },
+    {
+      "id": 107,
+      "title": "Meta Ads for Pet Product Brands: Strategy and Creative (MHI Media, 1/11/2026)",
+      "url": "https://mhigrowthengine.com/blog/meta-ads-for-pet-product-brands/"
+    },
+    {
+      "id": 108,
+      "title": "Fitness Facebook Ads Statistics 2026 (Web Tonic, atualizado 9/10/2026)",
+      "url": "https://www.webtonic.io/blog/fitness-facebook-ads-statistics"
+    },
+    {
+      "id": 109,
+      "title": "The Gym Owner's Guide to Paid Ads in 2026 (Two-Brain Business, 27/5/2026)",
+      "url": "https://twobrainbusiness.com/paid-ads-guide/"
     }
   ]
 }
