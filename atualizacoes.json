@@ -1,8 +1,8 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-02T07:00:00-03:00",
-  "edition": "2 de dezembro de 2026",
-  "summary": "Sem mudança grande da Meta em anúncios desde a última edição: o único item novo é a troca automática da Central de Contas pela “Conta Meta”, com login único — impacto baixo, mas vale checar a verificação em duas etapas de quem administra as contas. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente segue ligada por padrão. Para o Natal, evite mexer forte em orçamento e criativos ao mesmo tempo, para não reiniciar o aprendizado na reta final de vendas.",
+  "version": 2,
+  "updatedAt": "2026-12-03T07:00:00-03:00",
+  "edition": "3 de dezembro de 2026",
+  "summary": "Semana calma na Meta para quem atende negócio local: o único item novo é a janela de 28 dias para otimizar campanhas de app no Android pelo valor das compras — impacto baixo, só interessa a quem anuncia aplicativo. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente segue ligada por padrão. Na reta do Natal, evite mexer forte em orçamento e criativos ao mesmo tempo para não reiniciar o aprendizado.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -33,13 +33,32 @@
     {
       "date": "2027-02-23",
       "title": "Graph API v25.0 é desligada",
-      "text": "Próximo desligamento depois da v24.0. Integrações devem migrar para a v26.0 até lá.",
+      "text": "Próximo desligamento depois da v24.0. Integrações devem migrar para a v26.0 ou mais nova até lá. Segundo relato de agência (não confirmado pela Meta), na mesma data deixam de funcionar os públicos semelhantes baseados em localização.",
       "sources": [
-        16
+        16,
+        73
       ]
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-02-janela-28-dias-compras-app",
+      "date": "2026-12-02",
+      "firstSeen": "2026-12-03",
+      "title": "Campanhas de app no Android podem otimizar pelo valor de compras em 28 dias, não só em 7",
+      "category": "algoritmo",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "A Meta criou uma janela de 28 dias na otimização por valor de compras dentro do app, ao lado da janela de 7 dias que já existia.",
+      "what": "Desde 2/12/2026, campanhas de promoção de app no Android que otimizam por valor de compras no app podem escolher a janela de 28 dias. No iPhone ainda está em teste, sem data. A Meta diz que, no teste dela, o ROAS em 28 dias ficou mais de 4,7% maior que com a janela de 7 dias; resultados não são garantidos.",
+      "effect": "Só afeta quem anuncia aplicativo com compras dentro do app. Para negócios locais que anunciam site, WhatsApp ou formulário, nada muda. Quem testar vai ver o resultado completo só quatro semanas depois de cada instalação.",
+      "action": "Se algum cliente anuncia app com compras dentro dele, teste a janela de 28 dias por pelo menos quatro semanas contra a de 7 dias. Compare pelo mesmo relatório de vendas e não tire conclusão antes do fim do período.",
+      "sources": [
+        72
+      ]
+    },
     {
       "id": "2026-11-05-meta-account-login-unico",
       "date": "2026-11-05",
@@ -1399,6 +1418,16 @@
       "id": 71,
       "title": "PPC Land — Meta passa usuários para a Conta Meta sem opção de recusar",
       "url": "https://ppc.land/meta-forces-users-onto-meta-accounts-with-no-opt-out-offered/"
+    },
+    {
+      "id": 72,
+      "title": "PPC Land — Meta lets Android app ads chase four weeks of in-app spending, not one",
+      "url": "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/"
+    },
+    {
+      "id": 73,
+      "title": "Invincible Digital — Mudanças nas plataformas de anúncios, novembro de 2026",
+      "url": "https://invincible-digital.com/pt/insights/mudancas-plataformas-anuncios-novembro-2026/"
     }
   ]
 }
