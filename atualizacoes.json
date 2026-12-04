@@ -1,8 +1,8 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-03T07:00:00-03:00",
-  "edition": "3 de dezembro de 2026",
-  "summary": "Semana calma na Meta para quem atende negócio local: o único item novo é a janela de 28 dias para otimizar campanhas de app no Android pelo valor das compras — impacto baixo, só interessa a quem anuncia aplicativo. Os novos Termos Comerciais seguem suspensos até 2027, a API continua na v27.0 e a medição de conversões no aparelho do cliente segue ligada por padrão. Na reta do Natal, evite mexer forte em orçamento e criativos ao mesmo tempo para não reiniciar o aprendizado.",
+  "version": 3,
+  "updatedAt": "2026-12-04T07:00:00-03:00",
+  "edition": "4 de dezembro de 2026",
+  "summary": "A novidade principal da semana: desde 2/12 o Facebook e o Instagram tiram das recomendações posts com foto, vídeo ou áudio realista feito por IA sem o rótulo de IA, e Páginas reincidentes podem perder alcance. Marque como IA os posts orgânicos dos clientes que usam pessoas ou cenas geradas por IA. Para lojas, confira a nova seção 'Destaque suas promoções' na criação de anúncios, que vem com cupons escolhidos pela Meta. Os novos Termos Comerciais seguem suspensos até 2027 e a API continua na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -41,6 +41,62 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-02-rotulo-ia-alcance",
+      "date": "2026-12-02",
+      "firstSeen": "2026-12-04",
+      "title": "Facebook e Instagram passam a cortar alcance de conteúdo realista feito com IA sem rótulo",
+      "category": "politicas",
+      "impact": "medio",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Posts com imagem, vídeo ou áudio realista gerado por IA que não forem marcados como IA saem das recomendações, e Páginas reincidentes podem ter o alcance limitado como um todo.",
+      "what": "Em 2/12/2026 a Meta anunciou que a regra de identificar conteúdo de IA agora vale também para fotos realistas, não só vídeo e áudio. Quando a Meta detectar IA num post sem rótulo, ele deixa de ser recomendado até o autor marcar ou pedir revisão; quem repete a falha pode ter restrição no perfil ou Página inteira. No Facebook, o rótulo 'Criador de IA' vira 'Página gerada por IA' (só para Páginas que mostram com frequência pessoas geradas por IA). O Instagram e o Edits passam a avisar antes de publicar quando o arquivo tem sinais de IA, e o Instagram ganhou o selo 'Capturado pela câmera'. Os comunicados falam de conteúdo orgânico e não mencionam anúncios nem posts impulsionados.",
+      "effect": "Clientes que postam fotos ou vídeos realistas gerados por IA (pessoas, ambientes, antes e depois) sem rótulo podem perder alcance orgânico, e isso também enfraquece os posts que depois viram anúncio ou impulsionamento. Usar IA só em fundo, cenário de produto ou texto não exige o rótulo da Página, segundo a Meta.",
+      "action": "Marque como IA todo post orgânico dos clientes com pessoa, ambiente ou cena realista criada por IA. Em clínicas, estética e imobiliárias, evite imagem de IA que pareça foto real de resultado ou imóvel, e fique de olho em avisos de alcance limitado nas Páginas.",
+      "sources": [
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "id": "2026-12-03-ue-anuncios-golpe-dsa",
+      "date": "2026-12-03",
+      "firstSeen": "2026-12-04",
+      "title": "União Europeia acusa a Meta, em caráter preliminar, de falhar no combate a anúncios golpistas",
+      "category": "politicas",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "União Europeia",
+      "confirmed": true,
+      "summary": "A Comissão Europeia diz que a Meta não avaliou direito o risco de anúncios golpistas e quer controle mais forte de quem está por trás dos anúncios; a Meta rejeita a conclusão.",
+      "what": "Em 3/12/2026 a Comissão Europeia concluiu, de forma preliminar, que a Meta descumpriu a Lei de Serviços Digitais (DSA) com anúncios golpistas no Facebook e Instagram: faltariam medidas para detectar contas falsas por trás dos anúncios e ferramentas boas de denúncia. Se confirmado, a multa pode chegar a 6% do faturamento global anual. A Meta disse à AP que rejeita a conclusão e que, no último ano, removeu 16 milhões de contas ligadas a golpes e 159 milhões de anúncios.",
+      "effect": "Nada muda hoje nas contas do Brasil. A pressão regulatória tende a deixar a Meta mais rígida com verificação de anunciante e revisão de anúncios, o que pode trazer mais pedidos de verificação e reprovações também fora da Europa.",
+      "action": "Só acompanhar. Mantenha a verificação de anunciante e os dados da empresa dos clientes em dia para não ser pego por um aperto na revisão.",
+      "sources": [
+        77
+      ]
+    },
+    {
+      "id": "2026-11-17-destaque-promocoes",
+      "date": "2026-11-17",
+      "firstSeen": "2026-12-04",
+      "title": "Relato: nova seção 'Destaque suas promoções' vem ligada com cupons escolhidos pela Meta",
+      "category": "anuncios",
+      "impact": "medio",
+      "status": "em-teste",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Anunciantes relatam uma seção de promoções na criação do anúncio que, por padrão, deixa a Meta escolher qual cupom ou oferta mostrar, sem opção de 'nenhuma promoção'.",
+      "what": "Segundo o AdsUploader, desde 17/11/2026 aparece, acima das melhorias de criativo Advantage+, a seção 'Destaque suas promoções' (Highlight your promotions). O padrão é 'promoções otimizadas': a Meta escolhe entre cupons criados na Meta, códigos do texto do anúncio, ofertas achadas no site e descontos sincronizados da Shopify, e não há opção de anúncio sem promoção nessa tela. A mesma seção traz ofertas de cadastro de e-mail para lojas Shopify e WooCommerce elegíveis; a Meta fala em 4,6 vezes mais cadastros de e-mail em 14 dias e 10% mais compras após o clique.",
+      "effect": "Lojas e varejo com catálogo ou site integrado podem ver anúncios mostrando um cupom ou oferta que o cliente não aprovou para aquela campanha, o que mexe em margem e pode gerar reclamação no atendimento.",
+      "action": "Ao criar anúncios de Vendas para lojas, confira a seção 'Destaque suas promoções' antes de publicar. Se o cliente não quer oferta automática, desmarque 'Ofertas detectadas' no Commerce Manager e revise a prévia do anúncio.",
+      "sources": [
+        27
+      ]
+    },
     {
       "id": "2026-12-02-janela-28-dias-compras-app",
       "date": "2026-12-02",
@@ -1428,6 +1484,26 @@
       "id": 73,
       "title": "Invincible Digital — Mudanças nas plataformas de anúncios, novembro de 2026",
       "url": "https://invincible-digital.com/pt/insights/mudancas-plataformas-anuncios-novembro-2026/"
+    },
+    {
+      "id": 74,
+      "title": "Social Media Today: Facebook amplia regras de identificação de conteúdo feito com IA",
+      "url": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/"
+    },
+    {
+      "id": 75,
+      "title": "Social Media Today: Instagram reforça a aplicação dos rótulos de conteúdo de IA",
+      "url": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/"
+    },
+    {
+      "id": 76,
+      "title": "Relevant Audience: Meta limita alcance de conteúdo de IA sem rótulo no Facebook e Instagram",
+      "url": "https://www.relevantaudience.com/meta/facebook-instagram-unlabelled-ai-content-recommendations/"
+    },
+    {
+      "id": 77,
+      "title": "AP (via WSLS): regulador da UE pede que a Meta reforme o combate a anúncios golpistas",
+      "url": "https://www.wsls.com/business/2026/12/03/eu-regulator-calls-on-meta-to-overhaul-how-it-handles-scam-ads-on-facebook-and-instagram/"
     }
   ]
 }
