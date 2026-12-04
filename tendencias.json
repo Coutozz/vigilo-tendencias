@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T10:30:00-03:00",
-  "edition": "2 de dezembro de 2026",
-  "summary": "Dezembro começou: o criativo agora vende presente, prazo e \"retire hoje\", e é o mês de gravar as peças de janeiro de academias. Vídeo vertical curto com gente real segue liderando, mas o que mais pesa no Andromeda é variar de verdade (pessoa, gancho, formato), não multiplicar cores do mesmo anúncio. Nesta edição, ideias novas para pet shop (reação real do pet e banho e tosa passo a passo) e academias (um anúncio por perfil de aluno), e o Natal de última hora entrou na ideia de varejo.",
+  "updatedAt": "2026-12-04T05:50:00-03:00",
+  "edition": "4 de dezembro de 2026",
+  "summary": "Faltam três semanas para o Natal: a peça certa agora fala de presente, prazo e lugar garantido, e quem atende saúde e academia já deveria estar gravando janeiro. Correção importante: os novos termos de IA da Meta foram suspensos e não entraram em vigor em 20/11, mas os recursos automáticos (promoções puxadas do site, retoques) continuam ativos, então confira a prévia de cada anúncio. Nesta edição, ideias novas para restaurantes (réveillon e 1º de janeiro com lugar pago antecipado) e clínicas odontológicas (tour da primeira consulta e anúncio de uma prova só, dentro do Código de Ética).",
   "rules": [
     {
-      "title": "Dezembro: presente, prazo e conveniência; janeiro se grava agora",
-      "text": "A semana de descontos acabou. Até o Natal, o que pesa é presente, prazo de entrega e conveniência (\"retire hoje\", vale-presente), e na reta final a urgência: a Smartly descreve essa sequência de descoberta, valor, urgência e conveniência no fim de ano. Suba as peças de dezembro em conjunto novo, sem mexer no que já está vendendo. Para academia e clínica, use as próximas duas semanas para gravar e aprovar os criativos de janeiro.",
+      "title": "Dezembro: presente, prazo e lugar garantido; janeiro se grava agora",
+      "text": "A semana de descontos acabou. Até o Natal, o que pesa é presente, prazo de entrega, conveniência (\"retire hoje\", vale-presente) e, para restaurantes, lugar garantido no Natal e no réveillon; na reta final, a urgência: a Smartly descreve essa sequência de descoberta, valor, urgência e conveniência no fim de ano. Suba as peças de dezembro em conjunto novo, sem mexer no que já está vendendo. Para academia e clínica, use esta semana e a próxima para gravar e aprovar os criativos de janeiro.",
       "source": 101
     },
     {
@@ -15,9 +15,9 @@
       "source": 93
     },
     {
-      "title": "Termos de IA e recursos automáticos: confira a prévia de cada anúncio",
-      "text": "O calendário dos termos de IA da Meta mudou mais de uma vez: a Segwise (atualizada em 25/11) registra que em 20/11 entraram em vigor os novos Termos de Anúncios de autoatendimento, que passam a incluir os termos de IA generativa para criativos. Na prática, trate o que a IA da Meta gerar como responsabilidade da conta. A Meta também liga recursos sozinha, como a navegação de produtos dentro do anúncio desde 28/10 (desligável por anúncio nas configurações de criativo Advantage+). Abra a prévia e desligue retoque visual, fundo gerado e oferta detectada em saúde, estética e anúncio com preço.",
-      "source": 102
+      "title": "Termos de IA suspensos, recursos automáticos ligados: confira a prévia",
+      "text": "Correção da edição anterior: os novos termos de anúncios da Meta, que incluíam os de IA generativa para criativos, não entraram em vigor em 20/11. A Meta pausou a mudança sem nova data e seguem valendo os termos atuais. Isso não desliga nada na conta: em novembro, as promoções automáticas chegaram a puxar cupons do site para anúncios mesmo com promoções desligadas no anúncio de origem (o ajuste fica no Commerce Manager, em Configurações > Offer Merchandising). Abra a prévia de cada anúncio e desligue retoque visual, fundo gerado e oferta detectada em saúde, estética e anúncio com preço.",
+      "source": 112
     },
     {
       "title": "Texto na tela no primeiro segundo, gancho sem pergunta",
@@ -49,12 +49,12 @@
     {
       "name": "Vídeo com especialista, educativo ou de bastidor",
       "trend": "up",
-      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel."
+      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe."
     },
     {
       "name": "Imagem para vídeo e edição com IA da Meta",
       "trend": "up",
-      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Desde 20/11 os termos de IA generativa para criativos fazem parte dos Termos de anúncios de autoatendimento: o que a IA da Meta gerar é responsabilidade da conta. Confira a prévia: em saúde, estética e anúncio com preço, desligue retoque, fundo gerado e oferta detectada automaticamente."
+      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Os novos termos de IA que entrariam em 20/11 foram suspensos e valem os atuais, mas o que a IA da Meta gerar vai ao ar com o nome da conta. Confira a prévia: em saúde, estética e anúncio com preço, desligue retoque, fundo gerado e oferta detectada automaticamente."
     },
     {
       "name": "Anúncio com criador ou com posts do próprio perfil",
@@ -158,42 +158,6 @@
       ]
     },
     {
-      "id": "oferta-permanente-sempre-no-ar",
-      "title": "Uma oferta permanente que roda o ano todo, fora das datas",
-      "format": "imagem",
-      "formatLabel": "Imagem ou vídeo curto + WhatsApp ou formulário",
-      "duration": "—",
-      "ratio": "4:5 e 9:16",
-      "status": "em-alta",
-      "niches": [
-        "Saúde e odontologia",
-        "Estética",
-        "Academias",
-        "Imobiliárias",
-        "Automotivo e financiamento",
-        "Indústria e B2B"
-      ],
-      "why": "Anúncio de promoção dura pouco: num levantamento da SociaVault com anunciantes do Reino Unido, a mediana de vida dos anúncios encerrados foi de 15 dias, 70% saíram do ar em até 30 dias e só 2,9% dos ativos passavam de 90 dias. Os que duram mais de um ano oferecem algo permanente: material grátis (858 dias), teste grátis (482 dias), cadastro. Na AdMakeAI, entre 949 marcas acompanhadas na Biblioteca de Anúncios, 116 têm um anúncio no ar há mais de um ano. Para negócio de serviço, isso é a avaliação, a aula experimental, a simulação de financiamento ou o orçamento, que continuam valendo depois do dia 30.",
-      "how": [
-        "Escolha uma oferta que vale o ano todo: avaliação, primeira aula, simulação de parcela, visita técnica ou orçamento em 24 h.",
-        "Arte simples com foto real do lugar ou da equipe, a oferta grande e o bairro ou a cidade.",
-        "Deixe numa campanha separada das ofertas de data (Natal, janeiro), com verba própria e sem data na arte.",
-        "Use WhatsApp ou formulário com 2 ou 3 perguntas e combine com a equipe responder rápido: quem é atendido em até 5 minutos tem muito mais chance de virar cliente.",
-        "Só troque a peça quando o custo por resultado subir de forma consistente, não por calendário."
-      ],
-      "hooks": [
-        "\"Avaliação gratuita em [bairro]. Agende pelo WhatsApp.\"",
-        "\"Simule sua parcela em 2 minutos, sem compromisso.\"",
-        "\"Orçamento em 24 horas para [produto ou serviço]. Mande a foto do que você precisa.\""
-      ],
-      "avoid": "Data, \"só hoje\" ou contagem regressiva na arte: mata a peça em uma semana. Em saúde e estética, pedir no formulário a condição da pessoa ou mandar isso para a Meta, e oferta que vire \"preço de banana\" de procedimento. Lead parado sem resposta.",
-      "sources": [
-        66,
-        67,
-        58
-      ]
-    },
-    {
       "id": "carro-financiamento-explica",
       "title": "Financiamento: o vendedor explica parcela, entrada e avaliação do usado em linguagem simples",
       "format": "video",
@@ -237,22 +201,25 @@
       "niches": [
         "Restaurantes"
       ],
-      "why": "A partir de dezembro, a orientação é trocar a mensagem de desconto por presente e prazo, e os custos de mídia seguem altos nos primeiros dias de dezembro. Para restaurante, isso é ceia, kit de festa, bolo e confraternização de empresa, com data-limite real de encomenda. Suba a peça em 1/12, num conjunto separado, e troque só a data-limite conforme as encomendas fecham.",
+      "why": "A partir de dezembro, a orientação é trocar a mensagem de desconto por presente e prazo, e os custos de mídia seguem altos nos primeiros dias de dezembro. Para restaurante, isso é ceia, kit de festa, bolo e confraternização de empresa, com data-limite real de encomenda. Suba a peça em 1/12, num conjunto separado, e troque só a data-limite conforme as encomendas fecham. Vale-presente do restaurante também entra: em pesquisa da National Restaurant Association citada pela SevenRooms, 77% dos adultos dos EUA preferem ganhar vale-presente do restaurante favorito.",
       "how": [
         "Monte o cardápio de fim de ano em 4 a 6 itens com foto real de cada um e o preço por pessoa ou por kit.",
         "Carrossel: 1º cartão com a oferta e o prazo (\"encomendas até 20/12\"), depois um cartão por item, último com o WhatsApp.",
         "Versão em vídeo: a cozinha montando a ceia ou a mesa posta, com o prazo escrito na tela.",
         "Para empresas, uma peça separada: \"confraternização para 10 a 50 pessoas\", com pacote fechado.",
+        "Para quem não vai cear em casa: peça curta de vale-presente do restaurante enviado pelo WhatsApp, até o dia 24.",
         "Leve tudo para o WhatsApp com mensagem pronta (\"Quero o cardápio de Natal\")."
       ],
       "hooks": [
         "\"Ceia de Natal pronta, para [x] pessoas, a partir de R$ [y]. Encomendas até [data].\"",
         "\"Confraternização da empresa sem dor de cabeça: a gente cuida de tudo.\"",
-        "\"Esse ano, a ceia sai da nossa cozinha. Veja o cardápio.\""
+        "\"Esse ano, a ceia sai da nossa cozinha. Veja o cardápio.\"",
+        "\"Não sabe o que dar? Um jantar aqui. Vale-presente em 5 minutos pelo WhatsApp.\""
       ],
       "avoid": "Prazo falso ou que muda toda hora. Foto de prato pronto de banco de imagens. Prometer entrega no dia 24 sem ter certeza da capacidade da cozinha.",
       "sources": [
-        70
+        70,
+        115
       ]
     },
     {
@@ -310,9 +277,10 @@
         "\"Fui atendida no horário e já saí sabendo quanto ia custar.\"",
         "\"A [nome da clínica] em [bairro] foi indicação da minha irmã. Agora eu indico.\""
       ],
-      "avoid": "Depoimento que fala da condição de quem assiste (\"se você também tem vergonha do sorriso\") ou que promete resultado. Close de boca, procedimento ou antes e depois sem checar as regras do conselho. Paciente sem autorização assinada. Mandar o tipo de tratamento para o pixel ou para listas de clientes.",
+      "avoid": "Depoimento que fala da condição de quem assiste (\"se você também tem vergonha do sorriso\") ou que promete resultado. Close de boca, procedimento ou antes e depois sem checar as regras do conselho. Paciente sem autorização assinada. Mandar o tipo de tratamento para o pixel ou para listas de clientes. O Código de Ética Odontológica considera infração anunciar preço, serviço ou consulta gratuita, forma de pagamento, desconto e vale-presente, e expor paciente identificável sem autorização; depoimento sobre o atendimento, sem números, é o caminho mais seguro.",
       "sources": [
-        91
+        91,
+        119
       ]
     },
     {
@@ -376,36 +344,6 @@
       ]
     },
     {
-      "id": "restaurante-prato-do-dia-horario-certo",
-      "title": "Restaurante: prato do dia com preço, no ar no horário em que a fome bate",
-      "format": "video",
-      "formatLabel": "Vídeo curto (Reels)",
-      "duration": "10 a 15 s",
-      "ratio": "9:16",
-      "status": "em-alta",
-      "niches": [
-        "Restaurantes"
-      ],
-      "why": "Para restaurante e delivery, o criativo que mais funciona é simples: foto ou vídeo curto do prato com preço claro e pouco texto, levando direto para o link do delivery ou para o WhatsApp. A ValorFinal sugere concentrar a verba no almoço (anúncio a partir das 10h) e no jantar (18h às 22h), com mais peso no fim de semana, e acompanhar o custo por pedido. A Sovran recomenda a estrutura de 15 s: gancho de 1 a 3 s, prato de 5 a 10 s e chamada de 1 a 2 s.",
-      "how": [
-        "Grave o prato saindo da cozinha ou sendo montado, de perto, com o celular na vertical.",
-        "Coloque o nome do prato e o preço na tela já no primeiro segundo.",
-        "Feche com a chamada certa: \"Peça agora\" (delivery), \"Reserve\" (salão) ou \"Como chegar\" (balcão).",
-        "Programe o anúncio do almoço para começar perto das 10h e o do jantar para 18h às 22h; raio pequeno em volta da cozinha.",
-        "Faça uma versão por dia da semana e troque o prato, não a campanha."
-      ],
-      "hooks": [
-        "\"Almoço de hoje: [prato] por R$ [x], pronto em 20 minutos.\"",
-        "\"Olha o que sai da nossa cozinha às 11h.\"",
-        "\"Jantar resolvido em [bairro]: peça até as 22h.\""
-      ],
-      "avoid": "Foto de banco de imagens ou prato que não é o servido. Oferta que come a margem depois da taxa do aplicativo e do anúncio. Raio de entrega maior do que a cozinha atende.",
-      "sources": [
-        96,
-        97
-      ]
-    },
-    {
       "id": "imovel-tour-30s-texto-na-tela",
       "title": "Imobiliária: tour de 30 s com as informações-chave escritas nos 3 primeiros segundos",
       "format": "video",
@@ -443,7 +381,7 @@
       "formatLabel": "Vídeo curto / UGC do tutor",
       "duration": "10 a 20 s",
       "ratio": "9:16 e 4:5",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Pet",
         "Varejo e lojas"
@@ -467,42 +405,13 @@
       ]
     },
     {
-      "id": "pet-banho-tosa-passo-a-passo",
-      "title": "Banho e tosa mostrado passo a passo: o tutor vê como o pet é tratado",
-      "format": "video",
-      "formatLabel": "Reels de bastidor / tutorial",
-      "duration": "20 a 30 s",
-      "ratio": "9:16",
-      "status": "novo",
-      "niches": [
-        "Pet"
-      ],
-      "why": "O medo do tutor é como o pet será tratado longe dele. A MHI Media aponta o conteúdo em formato de tutorial, passo a passo, como o que funciona em tosa porque tranquiliza o dono ansioso. A Graphed lembra que vídeo curto segura mais a atenção que imagem parada em pet shop e recomenda trocar o criativo a cada 3 ou 4 semanas e não deixar a frequência passar de 3 a 4.",
-      "how": [
-        "Grave um atendimento real em 4 ou 5 cenas curtas: chegada, banho, secagem, tosa, entrega ao tutor.",
-        "Na tela, o que está sendo feito em cada etapa (\"água morna\", \"secador em temperatura baixa\") e o nome do profissional.",
-        "Termine com o pet pronto e o tutor buscando, e a chamada para agendar pelo WhatsApp com o bairro.",
-        "Grave um vídeo novo por mês com outro pet e outra raça para renovar o conjunto."
-      ],
-      "hooks": [
-        "\"Do banho à entrega: é assim que o [nome do pet] passa a tarde aqui.\"",
-        "\"Primeira vez no banho e tosa? Mostra o passo a passo pra você.\"",
-        "\"Tosa higiênica em [bairro], com hora marcada.\""
-      ],
-      "avoid": "Pet amarrado, assustado ou sendo contido de forma brusca em cena. Prometer resultado de pele ou pelo que dependa de veterinário. Usar sempre o mesmo vídeo: com frequência alta o custo sobe.",
-      "sources": [
-        107,
-        106
-      ]
-    },
-    {
       "id": "academia-um-anuncio-por-perfil",
       "title": "Academia: um anúncio para cada perfil de aluno, com \"objetivo + mas\"",
       "format": "imagem",
       "formatLabel": "Imagem e vídeo curto (3 conceitos)",
       "duration": "— ou até 15 s",
       "ratio": "4:5 e 9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Academias"
       ],
@@ -512,6 +421,7 @@
         "Faça 3 peças diferentes: foto de alunos sorrindo no espaço (sem texto), arte só com a pergunta em letra grande, e vídeo curto do professor respondendo a objeção.",
         "Use alunos e professores de verdade, com autorização de imagem; nada de banco de imagens.",
         "Suba os 3 no mesmo conjunto com a mesma oferta de entrada (semana grátis, aula experimental) e compare no detalhamento por criativo.",
+        "Desde outubro, dá para indicar em cada criativo a faixa de idade e o gênero para os quais ele foi feito: marque cada perfil no próprio anúncio, sem criar um conjunto para cada um.",
         "Responda o contato em até 5 minutos e diga o preço quando perguntarem."
       ],
       "hooks": [
@@ -522,7 +432,100 @@
       "avoid": "Ganchos que falem do corpo ou da saúde de quem assiste (\"quer perder peso?\", \"fora de forma?\"): podem cair na política de atributos pessoais. Trocar só a cor ou o título e chamar de anúncio novo. Fugir do preço no atendimento.",
       "sources": [
         109,
-        105
+        105,
+        112
+      ]
+    },
+    {
+      "id": "restaurante-reveillon-lugar-garantido",
+      "title": "Restaurante: réveillon e 1º de janeiro com lugar pago antecipado",
+      "format": "video",
+      "formatLabel": "Vídeo curto + Stories",
+      "duration": "10 a 20 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Restaurantes"
+      ],
+      "why": "Depois da encomenda de Natal, a próxima venda do restaurante é a noite de 31 e o dia 1º. A SevenRooms recomenda vender data especial como lugar pago antecipadamente, com menu fechado e adicionais escolhidos na reserva: em dados dos EUA, 63% dos clientes pagariam mais por um menu de comemoração e reservas com adicional pago antes renderam 16% a mais por pessoa. A TouchBistro (atualizada em 24/11) lista o que costuma encher a casa: menu degustação, festa com tema, open de drinks com opção sem álcool e o almoço de 1º de janeiro com comida de conforto. Vídeo do salão arrumado mostra o que a pessoa está comprando melhor que arte com texto.",
+      "how": [
+        "Monte 1 pacote fechado (menu, horário, valor por pessoa) e 1 ou 2 adicionais para escolher na reserva (espumante, mesa com vista, drinks).",
+        "Grave 10 a 20 s do salão sendo decorado ou da mesa posta, com o pacote e o valor na tela no primeiro segundo.",
+        "Leve para o WhatsApp ou link de reserva com sinal via Pix: lugar garantido só com o sinal pago.",
+        "Faça uma peça separada para o almoço de 1º de janeiro (\"ressaca do réveillon\", comida de conforto) e outra para festas de empresa ou grupos que queiram fechar o espaço.",
+        "Nos últimos dias, Stories com o número real de mesas restantes, atualizado quando mudar."
+      ],
+      "hooks": [
+        "\"Réveillon sem lavar louça: menu completo e mesa garantida. Vagas para [x] mesas.\"",
+        "\"Olha como vai ficar o salão no dia 31.\"",
+        "\"1º de janeiro: a gente abre, você só aparece. Almoço de ressaca a partir das 12h.\"",
+        "\"Quer a mesa da janela na virada? Ela vai com o sinal.\""
+      ],
+      "avoid": "\"Últimas vagas\" que não são as últimas. Foto de salão de banco de imagens. Peça centrada em bebida alcoólica: siga a política de álcool da Meta (só para público adulto, sem incentivar consumo excessivo) e ofereça a opção sem álcool. Vender mais lugares do que a cozinha aguenta.",
+      "sources": [
+        115,
+        116
+      ]
+    },
+    {
+      "id": "odonto-primeira-consulta-passo-a-passo",
+      "title": "Clínica odontológica: \"veja como é a primeira consulta aqui\", do começo ao fim",
+      "format": "video",
+      "formatLabel": "Vídeo de bastidor (tour da consulta)",
+      "duration": "30 a 45 s, com corte de 15 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Saúde e odontologia"
+      ],
+      "why": "Numa análise da AdMakeAI com 167 anúncios de clínicas odontológicas dos EUA na Biblioteca de Anúncios (julho de 2026), um dos conceitos recorrentes foi mostrar a primeira visita minuto a minuto, em vez de falar do medo de quem assiste. A Graphed recomenda vídeo da equipe e do consultório, com fotos reais em vez de banco de imagens, para reduzir a ansiedade de quem nunca foi. No Brasil, o formato ainda tem a vantagem de não depender de preço, consulta grátis ou antes e depois, que o Código de Ética Odontológica restringe.",
+      "how": [
+        "Roteiro em 5 cenas: recepção, conversa com o dentista, exame explicado no monitor, plano de tratamento explicado com calma, próximo passo agendado.",
+        "Grave no celular com a equipe real; no papel de paciente, use alguém da equipe ou um paciente com autorização por escrito.",
+        "Texto na tela em cada cena (\"1. Você chega e é atendido no horário\").",
+        "Corte uma versão de 15 s com as cenas 1, 3 e 5 para Reels e Stories.",
+        "Feche com o bairro, o horário de atendimento e o convite para agendar a avaliação pelo WhatsApp."
+      ],
+      "hooks": [
+        "\"Veja como é a primeira consulta aqui na [clínica], do começo ao fim.\"",
+        "\"O que acontece nos primeiros 40 minutos da sua avaliação.\"",
+        "\"Aqui o dentista mostra na tela o que viu antes de falar em tratamento.\""
+      ],
+      "avoid": "Ganchos sobre a condição de quem assiste (\"tem medo de dentista?\", \"tem vergonha do sorriso?\"): podem cair na política de atributos pessoais. Cena de procedimento com sangue ou close de boca de paciente. Preço, \"avaliação grátis\", parcelamento ou desconto no anúncio: o Código de Ética Odontológica trata como infração.",
+      "sources": [
+        118,
+        117,
+        119
+      ]
+    },
+    {
+      "id": "odonto-uma-prova-so",
+      "title": "Clínica odontológica: uma prova só, grande, em vez de colagem de selos",
+      "format": "imagem",
+      "formatLabel": "Imagem estática",
+      "duration": "—",
+      "ratio": "4:5 e 1:1",
+      "status": "novo",
+      "niches": [
+        "Saúde e odontologia",
+        "Estética"
+      ],
+      "why": "A AdMakeAI recomenda rodar de 3 a 5 conceitos realmente diferentes (problema, prova ou oferta novos, não só outra cor de fundo) e, entre os padrões que viu na Biblioteca de Anúncios, destaca a peça com uma única prova ocupando a tela, no lugar de uma colagem de prêmios. Outro padrão: falar dos pacientes da clínica, não de quem assiste (o exemplo é \"metade dos nossos pacientes de alinhador tem mais de 40\"), o que também respeita a política de atributos pessoais da Meta. É uma imagem barata de fazer e conta como conceito novo na nota de diversidade.",
+      "how": [
+        "Escolha uma prova verdadeira e que dê para conferir: anos no bairro, número de avaliações no Google, atendimento à noite ou no sábado, um dado real da sua agenda.",
+        "Arte com essa frase em letra grande, foto real da equipe ou da fachada e o nome da clínica. Nada de selos, troféus ou \"o melhor\".",
+        "Faça 3 versões, cada uma com uma prova diferente, e suba no mesmo conjunto.",
+        "Antes de publicar, confira no Código de Ética Odontológica o que o anúncio pode e não pode dizer."
+      ],
+      "hooks": [
+        "\"Há [x] anos cuidando dos sorrisos de [bairro].\"",
+        "\"Metade dos nossos pacientes de alinhador começou depois dos 40.\" (só se for verdade na sua agenda)",
+        "\"Atendimento até as 20h, inclusive aos sábados.\""
+      ],
+      "avoid": "Superlativo sem prova (\"o melhor dentista da cidade\"). Frase sobre a condição de quem vê (\"dentes amarelados te incomodam?\"). Preço, desconto, forma de pagamento, consulta grátis ou vale-presente: o Código de Ética Odontológica considera infração. Antes e depois de paciente.",
+      "sources": [
+        118,
+        119
       ]
     }
   ],
@@ -716,6 +719,36 @@
       "id": 109,
       "title": "The Gym Owner's Guide to Paid Ads in 2026 (Two-Brain Business, 27/5/2026)",
       "url": "https://twobrainbusiness.com/paid-ads-guide/"
+    },
+    {
+      "id": 112,
+      "title": "Meta Ads Updates: Every Change That Matters (Sweat Pants Agency, atualizado 27/11/2026)",
+      "url": "https://sweatpantsagency.com/meta-ads-updates"
+    },
+    {
+      "id": 115,
+      "title": "The Restaurant's Guide to Christmas: Marketing & Promotion Ideas (SevenRooms, 4/9/2026)",
+      "url": "https://sevenrooms.com/blog/the-restaurants-guide-to-christmas-ideas-for-promotions-marketing-and-menus/"
+    },
+    {
+      "id": 116,
+      "title": "12 New Year's Eve Restaurant Marketing Ideas to Ring in 2027 (TouchBistro, atualizado 24/11/2026)",
+      "url": "https://www.touchbistro.com/blog/new-years-eve-restaurant-promotion-ideas/"
+    },
+    {
+      "id": 117,
+      "title": "Facebook Ads For Dental Practices: The Complete 2026 Strategy Guide (Graphed, 4/5/2026)",
+      "url": "https://www.graphed.com/blog/facebook-ads-for-dental-practices"
+    },
+    {
+      "id": 118,
+      "title": "Facebook Ads for Dentists in 2026: Costs, Compliance, and Campaigns That Book Patients (AdMakeAI, 2/7/2026)",
+      "url": "https://admakeai.com/blog/facebook-ads-for-dentists"
+    },
+    {
+      "id": 119,
+      "title": "Código de Ética Odontológica, capítulo do anúncio e da publicidade (CFO, via CRO-MG)",
+      "url": "https://cromg.org.br/wp-content/uploads/2023/12/codigodeetica2023.pdf"
     }
   ]
 }
