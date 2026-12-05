@@ -1,8 +1,8 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-04T07:00:00-03:00",
-  "edition": "4 de dezembro de 2026",
-  "summary": "A novidade principal da semana: desde 2/12 o Facebook e o Instagram tiram das recomendações posts com foto, vídeo ou áudio realista feito por IA sem o rótulo de IA, e Páginas reincidentes podem perder alcance. Marque como IA os posts orgânicos dos clientes que usam pessoas ou cenas geradas por IA. Para lojas, confira a nova seção 'Destaque suas promoções' na criação de anúncios, que vem com cupons escolhidos pela Meta. Os novos Termos Comerciais seguem suspensos até 2027 e a API continua na v27.0.",
+  "version": 4,
+  "updatedAt": "2026-12-05T07:00:00-03:00",
+  "edition": "5 de dezembro de 2026",
+  "summary": "Novidade desta edição: desde 3/12 o Muse, agente de IA da Meta, funciona no Brasil pelo WhatsApp, app e site, pesquisando produtos e fazendo compras e reservas em mais de 20 parceiros; não mostra anúncios e não muda as campanhas, mas lojas devem manter preço e estoque atualizados no site e no catálogo. Segue valendo a regra de 2/12 que corta alcance de posts realistas feitos com IA sem rótulo: marque como IA os posts orgânicos dos clientes que usam pessoas ou cenas geradas. Os novos Termos Comerciais continuam suspensos e a API segue na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -41,6 +41,27 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-03-muse-brasil",
+      "date": "2026-12-03",
+      "firstSeen": "2026-12-05",
+      "title": "Agente de IA Muse, da Meta, chega ao Brasil e já compra e reserva em lojas parceiras",
+      "category": "posicionamentos",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Brasil",
+      "confirmed": true,
+      "summary": "Desde 3/12 o Muse funciona em português no WhatsApp, em app próprio e no site, pesquisando produtos, comparando preços e fazendo compras e reservas com autorização do usuário.",
+      "what": "Em 3/12/2026 a Meta lançou no Brasil o Muse, seu agente pessoal de IA, para maiores de 18 anos, pelo WhatsApp, pelos apps de iOS e Android e pelo site muse.ai. Ele compara preços, pesquisa produtos, acompanha pedidos, preenche formulários, compra ingressos e faz reservas; compras e envio de e-mails precisam de aprovação do usuário. Chegou com mais de 20 parceiros comerciais, entre eles Shopee, Renner, Riachuelo, Natura, Grupo Boticário, Carrefour, Rappi, Decolar, CVC e Localiza. Há versão gratuita com limite semanal e planos pagos (R$ 109 e R$ 539 por mês, segundo a imprensa). O Muse não mostra anúncios, mas a Meta diz que ele aumenta as conversões dos anunciantes ao ajudar o usuário a decidir a compra a partir do que salvou no Instagram.",
+      "effect": "Nada muda na entrega ou no custo dos anúncios. Para lojas, varejo, restaurantes e serviços com agendamento, parte da pesquisa de compra pode passar a ser feita pelo agente, que favorece quem é parceiro e quem tem site com preço e estoque fáceis de ler.",
+      "action": "Não há ajuste a fazer nas campanhas agora. Para clientes de varejo e serviços, vale manter preço, estoque e horários atualizados no site e no catálogo, e continuar estimulando o 'salvar' nos criativos.",
+      "sources": [
+        78,
+        79,
+        80,
+        81
+      ]
+    },
     {
       "id": "2026-12-02-rotulo-ia-alcance",
       "date": "2026-12-02",
@@ -194,7 +215,7 @@
       "id": "2026-11-24-muse-instagram-direct",
       "date": "2026-11-24",
       "firstSeen": "2026-11-26",
-      "title": "Assistente Muse da Meta chega às mensagens do Instagram (ainda fora do Brasil)",
+      "title": "Assistente Muse da Meta chega às mensagens do Instagram (fora do Brasil)",
       "category": "posicionamentos",
       "impact": "baixo",
       "status": "em-vigor",
@@ -202,8 +223,8 @@
       "confirmed": true,
       "summary": "A Meta colocou o agente de IA Muse dentro das mensagens do Instagram em alguns países; o Brasil ainda não está na lista.",
       "what": "Desde 24/11 o Muse funciona no Direct do Instagram (iOS e Android) nos EUA, Canadá, México, Japão e Singapura. Ele transforma publicações salvas em planos e listas, encontra Reels salvos, responde perguntas sobre um post e resume conversas. Com permissão, ajuda a criar posts e Stories. Em 24/11 o Muse também chegou ao Reino Unido, com 15 parceiros de lançamento; segundo a Meta, as conversas com o Muse não são compartilhadas com os sistemas de anúncios.",
-      "effect": "Nada muda agora nas contas brasileiras. O movimento mostra que a Meta quer que o Muse ajude o usuário a decidir compras a partir do que ele salvou, o que tende a valorizar anúncios e posts que as pessoas salvam.",
-      "action": "Não há o que fazer agora nas contas do Brasil. Vale acompanhar quando o Muse chegar aqui e, nos criativos, continuar estimulando o 'salvar' (cardápios, tabelas de preço, antes e depois, listas).",
+      "effect": "O Muse chegou ao Brasil em 3/12 (veja o item próprio), mas as fontes não confirmam que a função dentro do Direct do Instagram já vale aqui. O movimento mostra que a Meta quer que o Muse ajude o usuário a decidir compras a partir do que ele salvou, o que tende a valorizar anúncios e posts que as pessoas salvam.",
+      "action": "Não há o que fazer agora nas campanhas. Nos criativos, continue estimulando o 'salvar' (cardápios, tabelas de preço, antes e depois, listas).",
       "sources": [
         62,
         70
@@ -1504,6 +1525,26 @@
       "id": 77,
       "title": "AP (via WSLS): regulador da UE pede que a Meta reforme o combate a anúncios golpistas",
       "url": "https://www.wsls.com/business/2026/12/03/eu-regulator-calls-on-meta-to-overhaul-how-it-handles-scam-ads-on-facebook-and-instagram/"
+    },
+    {
+      "id": 78,
+      "title": "Times Brasil (CNBC): Conheça o Muse, novo agente de inteligência artificial da Meta (04/12/2026)",
+      "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/conheca-o-muse-novo-agente-de-inteligencia-artificial-da-meta/"
+    },
+    {
+      "id": 79,
+      "title": "Rádio Bandeirantes Goiânia: Meta oficializa no Brasil agente de IA capaz de negociar, comprar e agendar serviços",
+      "url": "https://radiobandeirantesgoiania.com.br/meta-oficializa-no-brasil-agente-de-ia-capaz-de-negociar-comprar-e-agendar-servicos"
+    },
+    {
+      "id": 80,
+      "title": "Investidor10: Muse da Meta chega ao Brasil e põe em risco anúncios do Mercado Livre",
+      "url": "https://investidor10.com.br/noticias/muse-da-meta-chega-ao-brasil-e-poe-em-risco-anuncios-do-mercado-livre-124290/"
+    },
+    {
+      "id": 81,
+      "title": "Times Brasil (CNBC): Como a Meta está usando o Instagram para impulsionar seus anúncios com o Muse",
+      "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/como-a-meta-esta-usando-o-instagram-para-impulsionar-seus-anuncios-com-o-muse/"
     }
   ]
 }
