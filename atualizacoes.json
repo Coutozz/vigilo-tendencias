@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-05T07:00:00-03:00",
-  "edition": "5 de dezembro de 2026",
-  "summary": "Novidade desta edição: desde 3/12 o Muse, agente de IA da Meta, funciona no Brasil pelo WhatsApp, app e site, pesquisando produtos e fazendo compras e reservas em mais de 20 parceiros; não mostra anúncios e não muda as campanhas, mas lojas devem manter preço e estoque atualizados no site e no catálogo. Segue valendo a regra de 2/12 que corta alcance de posts realistas feitos com IA sem rótulo: marque como IA os posts orgânicos dos clientes que usam pessoas ou cenas geradas. Os novos Termos Comerciais continuam suspensos e a API segue na v27.0.",
+  "updatedAt": "2026-12-07T07:00:00-03:00",
+  "edition": "7 de dezembro de 2026",
+  "summary": "Sem mudança relevante nos anúncios da Meta desde a edição de 5/12: os registros semanais de agências e a sala de imprensa da Meta não trazem nenhuma novidade no Gerenciador, na entrega, na medição ou nas regras nos últimos dias. Seguem valendo os pontos da semana passada: marque como IA os posts orgânicos dos clientes que usam pessoas ou cenas geradas, para não perder alcance, e mantenha preço e estoque atualizados no site e no catálogo por causa do Muse, que já funciona no Brasil. Os novos Termos Comerciais continuam suspensos e a API segue na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
