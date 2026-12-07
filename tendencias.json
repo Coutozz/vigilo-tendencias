@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T05:50:00-03:00",
-  "edition": "4 de dezembro de 2026",
-  "summary": "Faltam três semanas para o Natal: a peça certa agora fala de presente, prazo e lugar garantido, e quem atende saúde e academia já deveria estar gravando janeiro. Correção importante: os novos termos de IA da Meta foram suspensos e não entraram em vigor em 20/11, mas os recursos automáticos (promoções puxadas do site, retoques) continuam ativos, então confira a prévia de cada anúncio. Nesta edição, ideias novas para restaurantes (réveillon e 1º de janeiro com lugar pago antecipado) e clínicas odontológicas (tour da primeira consulta e anúncio de uma prova só, dentro do Código de Ética).",
+  "updatedAt": "2026-12-07T06:00:00-03:00",
+  "edition": "7 de dezembro de 2026",
+  "summary": "Faltam 18 dias para o Natal e o comprador agora é o de última hora: ganha a peça que diz o prazo real, \"retire hoje\" e o vale-presente, e que leva a conversa para o WhatsApp. Desde 2/12 a Meta corta a recomendação de posts orgânicos realistas feitos com IA sem rótulo, então marque como IA o que tiver pessoa ou cena gerada antes de transformar o post em anúncio. Nesta edição, ideias novas para varejo (o comprador atrasado e o \"separa pra mim\" no WhatsApp) e estética (vale-presente de fim de ano e avaliação de janeiro, sem falar da aparência de quem assiste).",
   "rules": [
     {
-      "title": "Dezembro: presente, prazo e lugar garantido; janeiro se grava agora",
-      "text": "A semana de descontos acabou. Até o Natal, o que pesa é presente, prazo de entrega, conveniência (\"retire hoje\", vale-presente) e, para restaurantes, lugar garantido no Natal e no réveillon; na reta final, a urgência: a Smartly descreve essa sequência de descoberta, valor, urgência e conveniência no fim de ano. Suba as peças de dezembro em conjunto novo, sem mexer no que já está vendendo. Para academia e clínica, use esta semana e a próxima para gravar e aprovar os criativos de janeiro.",
-      "source": 101
+      "title": "Reta final do Natal: prazo real, retirada e WhatsApp",
+      "text": "No guia de fim de ano da Meta para pequenos negócios (pesquisa com quase 15 mil compradores em 18 países), 85% dos compradores que usam os apps da Meta já compraram na loja física depois de ver o produto nas redes e 59% mandaram mensagem para uma empresa na temporada. Até o dia 24, ponha na tela o prazo de entrega verdadeiro enquanto ele valer; depois do último dia de entrega, troque a peça para retirada na loja e vale-presente. Leve a conversa para o WhatsApp. Suba as peças novas em conjunto separado, sem mexer no que já vende, e use esta semana para gravar janeiro de academia, clínica e estética.",
+      "source": 125
     },
     {
       "title": "Olhe a nota de diversidade criativa de cada conjunto",
@@ -15,9 +15,9 @@
       "source": 93
     },
     {
-      "title": "Termos de IA suspensos, recursos automáticos ligados: confira a prévia",
-      "text": "Correção da edição anterior: os novos termos de anúncios da Meta, que incluíam os de IA generativa para criativos, não entraram em vigor em 20/11. A Meta pausou a mudança sem nova data e seguem valendo os termos atuais. Isso não desliga nada na conta: em novembro, as promoções automáticas chegaram a puxar cupons do site para anúncios mesmo com promoções desligadas no anúncio de origem (o ajuste fica no Commerce Manager, em Configurações > Offer Merchandising). Abra a prévia de cada anúncio e desligue retoque visual, fundo gerado e oferta detectada em saúde, estética e anúncio com preço.",
-      "source": 112
+      "title": "Pessoa ou cena feita com IA: rotule antes de impulsionar",
+      "text": "Desde 2/12, posts orgânicos realistas feitos com IA e sem rótulo deixam de ser recomendados no Facebook e no Instagram, e a regra passou a valer também para foto, não só para vídeo e áudio. O teste da Meta: se alguém pode confundir com foto ou vídeo real, precisa de rótulo. A Meta diz que o rótulo não reduz alcance; a punição é para quem não marca, e pode pegar a página inteira. As postagens não falam de anúncios pagos, mas o post orgânico costuma virar anúncio: marque como IA o que tiver pessoa, ambiente ou produto gerado, e continue conferindo a prévia dos recursos automáticos do Advantage+.",
+      "source": 120
     },
     {
       "title": "Texto na tela no primeiro segundo, gancho sem pergunta",
@@ -31,7 +31,7 @@
     },
     {
       "title": "Saúde, estética e academia: fale do serviço, não de quem assiste",
-      "text": "A regra de atributos pessoais proíbe dizer ou insinuar a condição de quem vê. Até \"Tem medo de dentista?\" e \"Você perdeu dentes?\" podem ser reprovados; troque por \"Atendimento com calma para quem tem receio\" ou \"Implantes em [bairro], avaliação esta semana\". Evite promessa absoluta (\"implante sem dor\") e não mande dado de saúde do paciente para a Meta (pixel, lista de clientes, nome de evento com o tratamento).",
+      "text": "A regra de atributos pessoais proíbe dizer ou insinuar a condição de quem vê. Até \"Tem medo de dentista?\" e \"Você perdeu dentes?\" podem ser reprovados; troque por \"Atendimento com calma para quem tem receio\" ou \"Implantes em [bairro], avaliação esta semana\". Evite promessa absoluta (\"implante sem dor\") e não mande dado de saúde do paciente para a Meta (pixel, lista de clientes, nome de evento com o tratamento). Em estética, a Linear dá o exemplo: em vez de \"Tem vergonha das suas cicatrizes de acne?\", escreva \"Uma avaliação ajuda a definir quais opções podem ser indicadas para cicatrizes de acne\". A Meta também exige público de 18 anos ou mais para procedimentos estéticos.",
       "source": 42
     }
   ],
@@ -49,12 +49,12 @@
     {
       "name": "Vídeo com especialista, educativo ou de bastidor",
       "trend": "up",
-      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe."
+      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe. Em estética, segundo os dados reunidos pela Web Tonic, vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens estáticas."
     },
     {
       "name": "Imagem para vídeo e edição com IA da Meta",
       "trend": "up",
-      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Os novos termos de IA que entrariam em 20/11 foram suspensos e valem os atuais, mas o que a IA da Meta gerar vai ao ar com o nome da conta. Confira a prévia: em saúde, estética e anúncio com preço, desligue retoque, fundo gerado e oferta detectada automaticamente."
+      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Atenção a duas coisas: desde 2/12 post orgânico realista feito com IA sem rótulo perde recomendação, então rotule a pessoa ou a cena gerada antes de impulsionar; e confira a prévia do anúncio, desligando retoque, fundo gerado e oferta detectada em saúde, estética e anúncio com preço."
     },
     {
       "name": "Anúncio com criador ou com posts do próprio perfil",
@@ -69,7 +69,7 @@
     {
       "name": "Carrossel",
       "trend": "steady",
-      "note": "Forte no catálogo (no estudo da Confect com 2,6 bilhões de impressões da Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média) e bom para guia de presentes por faixa de preço, objeções e \"top 5 do cardápio\". Fora do catálogo, teste contra a imagem única: num levantamento da ShortsIntel com 546 anúncios dos EUA, só 18 eram carrossel, pouco para concluir que dura mais."
+      "note": "Forte no catálogo (no estudo da Confect com 2,6 bilhões de impressões da Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média) e bom para guia de presentes por faixa de preço, objeções e \"top 5 do cardápio\". Fora do catálogo, teste contra a imagem única: num levantamento da ShortsIntel com 546 anúncios dos EUA, só 18 eram carrossel, pouco para concluir que dura mais. Em estética, a Web Tonic reúne dados de que o carrossel teve custo por clique 20% a 30% menor que a imagem única: bom para mostrar passo a passo da avaliação ou opções de vale-presente."
     },
     {
       "name": "Imagem estática",
@@ -158,6 +158,126 @@
       ]
     },
     {
+      "id": "varejo-comprador-atrasado-pov",
+      "title": "Varejo e pet: o comprador atrasado (\"ainda falta um presente\")",
+      "format": "ugc",
+      "formatLabel": "Vídeo UGC (ponto de vista)",
+      "duration": "10 a 20 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Varejo e lojas",
+        "Pet"
+      ],
+      "why": "Na última semana antes do Natal, o anúncio que converte é o que resolve o atraso de quem ainda não comprou. A Influencer Marketing Hub lista o \"ponto de vista do comprador de última hora\" como o formato para quem está perto do prazo, indicado para quem oferece entrega rápida comprovada, retirada ou presente digital, e manda abrir com a data-limite real enquanto ela vale e trocar para retirada ou vale-presente depois. No guia da Meta para pequenos negócios, 85% dos compradores que usam os apps da Meta já compraram na loja física depois de ver o produto nas redes.",
+      "how": [
+        "Grave no celular, em primeira pessoa: alguém entra na loja com pressa, pega 2 ou 3 opções na prateleira e mostra o preço.",
+        "Primeiro segundo com texto grande: \"Falta 1 presente?\" e a data ou horário real (\"entrega até dia 22\" ou \"retire hoje até as 20h\").",
+        "Feche com o vendedor embrulhando e o endereço ou o botão do WhatsApp.",
+        "Tenha duas versões prontas: uma com prazo de entrega (até o último dia que a loja cumpre) e outra só com retirada e vale-presente, para subir no dia seguinte.",
+        "Pet shop: mesmo roteiro com o presente do bicho (caminha, brinquedo, kit banho) e \"o pet também ganha presente\"."
+      ],
+      "hooks": [
+        "\"Faltam [x] dias pro Natal e eu ainda não comprei o presente da minha sogra.\"",
+        "\"Esqueceu alguém? Passa aqui, embrulho na hora.\"",
+        "\"Pedido até dia [x] chega antes do Natal. Depois disso, retira aqui na loja.\"",
+        "\"O presente do [nome do pet] eu resolvi em 5 minutos.\""
+      ],
+      "avoid": "Prazo que a loja não cumpre, contagem regressiva que reinicia e \"últimas unidades\" falso. Ator de banco de imagens. Continuar anunciando entrega depois do último dia possível: troque a peça para retirada.",
+      "sources": [
+        126,
+        125
+      ]
+    },
+    {
+      "id": "varejo-separa-pra-mim-whatsapp",
+      "title": "Varejo: \"separa pra mim\" pelo WhatsApp e retira na loja",
+      "format": "stories",
+      "formatLabel": "Stories / Reels para WhatsApp",
+      "duration": "6 a 15 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Varejo e lojas",
+        "Pet"
+      ],
+      "why": "No guia de fim de ano da Meta para pequenos negócios, 59% dos compradores que usam os apps da Meta mandaram mensagem para uma empresa durante a temporada. Para loja de bairro, o anúncio que abre conversa no WhatsApp e reserva o produto resolve a dúvida de estoque e tamanho antes de a pessoa sair de casa, e traz o cliente para a loja.",
+      "how": [
+        "Mostre um produto real na mão do vendedor, com preço e a frase \"manda SEPARA no WhatsApp\" na tela.",
+        "Objetivo de mensagens (clique para WhatsApp), com mensagem pronta: \"Quero que separe o [produto]\".",
+        "Deixe uma resposta rápida pronta no WhatsApp com foto, tamanhos disponíveis e horário para retirar.",
+        "Rode 3 a 5 versões com produtos e vendedores diferentes, como conceitos separados."
+      ],
+      "hooks": [
+        "\"Viu aqui? Manda SEPARA no WhatsApp que a gente guarda até amanhã.\"",
+        "\"Tem no seu tamanho? Pergunta antes de vir.\"",
+        "\"Reservou, chegou, levou. Sem fila.\""
+      ],
+      "avoid": "Demorar para responder: anúncio de mensagem sem resposta rápida desperdiça o clique. Prometer guardar produto sem estoque. Arte cheia de texto.",
+      "sources": [
+        125
+      ]
+    },
+    {
+      "id": "estetica-vale-presente-bonus",
+      "title": "Estética: vale-presente de fim de ano com valor extra",
+      "format": "carrossel",
+      "formatLabel": "Carrossel ou imagem + WhatsApp",
+      "duration": "—",
+      "ratio": "4:5 e 9:16",
+      "status": "novo",
+      "niches": [
+        "Estética"
+      ],
+      "why": "Vale-presente é a venda de dezembro da clínica de estética e ainda traz cliente novo em janeiro. Segundo dados da própria Zenoti (fornecedora de software para o setor, relatório de 2025), as vendas de vale-presente subiram 23% em clínicas de estética médica e 24% dos resgates vieram de clientes de primeira visita. O formato sugerido é dar valor extra (o exemplo dela: compre 200, ganhe 25 a mais) em vez de desconto.",
+      "how": [
+        "Carrossel: 1º cartão com \"Vale-presente [nome da clínica]\" e o bônus (\"compre R$ X, ganhe R$ Y a mais\"); 2º a 4º cartões com 3 serviços que o vale cobre (limpeza de pele, massagem, avaliação); último com \"enviamos pelo WhatsApp em minutos\".",
+        "Mostre o cartão de presente de verdade (impresso ou digital) na mão da recepcionista.",
+        "Público: adultos 18+ da região; não segmente por interesse ligado a aparência ou condição de pele.",
+        "Depois de 20/12, suba uma versão só com \"vale-presente digital, chega hoje\"."
+      ],
+      "hooks": [
+        "\"Presente que ninguém troca: um dia de cuidado na [clínica].\"",
+        "\"Compre R$ [x] em vale-presente e ganhe R$ [y] a mais.\"",
+        "\"Esqueceu o presente? Vale digital no WhatsApp em 5 minutos.\""
+      ],
+      "avoid": "Antes e depois e qualquer frase sobre a aparência de quem recebe (\"para quem precisa tirar as manchas\"). Vale para procedimento injetável vendido como presente sem avaliação. Público com menos de 18 anos.",
+      "sources": [
+        122,
+        121
+      ]
+    },
+    {
+      "id": "estetica-janeiro-avaliacao",
+      "title": "Estética em janeiro: \"o que acontece na avaliação\" em vez de promessa de resultado",
+      "format": "video",
+      "formatLabel": "Vídeo educativo (especialista)",
+      "duration": "15 a 30 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Estética",
+        "Saúde e odontologia"
+      ],
+      "why": "A Web Tonic reúne dados de que janeiro e fevereiro têm procura maior por procedimentos estéticos, puxada pelas metas de ano novo, e que vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens no setor. A Linear recomenda testar pelo menos três conceitos bem diferentes (explicação do tratamento, credibilidade da profissional, experiência do paciente, objeções, oferta) e escrever sobre a avaliação, nunca sobre o problema de quem assiste. Grave agora para subir no dia 2.",
+      "how": [
+        "Grave 3 vídeos com a profissional: um explicando a avaliação passo a passo, um respondendo a objeção mais comum (dor, tempo de recuperação, preço) e um mostrando a recepção e a sala.",
+        "Texto na tela no primeiro segundo com o nome do serviço e \"avaliação em [bairro]\".",
+        "Oferta de entrada simples (avaliação com valor revertido no procedimento), sem desconto agressivo: oferta muito profunda atrai cadastro de baixa qualidade, segundo a Web Tonic.",
+        "Responda os cadastros em até 5 minutos e troque os criativos a cada 3 a 4 semanas."
+      ],
+      "hooks": [
+        "\"Antes de qualquer procedimento, é isso que eu avalio com você.\"",
+        "\"Janeiro na [clínica]: avaliação com [nome], horários a partir do dia 2.\"",
+        "\"Dói? Quanto tempo leva? Respondo as 3 perguntas que eu mais escuto.\""
+      ],
+      "avoid": "\"Ano novo, rosto novo\", \"tire 10 anos\" e qualquer frase sobre a aparência de quem assiste. Antes e depois (alguns levantamentos de mercado ainda citam, mas a Linear classifica como alto risco na Meta, e os conselhos profissionais restringem). Público com menos de 18 anos e dados de saúde no pixel.",
+      "sources": [
+        123,
+        121
+      ]
+    },
+    {
       "id": "carro-financiamento-explica",
       "title": "Financiamento: o vendedor explica parcela, entrada e avaliação do usado em linguagem simples",
       "format": "video",
@@ -188,38 +308,6 @@
         82,
         83,
         84
-      ]
-    },
-    {
-      "id": "restaurante-encomenda-fim-de-ano",
-      "title": "Restaurante: encomendas de Natal e confraternização com prazo real",
-      "format": "carrossel",
-      "formatLabel": "Carrossel ou vídeo curto + WhatsApp",
-      "duration": "—",
-      "ratio": "4:5 e 9:16",
-      "status": "em-alta",
-      "niches": [
-        "Restaurantes"
-      ],
-      "why": "A partir de dezembro, a orientação é trocar a mensagem de desconto por presente e prazo, e os custos de mídia seguem altos nos primeiros dias de dezembro. Para restaurante, isso é ceia, kit de festa, bolo e confraternização de empresa, com data-limite real de encomenda. Suba a peça em 1/12, num conjunto separado, e troque só a data-limite conforme as encomendas fecham. Vale-presente do restaurante também entra: em pesquisa da National Restaurant Association citada pela SevenRooms, 77% dos adultos dos EUA preferem ganhar vale-presente do restaurante favorito.",
-      "how": [
-        "Monte o cardápio de fim de ano em 4 a 6 itens com foto real de cada um e o preço por pessoa ou por kit.",
-        "Carrossel: 1º cartão com a oferta e o prazo (\"encomendas até 20/12\"), depois um cartão por item, último com o WhatsApp.",
-        "Versão em vídeo: a cozinha montando a ceia ou a mesa posta, com o prazo escrito na tela.",
-        "Para empresas, uma peça separada: \"confraternização para 10 a 50 pessoas\", com pacote fechado.",
-        "Para quem não vai cear em casa: peça curta de vale-presente do restaurante enviado pelo WhatsApp, até o dia 24.",
-        "Leve tudo para o WhatsApp com mensagem pronta (\"Quero o cardápio de Natal\")."
-      ],
-      "hooks": [
-        "\"Ceia de Natal pronta, para [x] pessoas, a partir de R$ [y]. Encomendas até [data].\"",
-        "\"Confraternização da empresa sem dor de cabeça: a gente cuida de tudo.\"",
-        "\"Esse ano, a ceia sai da nossa cozinha. Veja o cardápio.\"",
-        "\"Não sabe o que dar? Um jantar aqui. Vale-presente em 5 minutos pelo WhatsApp.\""
-      ],
-      "avoid": "Prazo falso ou que muda toda hora. Foto de prato pronto de banco de imagens. Prometer entrega no dia 24 sem ter certeza da capacidade da cozinha.",
-      "sources": [
-        70,
-        115
       ]
     },
     {
@@ -375,75 +463,13 @@
       ]
     },
     {
-      "id": "pet-reacao-real",
-      "title": "O pet é o protagonista: reação real ao produto ou ao petisco, e só depois a prova",
-      "format": "video",
-      "formatLabel": "Vídeo curto / UGC do tutor",
-      "duration": "10 a 20 s",
-      "ratio": "9:16 e 4:5",
-      "status": "em-alta",
-      "niches": [
-        "Pet",
-        "Varejo e lojas"
-      ],
-      "why": "Em pet, quem para a rolagem é o bicho, não a embalagem. A MHI Media (guia de 1/11/2026) recomenda o pet como herói do anúncio, com reações reais, como o cachorro indo até o pacote de petisco ou o gato relaxando na escova, e só depois a prova (ingrediente, garantia, explicação do vendedor). Esse tipo de anúncio também dura: num levantamento da ShortsIntel com anúncios dos EUA na Biblioteca de Anúncios, os de ração ficaram no ar mediana de 115 dias, entre as categorias mais duradouras.",
-      "how": [
-        "Peça a 3 ou 4 clientes (ou à equipe, com os próprios pets) vídeos de celular do bicho recebendo o produto: petisco, brinquedo, cama, ração nova.",
-        "Use os 2 primeiros segundos só com a reação, sem logo; coloque o texto na tela com o produto e o preço.",
-        "Feche com o tutor ou o vendedor dizendo em uma frase por que escolheu o produto e onde comprar no bairro.",
-        "Rode cada pet como um anúncio diferente no mesmo conjunto e deixe ficar no ar o que continuar trazendo conversas."
-      ],
-      "hooks": [
-        "\"Olha a cara do [nome do pet] quando ouviu o pacote.\"",
-        "\"Testamos o petisco novo com 3 cachorros da loja.\"",
-        "\"Seu gato também é exigente? Esse aqui ele comeu tudo.\""
-      ],
-      "avoid": "Reação forçada ou animal assustado para render vídeo. Só a foto da embalagem. Prometer que ração ou suplemento trata ou cura doença; fale em \"ajuda\" ou \"contribui\" e só com base no fabricante.",
-      "sources": [
-        107,
-        104
-      ]
-    },
-    {
-      "id": "academia-um-anuncio-por-perfil",
-      "title": "Academia: um anúncio para cada perfil de aluno, com \"objetivo + mas\"",
-      "format": "imagem",
-      "formatLabel": "Imagem e vídeo curto (3 conceitos)",
-      "duration": "— ou até 15 s",
-      "ratio": "4:5 e 9:16",
-      "status": "em-alta",
-      "niches": [
-        "Academias"
-      ],
-      "why": "Depois do Andromeda, rodar o mesmo anúncio em três cores conta como um só criativo. A Two-Brain Business recomenda pensar em perfis de aluno (o pai sem energia, a mãe sem tempo, quem treina e não vê resultado) e montar a mensagem juntando objetivo e objeção. Ela cita três tipos de peça que funcionam: pessoas sorrindo para a câmera fora do treino e sem texto, um bloco de texto com uma pergunta direta, e foto com texto por cima. É o jeito simples de subir a nota de diversidade criativa antes de janeiro.",
-      "how": [
-        "Escolha 3 perfis reais de aluno da academia e escreva uma frase de \"objetivo + mas\" para cada.",
-        "Faça 3 peças diferentes: foto de alunos sorrindo no espaço (sem texto), arte só com a pergunta em letra grande, e vídeo curto do professor respondendo a objeção.",
-        "Use alunos e professores de verdade, com autorização de imagem; nada de banco de imagens.",
-        "Suba os 3 no mesmo conjunto com a mesma oferta de entrada (semana grátis, aula experimental) e compare no detalhamento por criativo.",
-        "Desde outubro, dá para indicar em cada criativo a faixa de idade e o gênero para os quais ele foi feito: marque cada perfil no próprio anúncio, sem criar um conjunto para cada um.",
-        "Responda o contato em até 5 minutos e diga o preço quando perguntarem."
-      ],
-      "hooks": [
-        "\"Quer começar a treinar, mas não sabe por onde começar?\"",
-        "\"Pouco tempo entre trabalho e filhos? Treino de 40 minutos com horário marcado.\"",
-        "\"Treina sozinho há meses? Uma aula com professor muda o plano.\""
-      ],
-      "avoid": "Ganchos que falem do corpo ou da saúde de quem assiste (\"quer perder peso?\", \"fora de forma?\"): podem cair na política de atributos pessoais. Trocar só a cor ou o título e chamar de anúncio novo. Fugir do preço no atendimento.",
-      "sources": [
-        109,
-        105,
-        112
-      ]
-    },
-    {
       "id": "restaurante-reveillon-lugar-garantido",
       "title": "Restaurante: réveillon e 1º de janeiro com lugar pago antecipado",
       "format": "video",
       "formatLabel": "Vídeo curto + Stories",
       "duration": "10 a 20 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Restaurantes"
       ],
@@ -474,7 +500,7 @@
       "formatLabel": "Vídeo de bastidor (tour da consulta)",
       "duration": "30 a 45 s, com corte de 15 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Saúde e odontologia"
       ],
@@ -495,36 +521,6 @@
       "sources": [
         118,
         117,
-        119
-      ]
-    },
-    {
-      "id": "odonto-uma-prova-so",
-      "title": "Clínica odontológica: uma prova só, grande, em vez de colagem de selos",
-      "format": "imagem",
-      "formatLabel": "Imagem estática",
-      "duration": "—",
-      "ratio": "4:5 e 1:1",
-      "status": "novo",
-      "niches": [
-        "Saúde e odontologia",
-        "Estética"
-      ],
-      "why": "A AdMakeAI recomenda rodar de 3 a 5 conceitos realmente diferentes (problema, prova ou oferta novos, não só outra cor de fundo) e, entre os padrões que viu na Biblioteca de Anúncios, destaca a peça com uma única prova ocupando a tela, no lugar de uma colagem de prêmios. Outro padrão: falar dos pacientes da clínica, não de quem assiste (o exemplo é \"metade dos nossos pacientes de alinhador tem mais de 40\"), o que também respeita a política de atributos pessoais da Meta. É uma imagem barata de fazer e conta como conceito novo na nota de diversidade.",
-      "how": [
-        "Escolha uma prova verdadeira e que dê para conferir: anos no bairro, número de avaliações no Google, atendimento à noite ou no sábado, um dado real da sua agenda.",
-        "Arte com essa frase em letra grande, foto real da equipe ou da fachada e o nome da clínica. Nada de selos, troféus ou \"o melhor\".",
-        "Faça 3 versões, cada uma com uma prova diferente, e suba no mesmo conjunto.",
-        "Antes de publicar, confira no Código de Ética Odontológica o que o anúncio pode e não pode dizer."
-      ],
-      "hooks": [
-        "\"Há [x] anos cuidando dos sorrisos de [bairro].\"",
-        "\"Metade dos nossos pacientes de alinhador começou depois dos 40.\" (só se for verdade na sua agenda)",
-        "\"Atendimento até as 20h, inclusive aos sábados.\""
-      ],
-      "avoid": "Superlativo sem prova (\"o melhor dentista da cidade\"). Frase sobre a condição de quem vê (\"dentes amarelados te incomodam?\"). Preço, desconto, forma de pagamento, consulta grátis ou vale-presente: o Código de Ética Odontológica considera infração. Antes e depois de paciente.",
-      "sources": [
-        118,
         119
       ]
     }
@@ -749,6 +745,36 @@
       "id": 119,
       "title": "Código de Ética Odontológica, capítulo do anúncio e da publicidade (CFO, via CRO-MG)",
       "url": "https://cromg.org.br/wp-content/uploads/2023/12/codigodeetica2023.pdf"
+    },
+    {
+      "id": 120,
+      "title": "Meta limits reach of unlabelled AI content on FB and IG (Relevant Audience, 4/12/2026)",
+      "url": "https://www.relevantaudience.com/meta/facebook-instagram-unlabelled-ai-content-recommendations/"
+    },
+    {
+      "id": 121,
+      "title": "Meta ads for med spas: A practical 2026 playbook (Linear, 22/10/2026)",
+      "url": "https://lineardesign.com/blog/meta-ads-for-med-spas/"
+    },
+    {
+      "id": 122,
+      "title": "How to leverage medspa gift card sales as a high-ROI marketing channel (Zenoti, 17/12/2025)",
+      "url": "https://www.zenoti.com/en-uk/thecheckin/medspa-gift-card-sales-marketing"
+    },
+    {
+      "id": 123,
+      "title": "Med Spa Facebook & Instagram Ads Statistics: 2026 Benchmarks & Costs (Web Tonic, atualizado 9/10/2026)",
+      "url": "https://www.webtonic.io/blog/medical-spa-aesthetics-facebook-ads-statistics"
+    },
+    {
+      "id": 125,
+      "title": "Meta shares holiday 2026 tips for small businesses (Social Media Today, 2/8/2026)",
+      "url": "https://www.socialmediatoday.com/news/meta-shares-holiday-2026-tips-for-small-businesses/826785/"
+    },
+    {
+      "id": 126,
+      "title": "Holiday UGC Ad Creatives: 10 Shotlists for Black Friday, Christmas, and Peak Season (Influencer Marketing Hub, atualizado 6/11/2026)",
+      "url": "https://influencermarketinghub.com/ugc-ad-creatives-holidays/"
     }
   ]
 }
