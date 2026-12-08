@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-07T07:00:00-03:00",
-  "edition": "7 de dezembro de 2026",
-  "summary": "Sem mudança relevante nos anúncios da Meta desde a edição de 5/12: os registros semanais de agências e a sala de imprensa da Meta não trazem nenhuma novidade no Gerenciador, na entrega, na medição ou nas regras nos últimos dias. Seguem valendo os pontos da semana passada: marque como IA os posts orgânicos dos clientes que usam pessoas ou cenas geradas, para não perder alcance, e mantenha preço e estoque atualizados no site e no catálogo por causa do Muse, que já funciona no Brasil. Os novos Termos Comerciais continuam suspensos e a API segue na v27.0.",
+  "updatedAt": "2026-12-08T07:00:00-03:00",
+  "edition": "8 de dezembro de 2026",
+  "summary": "Semana sem anúncio oficial grande da Meta, mas com três relatos de agências que pedem conferência: contas de anúncio não verificadas recebem aviso de 'desempenho limitado' (verifique as contas dos clientes), as regras de valor podem estar limitando a redução de lance por posicionamento a 50%, e carrosséis com coleção podem ir para o Reels a partir de 11/12. A página de ajuda da Meta confirma que não dá mais para desligar promoções em um anúncio só; o controle é 'Ofertas detectadas', no Commerce Manager. Os novos Termos Comerciais seguem suspensos e a API continua na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -14,6 +14,14 @@
     ]
   },
   "watch": [
+    {
+      "date": "2026-12-11",
+      "title": "Carrosséis com coleção podem passar a rodar no Reels (relato de agência)",
+      "text": "Segundo newsletter de agência que cita a Meta, carrosséis com a opção de coleção ligada podem ir para o Reels do Facebook e do Instagram a partir de 11/12, salvo se desligado em 'Opções de exibição do formato'.",
+      "sources": [
+        83
+      ]
+    },
     {
       "date": "2027-02-02",
       "title": "Expansão para outros aparelhos vale em todas as versões da API (data aproximada)",
@@ -41,6 +49,80 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-02-regras-valor-posicionamento",
+      "date": "2026-12-02",
+      "firstSeen": "2026-12-08",
+      "title": "Relato: regras de valor por posicionamento passam a reduzir o lance em no máximo 50%",
+      "category": "algoritmo",
+      "impact": "medio",
+      "status": "em-teste",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Segundo um especialista no LinkedIn, as regras de valor só deixam reduzir o lance de um posicionamento em até 50% (antes 90%), e os conjuntos não aceitam mais excluir posicionamentos.",
+      "what": "Post no LinkedIn relatado pela JXT Group em 2/12 diz que, nas regras de valor, a redução de lance por posicionamento ficou limitada a 50% (antes 90%), com aumento de até 300%; que os conjuntos não permitem mais excluir posicionamentos; e que a exclusão no nível da conta cobre só Audience Network, Marketplace e coluna da direita. A Meta não anunciou nada, e a documentação da Marketing API ainda mostra redução de 1 a 90% e aumento de 1 a 1000%.",
+      "effect": "Quem usa regra de valor para 'quase desligar' posicionamentos ruins (ex.: Audience Network, Threads) passa a ter menos controle: com no máximo 50% de redução, parte da verba continua indo para esses lugares.",
+      "action": "Confira se as regras de valor das contas ainda aceitam reduções acima de 50%. Se o limite já apareceu, acompanhe o custo por resultado por posicionamento no relatório e use a exclusão no nível da conta para Audience Network quando o cliente for de negócio local.",
+      "sources": [
+        82,
+        84
+      ]
+    },
+    {
+      "id": "2026-11-25-verificacao-conta-anuncios",
+      "date": "2026-11-25",
+      "firstSeen": "2026-12-08",
+      "title": "Relato: contas de anúncio não verificadas recebem aviso de 'desempenho limitado'",
+      "category": "gerenciador",
+      "impact": "medio",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Anunciantes relatam aviso no Gerenciador, no Instagram e por e-mail pedindo verificação da conta, com prazos entre 13 e 25/11, sob pena de desempenho limitado.",
+      "what": "Segundo levantamento da AdMake AI com relatos de anunciantes no Reddit, contas sem verificação passaram a mostrar o aviso 'Your ad account performance is limited. Verify your ad account to help improve ad performance', com prazos citados de 13, 14, 15, 20 e 25/11. A verificação pede documento da empresa ou pessoal. A Meta não publicou comunicado nem disse quanto a entrega é reduzida. Em 3/12 a Comissão Europeia cobrou da Meta mais verificação de anunciantes no caso dos anúncios golpistas.",
+      "effect": "Conta não verificada pode entregar menos ou pagar mais, sem aviso claro no relatório. Contas novas de clientes locais são as mais expostas.",
+      "action": "Abra o Gerenciador de cada cliente e veja se há aviso de verificação; se houver, conclua a verificação com o documento da empresa. A análise costuma levar cerca de 48 horas, então não deixe para véspera de campanha.",
+      "sources": [
+        83
+      ]
+    },
+    {
+      "id": "2026-12-11-carrossel-colecao-reels",
+      "date": "2026-12-11",
+      "firstSeen": "2026-12-08",
+      "title": "Relato: carrosséis com coleção ligada passam a rodar no Reels a partir de 11/12",
+      "category": "posicionamentos",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Segundo newsletter de agência que cita comunicado da Meta a agências, carrosséis com a opção de coleção podem ir para o Reels do Facebook e do Instagram a partir de 11/12, salvo se desligado.",
+      "what": "A AdMake AI cita a Gupta Media, que por sua vez cita newsletter da Meta para agências: a partir de 11/12, anúncios de carrossel com a opção de coleção ativada podem começar a ser entregues no Reels do Facebook e do Instagram. Para evitar, é preciso desligar em 'Opções de exibição do formato'. Fonte única, sem página pública da Meta.",
+      "effect": "Carrossel feito para feed (imagens quadradas, texto na imagem) pode aparecer cortado ou mal enquadrado no Reels, com resultado pior nesse posicionamento.",
+      "action": "Nos carrosséis de catálogo com coleção, revise a prévia do Reels depois de 11/12; se o criativo não serve para tela vertical, desligue a opção em 'Opções de exibição do formato'.",
+      "sources": [
+        83
+      ]
+    },
+    {
+      "id": "2026-12-03-muse-anuncios-walmart-eua",
+      "date": "2026-12-03",
+      "firstSeen": "2026-12-08",
+      "title": "Muse, da Meta, é testado dentro de anúncios e passa a comprar no Walmart (EUA)",
+      "category": "anuncios",
+      "impact": "baixo",
+      "status": "em-teste",
+      "region": "EUA",
+      "confirmed": false,
+      "summary": "Nos EUA e Canadá a Meta testa o Muse a partir de anúncios, e o agente passou a montar carrinho e comprar no Walmart pelo chat.",
+      "what": "Segundo a MediaPost, citada pela AdMake AI, a Meta faz desde 24/11 um teste pequeno nos EUA e no Canadá com o Muse ligado a anúncios, para levar o usuário a agir depois de ver o anúncio. Em 3/12 o registro de mudanças da Common Thread informou que o Muse passou a navegar, montar carrinho e comprar no Walmart pelo chat. A Meta não publicou página sobre o teste em anúncios.",
+      "effect": "Nada muda nas contas no Brasil agora. Indica que, no futuro, o clique no anúncio pode abrir uma conversa com o agente em vez de ir direto ao site.",
+      "action": "Nenhuma ação agora; acompanhe se o teste chega ao Brasil, onde o Muse já funciona desde 3/12.",
+      "sources": [
+        83,
+        9
+      ]
+    },
     {
       "id": "2026-12-03-muse-brasil",
       "date": "2026-12-03",
@@ -268,24 +350,6 @@
       ]
     },
     {
-      "id": "2026-11-18-processo-anuncios-ia-fotos-antigas",
-      "date": "2026-11-18",
-      "firstSeen": "2026-11-20",
-      "title": "Processo nos EUA: marca é acusada de usar fotos antigas de modelo para gerar anúncios de IA no Instagram",
-      "category": "politicas",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "EUA",
-      "confirmed": false,
-      "summary": "Um modelo processou uma marca de roupas por transformar, com IA, fotos de um ensaio de 2021 em novas imagens e vídeo para anúncios no Instagram sem autorização assinada.",
-      "what": "Segundo o PPC Land, a ação foi aberta em 18/11/2026 num tribunal federal da Califórnia. O modelo diz que não assinou autorização de uso de imagem; a marca mudou de dono em 2025 e o novo dono teria reconhecido que as edições por IA foram feitas depois da compra. O conteúdo foi retirado após notificação em junho. São cinco pedidos, entre eles falso endosso e direito de imagem. A ação não acusa a Meta; as alegações ainda não foram provadas.",
-      "effect": "Não muda nada nas contas, mas mostra o risco de pegar fotos antigas de pessoas (pacientes, modelos, funcionários) e criar anúncios novos com IA, inclusive pelas ferramentas de IA da própria Meta. Rótulo de 'feito com IA' não substitui autorização.",
-      "action": "Antes de usar IA para gerar imagens ou vídeos a partir de fotos de pessoas reais, confirme que o cliente tem autorização de uso de imagem por escrito que cubra esse uso. Vale em especial para clínicas, estética e academias com fotos de antes e depois.",
-      "sources": [
-        55
-      ]
-    },
-    {
       "id": "2026-11-16-instagram-direct-app",
       "date": "2026-11-16",
       "firstSeen": "2026-11-20",
@@ -432,24 +496,6 @@
       ]
     },
     {
-      "id": "2026-11-12-dream-render-omnicanal-asia",
-      "date": "2026-11-12",
-      "firstSeen": "2026-11-13",
-      "title": "Meta testa na Ásia o Dream Render (vídeo por IA) e anúncios colaborativos que medem vendas em loja física",
-      "category": "formatos",
-      "impact": "baixo",
-      "status": "em-teste",
-      "region": "Tailândia, Coreia do Sul, Filipinas e Singapura",
-      "confirmed": false,
-      "summary": "Segundo a imprensa tailandesa, a Meta lançou na Ásia uma ferramenta que transforma roteiro ou foto de produto em vídeo e anúncios com varejistas que somam vendas no site, no app e na loja.",
-      "what": "Relatos de 12 e 13/11/2026 na imprensa da Tailândia: (1) Dream Render, ferramenta de IA em beta que cria vídeo a partir de briefing, roteiro ou foto de produto, lançada primeiro na Tailândia, Coreia do Sul, Filipinas e Singapura, com 100 créditos grátis por semana (cerca de 2 a 3 vídeos); (2) Omnichannel Collaborative Ads, anúncios no Facebook e Instagram feitos com varejistas parceiros que medem as vendas totais no site, no app e nas lojas físicas, liberados aos poucos para parceiros elegíveis. Não há anúncio no site oficial da Meta nem data para o Brasil.",
-      "effect": "Nada muda nas contas brasileiras por enquanto. Indica para onde a Meta está indo: mais vídeo gerado por IA para quem não tem produção e medição de venda em loja física, útil para varejo e indústria que vendem por redes de lojas.",
-      "action": "Nenhuma ação agora. Se o Dream Render ou os anúncios colaborativos omnicanal aparecerem no Gerenciador de algum cliente no Brasil, teste em pequena escala antes de usar nas campanhas principais.",
-      "sources": [
-        49
-      ]
-    },
-    {
       "id": "2026-11-04-api-v27",
       "date": "2026-11-04",
       "firstSeen": "2026-11-07",
@@ -479,12 +525,13 @@
       "region": "Global",
       "confirmed": false,
       "summary": "Um especialista mostrou no Commerce Manager a opção 'Ofertas detectadas', que deixa a Meta mostrar nos anúncios ofertas encontradas no site e em outros anúncios.",
-      "what": "Segundo post no LinkedIn de um especialista em anúncios da Meta, relatado pelo PPC Land, em Commerce Manager > Configurações > Merchandising de ofertas há a caixa 'Ofertas detectadas' (em Todos os anúncios) e, para anúncios que levam à loja ou à navegação de produtos, 'Eventos de liquidação' e 'Nomes de eventos sazonais'. Ao duplicar um anúncio, a Meta avisa que promoções elegíveis podem aparecer no anúncio novo mesmo com promoções desligadas no original. A Meta não comentou e não se sabe se vem ligado por padrão; na conta mostrada as três caixas estavam marcadas.",
+      "what": "Segundo post no LinkedIn de um especialista em anúncios da Meta, relatado pelo PPC Land, em Commerce Manager > Configurações > Merchandising de ofertas há a caixa 'Ofertas detectadas' (em Todos os anúncios) e, para anúncios que levam à loja ou à navegação de produtos, 'Eventos de liquidação' e 'Nomes de eventos sazonais'. Ao duplicar um anúncio, a Meta avisa que promoções elegíveis podem aparecer no anúncio novo mesmo com promoções desligadas no original. A Meta não comentou e não se sabe se vem ligado por padrão; na conta mostrada as três caixas estavam marcadas. Em 7/12 a AdMake AI mostrou que a página de ajuda da Meta sobre promoções agora diz que não é possível desligar promoções em um único anúncio (em janeiro dizia para desmarcar 'Códigos promocionais'); o único botão de desligar é 'Ofertas detectadas', no nível da conta, no Commerce Manager.",
       "effect": "Um anúncio pode sair com desconto ou condição que o cliente não autorizou ou que já acabou, o que gera reclamação e risco com o Código de Defesa do Consumidor, principalmente em varejo e e-commerce na Black Friday.",
-      "action": "Antes de duplicar campanhas para a Black Friday, abra o Commerce Manager dos clientes com catálogo e desmarque 'Ofertas detectadas' se o cliente não quer promoções automáticas. Confira a prévia dos anúncios copiados.",
+      "action": "Abra o Commerce Manager dos clientes com catálogo e desmarque 'Ofertas detectadas' se o cliente não quer promoções automáticas, porque não dá mais para desligar só em um anúncio. Confira a prévia dos anúncios copiados.",
       "sources": [
         41,
-        46
+        46,
+        83
       ]
     },
     {
@@ -580,25 +627,6 @@
         1,
         9,
         22
-      ]
-    },
-    {
-      "id": "2026-10-27-eua-periodo-restricao-politica",
-      "date": "2026-10-27",
-      "firstSeen": "2026-10-31",
-      "title": "EUA: bloqueio de anúncios políticos novos terminou em 3/11",
-      "category": "politicas",
-      "impact": "baixo",
-      "status": "descontinuado",
-      "region": "EUA",
-      "confirmed": true,
-      "summary": "O período de restrição de anúncios de política e temas sociais nos EUA acabou em 3/11; desde 4/11 dá para criar e editar esses anúncios de novo.",
-      "what": "A Meta bloqueou, de 27/10 a 3/11 (horário do Pacífico), a criação de anúncios novos de política, eleições e temas sociais nos EUA; durante o período só dava para mexer em lance, orçamento, data de término e pausar. A liberação voltou à 0h de 4/11 (horário do Pacífico).",
-      "effect": "Não afetou contas que anunciam só no Brasil.",
-      "action": "Nada a fazer para clientes que anunciam só no Brasil.",
-      "sources": [
-        23,
-        34
       ]
     },
     {
@@ -1545,6 +1573,21 @@
       "id": 81,
       "title": "Times Brasil (CNBC): Como a Meta está usando o Instagram para impulsionar seus anúncios com o Muse",
       "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/como-a-meta-esta-usando-o-instagram-para-impulsionar-seus-anuncios-com-o-muse/"
+    },
+    {
+      "id": 82,
+      "title": "JXT Group: mudanças de Google e Meta Ads na semana de 1 a 7/12/2026",
+      "url": "https://www.jxtgroup.com/this-week-google-meta-ads-dec-7-2026/"
+    },
+    {
+      "id": 83,
+      "title": "AdMake AI — Meta Ads Updates: December 2026 Changelog for Media Buyers",
+      "url": "https://admakeai.com/blog/meta-ads-updates-december-2026"
+    },
+    {
+      "id": 84,
+      "title": "Meta for Developers: Value Rules (Marketing API)",
+      "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/value-rules.md"
     }
   ]
 }
