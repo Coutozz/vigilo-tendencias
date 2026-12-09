@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-08T07:00:00-03:00",
-  "edition": "8 de dezembro de 2026",
-  "summary": "Semana sem anúncio oficial grande da Meta, mas com três relatos de agências que pedem conferência: contas de anúncio não verificadas recebem aviso de 'desempenho limitado' (verifique as contas dos clientes), as regras de valor podem estar limitando a redução de lance por posicionamento a 50%, e carrosséis com coleção podem ir para o Reels a partir de 11/12. A página de ajuda da Meta confirma que não dá mais para desligar promoções em um anúncio só; o controle é 'Ofertas detectadas', no Commerce Manager. Os novos Termos Comerciais seguem suspensos e a API continua na v27.0.",
+  "updatedAt": "2026-12-09T07:00:00-03:00",
+  "edition": "9 de dezembro de 2026",
+  "summary": "Sem mudança relevante da Meta desde a edição de ontem: as buscas desta terça não acharam anúncio oficial novo em anúncios, medição ou cobrança. Continuam valendo os pontos da semana: verifique as contas de anúncio dos clientes que receberam aviso de 'desempenho limitado', confira se as regras de valor ainda deixam reduzir o lance acima de 50% e, se não quiser carrosséis com coleção no Reels a partir de 11/12, desligue em 'Opções de exibição do formato'. Os novos Termos Comerciais seguem suspensos e a API continua na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
