@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T06:00:00-03:00",
-  "edition": "7 de dezembro de 2026",
-  "summary": "Faltam 18 dias para o Natal e o comprador agora é o de última hora: ganha a peça que diz o prazo real, \"retire hoje\" e o vale-presente, e que leva a conversa para o WhatsApp. Desde 2/12 a Meta corta a recomendação de posts orgânicos realistas feitos com IA sem rótulo, então marque como IA o que tiver pessoa ou cena gerada antes de transformar o post em anúncio. Nesta edição, ideias novas para varejo (o comprador atrasado e o \"separa pra mim\" no WhatsApp) e estética (vale-presente de fim de ano e avaliação de janeiro, sem falar da aparência de quem assiste).",
+  "updatedAt": "2026-12-09T06:00:00-03:00",
+  "edition": "9 de dezembro de 2026",
+  "summary": "Faltam 16 dias para o Natal: ganha a peça com prazo real, retirada na loja, vale-presente e conversa no WhatsApp, e já é hora de gravar janeiro. Num levantamento com 483 anúncios que mais receberam verba em 17 contas, o tema \"problema e solução\" apareceu em todas, e o gancho com texto na tela foi o mais comum; o \"como funciona\" teve custo por resultado 18% menor que a média. Atenção às promoções que a Meta passou a anexar sozinha aos anúncios. Nesta edição, ideias novas para restaurantes (encomenda de ceia com prazo e um prato com motivo para pedir hoje) e para lojas de carro (seminovo em vídeo do vendedor com o estoque para o início do ano).",
   "rules": [
     {
       "title": "Reta final do Natal: prazo real, retirada e WhatsApp",
-      "text": "No guia de fim de ano da Meta para pequenos negócios (pesquisa com quase 15 mil compradores em 18 países), 85% dos compradores que usam os apps da Meta já compraram na loja física depois de ver o produto nas redes e 59% mandaram mensagem para uma empresa na temporada. Até o dia 24, ponha na tela o prazo de entrega verdadeiro enquanto ele valer; depois do último dia de entrega, troque a peça para retirada na loja e vale-presente. Leve a conversa para o WhatsApp. Suba as peças novas em conjunto separado, sem mexer no que já vende, e use esta semana para gravar janeiro de academia, clínica e estética.",
+      "text": "No guia de fim de ano da Meta para pequenos negócios (pesquisa com quase 15 mil compradores em 18 países), 85% dos compradores que usam os apps da Meta já compraram na loja física depois de ver o produto nas redes e 59% mandaram mensagem para uma empresa na temporada. Até o dia 24, ponha na tela o prazo de entrega verdadeiro enquanto ele valer; depois do último dia de entrega, troque a peça para retirada na loja e vale-presente. Para restaurante, a encomenda de ceia precisa de cardápio, rendimento, preço e data-limite do pedido na própria peça. Suba as peças novas em conjunto separado, sem mexer no que já vende, e use esta semana para gravar janeiro de academia, clínica, estética e loja de carro.",
       "source": 125
     },
     {
@@ -20,14 +20,14 @@
       "source": 120
     },
     {
-      "title": "Texto na tela no primeiro segundo, gancho sem pergunta",
-      "text": "Num levantamento da Winning Hunter com 10.000 anúncios que escalaram em 2026, 82% tinham texto na tela já no primeiro segundo (6 a 9 palavras) e 71% abriam com quebra de padrão (34%), com o problema (24%) ou com o resultado (13%). O produto aparecendo funcionando entre o 3º e o 8º segundo foi o mais comum. Os que mais duram raramente abrem com pergunta.",
-      "source": 69
+      "title": "Problema e solução, com texto na tela no primeiro segundo",
+      "text": "Num levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas dos EUA (agosto e setembro de 2026), o tema \"problema e solução\" estava em todas as 17 contas, com mediana de 31% da verba dos melhores anúncios; depoimento ficou com 17% e benefícios com 15%. O gancho com texto na tela apareceu em 16 das 17 contas (25% da verba), e o \"como funciona\" teve custo por resultado 18% menor que a média da conta. Em saúde e estética, o \"problema\" é do serviço (\"marcar avaliação é demorado\"), nunca da pessoa que assiste.",
+      "source": 128
     },
     {
-      "title": "Veja o resultado de cada imagem e vídeo, e corte o que não entrega",
-      "text": "Em Anúncios > Detalhamento > Criativo > Mídia, o Gerenciador mostra gasto, impressões e cliques de cada imagem e vídeo; as variações de texto ficam em Detalhamento > Elemento de criativo dinâmico. Não vale para carrossel e coleção, e cadastros de contato ou agendamento podem não aparecer: não confunda falta de dado com peça ruim. A Meta já não deixa escolher posicionamento manual no conjunto em Vendas, Cadastros e Apps, então suba cada ideia em 9:16, 4:5 e 1:1 e personalize por posicionamento quando precisar.",
-      "source": 95
+      "title": "Confira as promoções que a Meta põe sozinha no anúncio",
+      "text": "Desde novembro, anunciantes relatam que \"Ofertas detectadas\" vem marcado por padrão no Gerenciador de Comércio e que a seção \"Destaque suas promoções\", na criação do anúncio, já vem com promoções escolhidas pela Meta. A página de ajuda da Meta diz que não dá para desligar a promoção em um anúncio só: o controle fica no Gerenciador de Comércio. Para quem anuncia preço, parcela, procedimento ou financiamento, confira a prévia antes de publicar e desligue o que não for uma oferta que a empresa realmente dá. Uma promoção errada na peça vira problema com o cliente e, em saúde e crédito, com a política de anúncios.",
+      "source": 127
     },
     {
       "title": "Saúde, estética e academia: fale do serviço, não de quem assiste",
@@ -44,7 +44,7 @@
     {
       "name": "UGC / cara de orgânico",
       "trend": "up",
-      "note": "Dono, professor, vendedor ou cliente falando para a câmera, gravado no celular. No levantamento da Winning Hunter, 64% dos anúncios que escalaram tinham cara de UGC; o melhor padrão foi o híbrido: abre como UGC, mostra o produto bem filmado e fecha de novo com a pessoa. Em academias, vídeo do professor no celular costuma render mais que comercial produzido. Em academias, a Web Tonic reúne dados de que UGC de alunos reais tem CPC 20% a 40% menor que peça de estúdio."
+      "note": "Dono, professor, vendedor ou cliente falando para a câmera, gravado no celular. No levantamento da Winning Hunter, 64% dos anúncios que escalaram tinham cara de UGC; o melhor padrão foi o híbrido: abre como UGC, mostra o produto bem filmado e fecha de novo com a pessoa. Em academias, vídeo do professor no celular costuma render mais que comercial produzido. Em academias, a Web Tonic reúne dados de que UGC de alunos reais tem CPC 20% a 40% menor que peça de estúdio. Contraponto: no levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas, a peça bem produzida ficou com 63% da verba e a liderada por criador com 33%. Misture as duas no mesmo conjunto."
     },
     {
       "name": "Vídeo com especialista, educativo ou de bastidor",
@@ -64,7 +64,7 @@
     {
       "name": "Anúncio de catálogo (estoque de lojas, carros e imóveis)",
       "trend": "up",
-      "note": "Puxa foto, preço e modelo direto do estoque. No estudo da Confect com 2,6 bilhões de impressões de catálogo na Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média, e a imagem única foi 25% pior para público novo e 9% melhor no remarketing. Catálogos com menos de 500 produtos renderam 21% menos."
+      "note": "Puxa foto, preço e modelo direto do estoque. No estudo da Confect com 2,6 bilhões de impressões de catálogo na Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média, e a imagem única foi 25% pior para público novo e 9% melhor no remarketing. Catálogos com menos de 500 produtos renderam 21% menos. Para loja de carro, o anúncio de estoque automotivo atualiza sozinho preço e modelo e leva para a página de cada veículo."
     },
     {
       "name": "Carrossel",
@@ -74,7 +74,7 @@
     {
       "name": "Imagem estática",
       "trend": "steady",
-      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5."
+      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas."
     }
   ],
   "niches": [
@@ -123,6 +123,97 @@
       ]
     },
     {
+      "id": "restaurante-prato-motivo-botao",
+      "title": "Restaurante: um prato, um motivo para pedir hoje e um botão só",
+      "format": "video",
+      "formatLabel": "Vídeo vertical curto",
+      "duration": "6 a 15 s",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Restaurantes"
+      ],
+      "why": "Nos anúncios de restaurante que a Madgicx encontrou no ar em 11/11/2026, 6 de 8 eram vídeo vertical e 7 de 8 usavam um único botão (\"Pedir agora\" ou \"Saiba mais\"). O que se repete é a mesma estrutura: um prato que dá vontade, um motivo para agir já (preço por tempo limitado, prato da semana, horário estendido) e onde pedir. Nos dados de setembro de 2026 da mesma fonte, o CPM mediano de restaurantes foi de US$ 2,26, contra US$ 9,72 da média geral: dá para testar várias versões gastando pouco.",
+      "how": [
+        "Escolha UM prato por peça e grave de perto, no celular, saindo da cozinha ou sendo montado.",
+        "Na tela, no primeiro segundo: nome do prato + motivo (\"só até domingo\", \"todo quinta\", \"aberto até 23h nas férias\").",
+        "Termine com onde pedir (WhatsApp, app de entrega ou reserva) e use um botão só, coerente com isso.",
+        "Grave 3 pratos diferentes e suba como conceitos separados no mesmo conjunto; use um cupom ou link diferente por peça para saber qual trouxe pedido.",
+        "Em janeiro, troque o motivo para férias: horário de verão, almoço de família, prato leve para o calor."
+      ],
+      "hooks": [
+        "\"Feijoada de sábado: sai às 12h e acaba antes das 15h.\"",
+        "\"Quinta é dia de [prato] por R$ [valor]. Só no salão.\"",
+        "\"Férias em [cidade]? A cozinha fica aberta até as 23h.\"",
+        "\"Esse é o prato que mais sai aqui. Pede pelo WhatsApp.\""
+      ],
+      "avoid": "Vários pratos numa peça só e arte cheia de texto. Foto de banco de imagens. Prometer prazo de entrega que a cozinha não cumpre nos dias cheios. Peça centrada em bebida alcoólica sem seguir a política de álcool da Meta (público adulto, sem incentivar consumo excessivo).",
+      "sources": [
+        129
+      ]
+    },
+    {
+      "id": "carro-seminovo-walkaround-estoque",
+      "title": "Loja de carro: seminovo em vídeo do vendedor (3 pontos em 30 s) + estoque no catálogo para o início do ano",
+      "format": "video",
+      "formatLabel": "Vídeo walkaround + catálogo",
+      "duration": "20 a 40 s",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Automotivo e financiamento"
+      ],
+      "why": "Guias de 2026 para concessionárias recomendam o Reels de volta ao carro com o vendedor narrando três pontos, porque vídeo simples e real costuma render mais que comercial caprichado, e o anúncio de estoque, que atualiza sozinho. A AutoSweet observa, nos EUA, que no começo do ano o comprador de seminovo pesquisa em janeiro e fevereiro e fecha em março e abril: quem aparece com o estoque bem mostrado na pesquisa sai na frente. Troque os vídeos a cada 4 a 6 semanas.",
+      "how": [
+        "Escolha os 5 a 10 carros que mais giram e grave um vídeo de cada: o vendedor dá a volta no carro e fala de 3 pontos (estado, quilometragem, revisões ou garantia).",
+        "Na tela: modelo, ano e preço ou \"simule a parcela\", com a loja e o bairro.",
+        "Rode os vídeos como conceitos diferentes e, ao lado, o anúncio de catálogo do estoque para remarketing de quem viu os vídeos ou visitou o site.",
+        "Leve para formulário instantâneo curto ou WhatsApp, perguntando o carro de interesse e se tem usado na troca.",
+        "Troque os vídeos dos carros vendidos toda semana e o conjunto inteiro a cada 4 a 6 semanas."
+      ],
+      "hooks": [
+        "\"Esse [modelo] [ano] chegou hoje. Três coisas que você precisa ver nele.\"",
+        "\"Seminovo com revisão em dia: vou te mostrar onde conferir.\"",
+        "\"Volta rápida nesse carro: por dentro, motor e documentação.\"",
+        "\"Tá pesquisando carro para o começo do ano? Começa por esses cinco.\""
+      ],
+      "avoid": "Anunciar carro que já foi vendido. Preço ou parcela sem entrada, prazo e CET. \"Aprovação garantida\" ou \"sem consulta\". Se o Gerenciador pedir a categoria especial de crédito, a segmentação por idade, gênero e CEP fica limitada: o criativo é que faz a seleção do público.",
+      "sources": [
+        131,
+        132
+      ]
+    },
+    {
+      "id": "problema-solucao-como-funciona",
+      "title": "Problema do cliente → como a gente resolve, mostrado em 3 passos",
+      "format": "video",
+      "formatLabel": "Vídeo ou arte problema e solução",
+      "duration": "15 a 30 s, ou —",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Todos"
+      ],
+      "why": "No levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas, o tema \"problema e solução\" apareceu em todas as contas, com mediana de 31% da verba dos melhores anúncios, e o \"como funciona\" teve custo por resultado 18% menor que a média da conta, mais baixo em 7 de 11 contas. É um formato que serve para quase todo negócio local e que dá para fazer em vídeo e em arte estática, o que ajuda a diversidade criativa do conjunto.",
+      "how": [
+        "Liste 3 problemas práticos que o cliente tem antes de comprar (demora, preço que muda, não saber como funciona).",
+        "Abra com o problema escrito na tela em até 8 palavras.",
+        "Mostre a solução em 3 passos reais (\"você chama no WhatsApp → a gente avalia → você recebe/agenda\"), com imagens do lugar e da equipe.",
+        "Feche com o primeiro passo como chamada: \"manda 'quero' no WhatsApp\".",
+        "Faça a mesma ideia em vídeo e em arte 4:5, como conceitos diferentes."
+      ],
+      "hooks": [
+        "\"Orçamento que muda na hora de pagar? Aqui funciona assim.\"",
+        "\"Como funciona o pedido de [produto] em 3 passos.\"",
+        "\"Pedir [serviço] em [bairro] sem esperar dias: é assim que a gente faz.\"",
+        "\"Do WhatsApp até a entrega: 3 passos, sem surpresa.\""
+      ],
+      "avoid": "Em saúde, estética e academia, o problema não pode ser da pessoa que assiste (\"está acima do peso?\", \"tem vergonha do sorriso?\"): fale do processo, como \"marcar avaliação é demorado\". Pergunta como gancho principal: na mesma amostra, apareceu em só 5% da verba dos melhores anúncios.",
+      "sources": [
+        128
+      ]
+    },
+    {
       "id": "varejo-natal-presente-prazo",
       "title": "Varejo no Natal: guia de presentes por faixa de preço e, a partir de 15/12, \"ainda dá tempo, retire hoje\"",
       "format": "carrossel",
@@ -158,45 +249,13 @@
       ]
     },
     {
-      "id": "varejo-comprador-atrasado-pov",
-      "title": "Varejo e pet: o comprador atrasado (\"ainda falta um presente\")",
-      "format": "ugc",
-      "formatLabel": "Vídeo UGC (ponto de vista)",
-      "duration": "10 a 20 s",
-      "ratio": "9:16",
-      "status": "novo",
-      "niches": [
-        "Varejo e lojas",
-        "Pet"
-      ],
-      "why": "Na última semana antes do Natal, o anúncio que converte é o que resolve o atraso de quem ainda não comprou. A Influencer Marketing Hub lista o \"ponto de vista do comprador de última hora\" como o formato para quem está perto do prazo, indicado para quem oferece entrega rápida comprovada, retirada ou presente digital, e manda abrir com a data-limite real enquanto ela vale e trocar para retirada ou vale-presente depois. No guia da Meta para pequenos negócios, 85% dos compradores que usam os apps da Meta já compraram na loja física depois de ver o produto nas redes.",
-      "how": [
-        "Grave no celular, em primeira pessoa: alguém entra na loja com pressa, pega 2 ou 3 opções na prateleira e mostra o preço.",
-        "Primeiro segundo com texto grande: \"Falta 1 presente?\" e a data ou horário real (\"entrega até dia 22\" ou \"retire hoje até as 20h\").",
-        "Feche com o vendedor embrulhando e o endereço ou o botão do WhatsApp.",
-        "Tenha duas versões prontas: uma com prazo de entrega (até o último dia que a loja cumpre) e outra só com retirada e vale-presente, para subir no dia seguinte.",
-        "Pet shop: mesmo roteiro com o presente do bicho (caminha, brinquedo, kit banho) e \"o pet também ganha presente\"."
-      ],
-      "hooks": [
-        "\"Faltam [x] dias pro Natal e eu ainda não comprei o presente da minha sogra.\"",
-        "\"Esqueceu alguém? Passa aqui, embrulho na hora.\"",
-        "\"Pedido até dia [x] chega antes do Natal. Depois disso, retira aqui na loja.\"",
-        "\"O presente do [nome do pet] eu resolvi em 5 minutos.\""
-      ],
-      "avoid": "Prazo que a loja não cumpre, contagem regressiva que reinicia e \"últimas unidades\" falso. Ator de banco de imagens. Continuar anunciando entrega depois do último dia possível: troque a peça para retirada.",
-      "sources": [
-        126,
-        125
-      ]
-    },
-    {
       "id": "varejo-separa-pra-mim-whatsapp",
       "title": "Varejo: \"separa pra mim\" pelo WhatsApp e retira na loja",
       "format": "stories",
       "formatLabel": "Stories / Reels para WhatsApp",
       "duration": "6 a 15 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Varejo e lojas",
         "Pet"
@@ -225,7 +284,7 @@
       "formatLabel": "Carrossel ou imagem + WhatsApp",
       "duration": "—",
       "ratio": "4:5 e 9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Estética"
       ],
@@ -254,7 +313,7 @@
       "formatLabel": "Vídeo educativo (especialista)",
       "duration": "15 a 30 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Estética",
         "Saúde e odontologia"
@@ -308,67 +367,6 @@
         82,
         83,
         84
-      ]
-    },
-    {
-      "id": "estetica-profissional-explica",
-      "title": "Estética: a profissional explica o procedimento na própria sala",
-      "format": "video",
-      "formatLabel": "Vídeo educativo (especialista)",
-      "duration": "20 a 40 s",
-      "ratio": "9:16",
-      "status": "em-alta",
-      "niches": [
-        "Estética",
-        "Saúde e odontologia"
-      ],
-      "why": "Em clínicas de estética, vídeo com a profissional explicando, gravado na sala de atendimento, e vídeo de celular com cara de orgânico costumam render mais que peça muito produzida, segundo levantamento da Web Tonic. Falar do procedimento e do cuidado, em vez do resultado no corpo de alguém, também é o caminho mais seguro com a política da Meta e com as normas dos conselhos profissionais no Brasil.",
-      "how": [
-        "A profissional responde, na sala, uma dúvida comum: quanto tempo dura a sessão, como é o preparo, quando volta à rotina.",
-        "Mostre o equipamento, a higienização e o ambiente, sem cena de agulha ou sangue.",
-        "Escreva na tela o nome do procedimento e \"avaliação com [nome], [bairro]\".",
-        "Grave 3 ou 4 dúvidas diferentes e rode como conceitos separados no mesmo conjunto."
-      ],
-      "hooks": [
-        "\"Quanto tempo dura uma sessão de [procedimento]? Vou te mostrar aqui na sala.\"",
-        "\"O que acontece na sua primeira avaliação com a gente.\"",
-        "\"3 perguntas que eu mais escuto sobre [procedimento].\""
-      ],
-      "avoid": "Antes e depois, promessa de resultado (\"tire 10 anos\") e qualquer frase sobre a aparência de quem assiste (\"Cansada das suas rugas?\"). Cena explícita do procedimento. Depoimento de paciente sobre resultado: além da Meta, muitos conselhos profissionais proíbem.",
-      "sources": [
-        58,
-        61
-      ]
-    },
-    {
-      "id": "odonto-depoimento-curto",
-      "title": "Clínica odontológica: depoimento curto do paciente sobre o atendimento (não sobre o problema)",
-      "format": "ugc",
-      "formatLabel": "Vídeo UGC (depoimento)",
-      "duration": "até 15 s (versão longa até 30 s)",
-      "ratio": "9:16",
-      "status": "em-alta",
-      "niches": [
-        "Saúde e odontologia",
-        "Estética"
-      ],
-      "why": "Num levantamento da Web Tonic sobre anúncios de odontologia, o vídeo de depoimento teve o menor custo por paciente entre os formatos (US$ 25 a 60, citando análise da Dentalbase), à frente do carrossel e da oferta por tempo limitado. A mesma fonte indica vídeo vertical curto, abaixo de 30 s, e oferta de primeira consulta bem definida como o que mais reduz custo, e recomenda trocar o criativo a cada 4 a 6 semanas. São números de fornecedor dos EUA, use como direção, não como meta.",
-      "how": [
-        "Peça autorização por escrito ao paciente para uso de imagem e voz (LGPD) e confira as regras do CFO para publicidade antes de publicar.",
-        "Grave no celular, na recepção ou na saída da consulta, com 1 pergunta: \"como foi ser atendido aqui?\".",
-        "Corte em até 15 s com a melhor frase sobre o atendimento (pontualidade, explicação, preço claro), legenda grande e o nome da clínica no fim.",
-        "Feche com a oferta de avaliação e o bairro, levando para o WhatsApp com horário sugerido.",
-        "Grave 3 ou 4 pacientes diferentes: cada um conta como conceito diferente na nota de diversidade criativa."
-      ],
-      "hooks": [
-        "\"Eu achei que ia sair daqui sem entender nada. Me explicaram tudo.\"",
-        "\"Fui atendida no horário e já saí sabendo quanto ia custar.\"",
-        "\"A [nome da clínica] em [bairro] foi indicação da minha irmã. Agora eu indico.\""
-      ],
-      "avoid": "Depoimento que fala da condição de quem assiste (\"se você também tem vergonha do sorriso\") ou que promete resultado. Close de boca, procedimento ou antes e depois sem checar as regras do conselho. Paciente sem autorização assinada. Mandar o tipo de tratamento para o pixel ou para listas de clientes. O Código de Ética Odontológica considera infração anunciar preço, serviço ou consulta gratuita, forma de pagamento, desconto e vale-presente, e expor paciente identificável sem autorização; depoimento sobre o atendimento, sem números, é o caminho mais seguro.",
-      "sources": [
-        91,
-        119
       ]
     },
     {
@@ -464,7 +462,7 @@
     },
     {
       "id": "restaurante-reveillon-lugar-garantido",
-      "title": "Restaurante: réveillon e 1º de janeiro com lugar pago antecipado",
+      "title": "Restaurante: ceia por encomenda e réveillon com lugar pago antecipado",
       "format": "video",
       "formatLabel": "Vídeo curto + Stories",
       "duration": "10 a 20 s",
@@ -475,6 +473,7 @@
       ],
       "why": "Depois da encomenda de Natal, a próxima venda do restaurante é a noite de 31 e o dia 1º. A SevenRooms recomenda vender data especial como lugar pago antecipadamente, com menu fechado e adicionais escolhidos na reserva: em dados dos EUA, 63% dos clientes pagariam mais por um menu de comemoração e reservas com adicional pago antes renderam 16% a mais por pessoa. A TouchBistro (atualizada em 24/11) lista o que costuma encher a casa: menu degustação, festa com tema, open de drinks com opção sem álcool e o almoço de 1º de janeiro com comida de conforto. Vídeo do salão arrumado mostra o que a pessoa está comprando melhor que arte com texto.",
       "how": [
+        "Para a ceia de Natal e de Ano-Novo por encomenda, ponha na peça o cardápio, quantas pessoas serve, o preço e a data-limite do pedido, e ofereça horários de retirada espalhados para não acumular tudo num só.",
         "Monte 1 pacote fechado (menu, horário, valor por pessoa) e 1 ou 2 adicionais para escolher na reserva (espumante, mesa com vista, drinks).",
         "Grave 10 a 20 s do salão sendo decorado ou da mesa posta, com o pacote e o valor na tela no primeiro segundo.",
         "Leve para o WhatsApp ou link de reserva com sinal via Pix: lugar garantido só com o sinal pago.",
@@ -485,12 +484,14 @@
         "\"Réveillon sem lavar louça: menu completo e mesa garantida. Vagas para [x] mesas.\"",
         "\"Olha como vai ficar o salão no dia 31.\"",
         "\"1º de janeiro: a gente abre, você só aparece. Almoço de ressaca a partir das 12h.\"",
-        "\"Quer a mesa da janela na virada? Ela vai com o sinal.\""
+        "\"Quer a mesa da janela na virada? Ela vai com o sinal.\"",
+        "\"Ceia para 6 pessoas, pronta para buscar no dia 24. Pedidos até dia 20.\""
       ],
-      "avoid": "\"Últimas vagas\" que não são as últimas. Foto de salão de banco de imagens. Peça centrada em bebida alcoólica: siga a política de álcool da Meta (só para público adulto, sem incentivar consumo excessivo) e ofereça a opção sem álcool. Vender mais lugares do que a cozinha aguenta.",
+      "avoid": "\"Últimas vagas\" que não são as últimas. Foto de salão de banco de imagens. Peça centrada em bebida alcoólica: siga a política de álcool da Meta (só para público adulto, sem incentivar consumo excessivo) e ofereça a opção sem álcool. Vender mais lugares do que a cozinha aguenta. Aceitar mais encomendas do que a cozinha entrega no prazo.",
       "sources": [
         115,
-        116
+        116,
+        130
       ]
     },
     {
@@ -567,34 +568,9 @@
       "url": "https://prioritypixels.co.uk/insights/facebook-ads-for-b2b-what-works-in-2026/"
     },
     {
-      "id": 58,
-      "title": "How Medical Spa & Aesthetics Businesses Use Ad Creative in 2026 (Web Tonic, atualizado 9/10/2026)",
-      "url": "https://www.webtonic.io/blog/medical-spa-ad-creative-statistics"
-    },
-    {
-      "id": 61,
-      "title": "Tráfego pago para clínica, estética e saúde (ValorFinal, atualizado 6/11/2026)",
-      "url": "https://valorfinal.com.br/cursos/trafego-pago/estrategia-por-tipo-de-negocio/clinica-estetica-saude"
-    },
-    {
-      "id": 66,
-      "title": "How Long Do Ads Run? Data From Meta's and Google's Ad Libraries (SociaVault, 16/11/2026)",
-      "url": "https://sociavault.com/blog/how-long-do-ads-run"
-    },
-    {
-      "id": 67,
-      "title": "The Longest-Running Facebook Ads (2026), by Industry (AdMakeAI, dados de 18/11/2026)",
-      "url": "https://admakeai.com/ad-insights/longest-running-ads"
-    },
-    {
       "id": 69,
       "title": "Anatomy of a Scaling Meta Ad: 10.000 criativos que escalaram em 2026 (Winning Hunter, 15/9/2026)",
       "url": "https://winninghunter.com/tr/blog/anatomy-of-a-scaling-meta-ad"
-    },
-    {
-      "id": 70,
-      "title": "Black Friday Facebook Ads 2026: Q4 Meta Playbook (Segwise, 3/11/2026)",
-      "url": "https://segwise.ai/blog/black-friday-facebook-ads-2026"
     },
     {
       "id": 80,
@@ -622,19 +598,9 @@
       "url": "https://www.phyron.com/resources/twelve-vehicle-ad-dos-and-donts-you-need-to-know-before-your-next-campaign"
     },
     {
-      "id": 89,
-      "title": "2026 Meta & Facebook updates and news (SocialBee, atualizado 23/11/2026)",
-      "url": "https://socialbee.com/blog/meta-facebook-updates-news/"
-    },
-    {
       "id": 90,
       "title": "January Gym Ad Strategy: Maximizing New Year Resolution Traffic (Stackmatix, 6/9/2026)",
       "url": "https://www.stackmatix.com/blog/gym-january-new-year-ad-strategy"
-    },
-    {
-      "id": 91,
-      "title": "Dental Ad Creative Statistics & Data 2026 (Web Tonic, atualizado 9/10/2026)",
-      "url": "https://www.webtonic.io/blog/dental-ad-creative-statistics"
     },
     {
       "id": 92,
@@ -645,21 +611,6 @@
       "id": 93,
       "title": "Meta Ads: Why creative diversity matters more than volume (Search Engine Land)",
       "url": "https://searchengineland.com/meta-ads-creative-diversity-485751"
-    },
-    {
-      "id": 95,
-      "title": "Meta Ads Now Show How Each Creative Performs (Fit Small Business)",
-      "url": "https://fitsmallbusiness.com/sales-marketing/meta-ads-creative-performance-by-asset/"
-    },
-    {
-      "id": 96,
-      "title": "Restaurante e delivery: estratégia de tráfego pago (ValorFinal, atualizado 6/11/2026)",
-      "url": "https://valorfinal.com.br/cursos/trafego-pago/estrategia-por-tipo-de-negocio/restaurante-e-delivery"
-    },
-    {
-      "id": 97,
-      "title": "Restaurant Facebook Ads: A 2026 ROI Playbook (Sovran, atualizado 25/10/2026)",
-      "url": "https://sovran.ai/blog/restaurant-facebook-ads"
     },
     {
       "id": 98,
@@ -682,44 +633,9 @@
       "url": "https://www.smartly.io/resources/2026-holiday-advertising-trends-5-ways-to-adapt"
     },
     {
-      "id": 102,
-      "title": "Meta Ads Updates 2026: What They Mean for Your Creative (Segwise, atualizado 25/11/2026)",
-      "url": "https://segwise.ai/blog/meta-ads-updates"
-    },
-    {
-      "id": 104,
-      "title": "How Long Do Facebook Ads Run? Meta Ad Statistics 2026 (ShortsIntel, 1/11/2026)",
-      "url": "https://www.shortsintel.com/statistics/meta-ad-longevity"
-    },
-    {
-      "id": 105,
-      "title": "Meta's New Creative Diversity Score Is Live in Ads Manager (Common Thread Collective, 9/9/2026)",
-      "url": "https://commonthreadco.com/blogs/coachs-corner/metas-new-creative-diversity-score-is-live-in-ads-manager-what-ecommerce-brands-must-act-on-now"
-    },
-    {
-      "id": 106,
-      "title": "Facebook Ads For Pet Stores: The Complete 2026 Strategy Guide (Graphed, 6/6/2026)",
-      "url": "https://graphed.com/blog/facebook-ads-for-pet-stores"
-    },
-    {
-      "id": 107,
-      "title": "Meta Ads for Pet Product Brands: Strategy and Creative (MHI Media, 1/11/2026)",
-      "url": "https://mhigrowthengine.com/blog/meta-ads-for-pet-product-brands/"
-    },
-    {
       "id": 108,
       "title": "Fitness Facebook Ads Statistics 2026 (Web Tonic, atualizado 9/10/2026)",
       "url": "https://www.webtonic.io/blog/fitness-facebook-ads-statistics"
-    },
-    {
-      "id": 109,
-      "title": "The Gym Owner's Guide to Paid Ads in 2026 (Two-Brain Business, 27/5/2026)",
-      "url": "https://twobrainbusiness.com/paid-ads-guide/"
-    },
-    {
-      "id": 112,
-      "title": "Meta Ads Updates: Every Change That Matters (Sweat Pants Agency, atualizado 27/11/2026)",
-      "url": "https://sweatpantsagency.com/meta-ads-updates"
     },
     {
       "id": 115,
@@ -772,9 +688,34 @@
       "url": "https://www.socialmediatoday.com/news/meta-shares-holiday-2026-tips-for-small-businesses/826785/"
     },
     {
-      "id": 126,
-      "title": "Holiday UGC Ad Creatives: 10 Shotlists for Black Friday, Christmas, and Peak Season (Influencer Marketing Hub, atualizado 6/11/2026)",
-      "url": "https://influencermarketinghub.com/ugc-ad-creatives-holidays/"
+      "id": 127,
+      "title": "Meta Ads Updates: December 2026 Changelog for Media Buyers (AdMakeAI, 7/12/2026)",
+      "url": "https://admakeai.com/blog/meta-ads-updates-december-2026"
+    },
+    {
+      "id": 128,
+      "title": "What the Best-Performing Meta Ads Have in Common: 2026 Data From 483 Top Creatives (Biddyco, 27/9/2026)",
+      "url": "https://www.biddyco.com/blog-posts/best-performing-meta-ads"
+    },
+    {
+      "id": 129,
+      "title": "Restaurant Ad Examples That Fill Tables on Facebook (Madgicx, atualizado 12/11/2026)",
+      "url": "https://madgicx.com/blog/restaurant-ad-examples"
+    },
+    {
+      "id": 130,
+      "title": "Da Black Friday ao Réveillon, restaurantes adaptam estratégias para atrair clientes (ABC da Comunicação, 25/11/2026)",
+      "url": "https://www.abcdacomunicacao.com.br/da-black-friday-ao-reveillon-restaurantes-adaptam-estrategias-para-atrair-clientes/"
+    },
+    {
+      "id": 131,
+      "title": "Here's Why Q1 Is the Best Time to Win Used Car Buyers (AutoSweet, 26/1/2026)",
+      "url": "https://www.autosweet.com/blog/heres-why-q1-is-the-best-time-to-win-used-car-buyers/"
+    },
+    {
+      "id": 132,
+      "title": "Facebook Marketing for Car Dealers: A Strategic Guide (AGrowth)",
+      "url": "https://agrowth.io/blogs/knowledge/facebook-marketing-for-car-dealers"
     }
   ]
 }
