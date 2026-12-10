@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-09T07:00:00-03:00",
-  "edition": "9 de dezembro de 2026",
-  "summary": "Sem mudança relevante da Meta desde a edição de ontem: as buscas desta terça não acharam anúncio oficial novo em anúncios, medição ou cobrança. Continuam valendo os pontos da semana: verifique as contas de anúncio dos clientes que receberam aviso de 'desempenho limitado', confira se as regras de valor ainda deixam reduzir o lance acima de 50% e, se não quiser carrosséis com coleção no Reels a partir de 11/12, desligue em 'Opções de exibição do formato'. Os novos Termos Comerciais seguem suspensos e a API continua na v27.0.",
+  "updatedAt": "2026-12-10T07:00:00-03:00",
+  "edition": "10 de dezembro de 2026",
+  "summary": "Sem anúncio oficial novo da Meta em anúncios, medição ou cobrança desde ontem; várias fontes (PPC Land, Jon Loomer, páginas da própria Meta) não puderam ser lidas nesta rodada, então a busca ficou limitada a resumos de agências. Único ajuste: um resumo de agência diz que a ajuda da Meta agora afirma que não dá para desligar promoções automáticas em um anúncio só, apenas na conta, no Commerce Manager. Para clientes com catálogo, confira 'Ofertas detectadas' no Commerce Manager. Seguem valendo: o aviso de 'desempenho limitado', o possível limite de 50% nas regras de valor e os carrosséis com coleção no Reels a partir de 11/12 (desligue em 'Opções de exibição do formato'). Termos Comerciais suspensos; API na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -45,6 +45,14 @@
       "sources": [
         16,
         73
+      ]
+    },
+    {
+      "date": "2027-06-30",
+      "title": "Relato: WhatsApp passa a cobrar em reais no Brasil",
+      "text": "Segundo cronologia do AdMakeAI, sem link oficial da Meta, a cobrança do WhatsApp Business no Brasil passa a ser em BRL em 30/06/2027. Confirme no gerenciador da WhatsApp quando a Meta divulgar.",
+      "sources": [
+        83
       ]
     }
   ],
@@ -525,9 +533,9 @@
       "region": "Global",
       "confirmed": false,
       "summary": "Um especialista mostrou no Commerce Manager a opção 'Ofertas detectadas', que deixa a Meta mostrar nos anúncios ofertas encontradas no site e em outros anúncios.",
-      "what": "Segundo post no LinkedIn de um especialista em anúncios da Meta, relatado pelo PPC Land, em Commerce Manager > Configurações > Merchandising de ofertas há a caixa 'Ofertas detectadas' (em Todos os anúncios) e, para anúncios que levam à loja ou à navegação de produtos, 'Eventos de liquidação' e 'Nomes de eventos sazonais'. Ao duplicar um anúncio, a Meta avisa que promoções elegíveis podem aparecer no anúncio novo mesmo com promoções desligadas no original. A Meta não comentou e não se sabe se vem ligado por padrão; na conta mostrada as três caixas estavam marcadas. Em 7/12 a AdMake AI mostrou que a página de ajuda da Meta sobre promoções agora diz que não é possível desligar promoções em um único anúncio (em janeiro dizia para desmarcar 'Códigos promocionais'); o único botão de desligar é 'Ofertas detectadas', no nível da conta, no Commerce Manager.",
+      "what": "Segundo post no LinkedIn de um especialista em anúncios da Meta, relatado pelo PPC Land, em Commerce Manager > Configurações > Merchandising de ofertas há a caixa 'Ofertas detectadas' (em Todos os anúncios) e, para anúncios que levam à loja ou à navegação de produtos, 'Eventos de liquidação' e 'Nomes de eventos sazonais'. Ao duplicar um anúncio, a Meta avisa que promoções elegíveis podem aparecer no anúncio novo mesmo com promoções desligadas no original. A Meta não comentou e não se sabe se vem ligado por padrão; na conta mostrada as três caixas estavam marcadas. Em 7/12 a AdMake AI mostrou que a página de ajuda da Meta sobre promoções agora diz que não é possível desligar promoções em um único anúncio (em janeiro dizia para desmarcar 'Códigos promocionais'); o único botão de desligar é 'Ofertas detectadas', no nível da conta, no Commerce Manager. Atualização de 10/12: segundo o AdMakeAI, a página de ajuda da Meta lida em 7/12 diz que 'não dá para desligar promoções em um único anúncio' (em janeiro dizia para desmarcar a caixa de códigos promocionais) e que 'Ofertas detectadas' fica só no nível da conta, em Commerce Manager > Merchandising de ofertas. Não consegui abrir a página da Meta, então o texto não foi confirmado diretamente.",
       "effect": "Um anúncio pode sair com desconto ou condição que o cliente não autorizou ou que já acabou, o que gera reclamação e risco com o Código de Defesa do Consumidor, principalmente em varejo e e-commerce na Black Friday.",
-      "action": "Abra o Commerce Manager dos clientes com catálogo e desmarque 'Ofertas detectadas' se o cliente não quer promoções automáticas, porque não dá mais para desligar só em um anúncio. Confira a prévia dos anúncios copiados.",
+      "action": "Abra o Commerce Manager dos clientes com catálogo e desmarque 'Ofertas detectadas' se o cliente não quer promoções automáticas: agora o controle parece ser só da conta, não de cada anúncio. Confira a prévia dos anúncios copiados.",
       "sources": [
         41,
         46,
