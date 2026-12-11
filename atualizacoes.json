@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-10T07:00:00-03:00",
-  "edition": "10 de dezembro de 2026",
-  "summary": "Sem anúncio oficial novo da Meta em anúncios, medição ou cobrança desde ontem. Único ajuste: um resumo de agência diz que a ajuda da Meta agora afirma que não dá para desligar promoções automáticas em um anúncio só, apenas na conta, no Commerce Manager. Para clientes com catálogo, confira 'Ofertas detectadas' no Commerce Manager. Seguem valendo: o aviso de 'desempenho limitado', o possível limite de 50% nas regras de valor e os carrosséis com coleção no Reels a partir de 11/12 (desligue em 'Opções de exibição do formato'). Termos Comerciais suspensos; API na v27.0.",
+  "updatedAt": "2026-12-11T07:30:00-03:00",
+  "edition": "11 de dezembro de 2026",
+  "summary": "Sem anúncio oficial novo da Meta em anúncios, medição ou cobrança desde a última edição; só duas observações de mercado entraram (CPM recorde nos EUA em novembro e relatos de bloqueios de contas, ambos não confirmados pela Meta). Hoje (11/12) começa a valer, segundo relato de agência, a entrega de carrosséis com coleção no Reels: revise a prévia ou desligue em 'Opções de exibição do formato'. O pixel com medição no aparelho teve ativação não confirmada pela Meta: confira em cada cliente. Termos Comerciais seguem suspensos; API na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -57,6 +57,42 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-07-cpm-facebook-novembro",
+      "date": "2026-12-07",
+      "firstSeen": "2026-12-11",
+      "title": "Relato: CPM do Facebook nos EUA chegou a US$ 25,32 em novembro, 55% acima de um ano antes",
+      "category": "algoritmo",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "EUA",
+      "confirmed": false,
+      "summary": "Dados de terceiros (Birch) citados em resumo de mercado mostram custo por mil recorde na Black Friday, com semana de 30/11 em US$ 29,10 (provisório).",
+      "what": "A AdMake AI cita dados da Birch: o CPM médio do Facebook nos EUA em novembro de 2026 foi de US$ 25,32, alta de 55% sobre novembro de 2025 e de 17,9% sobre outubro. A semana de 23/11 ficou em US$ 29,81 contra US$ 18,40 no ano anterior. São dados dos EUA, de fonte privada, não da Meta.",
+      "effect": "Mostra a pressão de leilão no fim de ano. No Brasil não há número equivalente na fonte, mas a lógica de custo por mil mais alto em dezembro tende a valer.",
+      "action": "Ao explicar custo por mil mais alto em dezembro, use isso só como referência de mercado dos EUA, não como número do Brasil; compare cada conta com o próprio histórico de 2025.",
+      "sources": [
+        83
+      ]
+    },
+    {
+      "id": "2026-11-18-bloqueios-contas-lote",
+      "date": "2026-11-18",
+      "firstSeen": "2026-12-11",
+      "title": "Relato: bloqueios de contas de anúncio em lote, inclusive de agências, em meados de novembro",
+      "category": "politicas",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Anunciantes relatam bloqueios em lote por volta de 18/11; a página de status da Meta não mostrava nada e a Meta não confirmou.",
+      "what": "O resumo da AdMake AI registra relatos de anunciantes de bloqueios de contas em lote, incluindo agências, por volta de 18/11/2026. Não há comunicado da Meta; o resumo diz que a página de status não indicava incidente.",
+      "effect": "Se acontecer, campanhas param sem aviso e a conta pode ficar horas ou dias fora do ar.",
+      "action": "Mantenha a verificação do negócio em dia e tenha um segundo acesso de administrador e uma forma de pagamento válida em cada conta; guarde o caminho para pedir revisão.",
+      "sources": [
+        83
+      ]
+    },
     {
       "id": "2026-12-02-regras-valor-posicionamento",
       "date": "2026-12-02",
@@ -561,27 +597,6 @@
       ]
     },
     {
-      "id": "2026-11-12-pixel-medicao-aparelho",
-      "date": "2026-11-12",
-      "firstSeen": "2026-10-30",
-      "title": "Pixel passou a medir conversões no aparelho do cliente desde 12/11, ligado por padrão",
-      "category": "medicao",
-      "impact": "alto",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Uma nova opção do pixel, já ligada em todas as contas que enviam eventos, deve fazer a Meta atribuir mais vendas às campanhas.",
-      "what": "Desde 12/11/2026, conforme o aviso da Meta aos anunciantes, a opção \"Medir conversões nos dispositivos dos clientes\" passa a valer em todo conjunto de dados que já envia eventos pelo pixel ou pela API de Conversões. Parte das compras no site é cruzada no próprio aparelho, usando o e-mail que o cliente deu à empresa. Segundo relatos citando a central de ajuda, não vale na União Europeia e no Reino Unido, exige o pixel direto na página e site com login por e-mail ou celular. A janela de atribuição não muda.",
-      "effect": "O Gerenciador pode passar a mostrar mais compras atribuídas do que antes, bem na Black Friday, sem que as vendas reais tenham subido na mesma proporção. A Meta não disse se essas conversões a mais entram na otimização dos lances.",
-      "action": "Compare as vendas reais por dia de cada cliente de e-commerce com as compras do Gerenciador e com os números de antes de 12/11. A opção pode ser desligada em Gerenciador de Eventos > Fontes de dados > pixel > Configurações; mantenha a API de Conversões ligada e evite mudanças grandes nas campanhas até 18/11.",
-      "sources": [
-        14,
-        15,
-        47,
-        48
-      ]
-    },
-    {
       "id": "2026-10-31-sdk-19-eventos-app",
       "date": "2026-10-31",
       "firstSeen": "2026-11-04",
@@ -600,6 +615,170 @@
       ]
     },
     {
+      "id": "2026-10-12-exclusao-clientes-730-dias",
+      "date": "2026-10-12",
+      "firstSeen": "2026-11-04",
+      "title": "Relato: 'Adquirir novos clientes' exclui sozinho quem comprou nos últimos 730 dias",
+      "category": "publicos",
+      "impact": "baixo",
+      "status": "em-teste",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Jon Loomer relatou que, ao escolher 'Adquirir novos clientes', a Meta passou a excluir automaticamente clientes dos dados de conversão dos últimos 730 dias.",
+      "what": "Relato de um especialista (não confirmado pela Meta): em campanhas de vendas com a opção 'Adquirir novos clientes', aparece a exclusão 'Clientes dos seus dados de conversão (730 dias)'.",
+      "effect": "A campanha pode deixar de falar com quem já comprou, o que muda os números de clientes que vivem de recompra (pet shop, estética, varejo).",
+      "action": "Ao montar campanhas de novos clientes, confira na tela de público quais exclusões vieram marcadas e se fazem sentido para o cliente.",
+      "sources": [
+        34
+      ]
+    },
+    {
+      "id": "2026-10-08-bloqueio-links-tiktok",
+      "date": "2026-10-08",
+      "firstSeen": "2026-11-04",
+      "title": "Anúncios com link para o TikTok foram proibidos em alguns países",
+      "category": "politicas",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "EUA, Canadá, Egito, Indonésia, Japão, Tailândia e Vietnã",
+      "confirmed": false,
+      "summary": "Segundo a Bloomberg, citada pela AdMake, a Meta proibiu anúncios que levam ao TikTok nos EUA, Canadá, Egito, Indonésia, Japão, Tailândia e Vietnã.",
+      "what": "A regra vale desde 8/10 nos países citados. O Brasil não está na lista.",
+      "effect": "Nenhum efeito nas contas que anunciam só no Brasil.",
+      "action": "Nada a fazer por enquanto. Evite usar o TikTok como destino de anúncios na Meta caso a regra chegue ao Brasil.",
+      "sources": [
+        34
+      ]
+    },
+    {
+      "id": "2026-10-07-revisao-pagina-destino",
+      "date": "2026-10-07",
+      "firstSeen": "2026-11-04",
+      "title": "Revisão de anúncios olha também para a página para onde o anúncio leva",
+      "category": "politicas",
+      "impact": "medio",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "A Meta disse que a revisão dos anúncios considera para onde o anúncio leva, e não só o que ele mostra.",
+      "what": "Em comunicado de 7/10, a Meta afirmou que a análise dos anúncios leva em conta o destino (site, página de captura, conversa) e não apenas a imagem, o vídeo e o texto.",
+      "effect": "Anúncio com criativo dentro das regras pode ser reprovado ou restringido por causa da página de destino: promessas de resultado em clínica, estética, financiamento ou renda, antes e depois, preços enganosos.",
+      "action": "Revise as páginas de destino dos clientes de saúde, estética e financiamento com o mesmo cuidado dos criativos. Quando um anúncio for reprovado sem motivo aparente no criativo, confira primeiro a página.",
+      "sources": [
+        34
+      ]
+    },
+    {
+      "id": "2026-10-06-video-de-imagem-creative-studio",
+      "date": "2026-10-06",
+      "firstSeen": "2026-11-03",
+      "title": "Advantage+ transforma imagem estática em vídeo e Ads Creative Studio abre para mais anunciantes",
+      "category": "anuncios",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Já dá para gerar vídeo a partir de fotos estáticas no Advantage+, e o Ads Creative Studio, com edição de vídeo por IA, chegou a mais contas.",
+      "what": "A Meta anunciou em 6/10, com validade para o Brasil, que a geração de vídeo a partir de imagens estáticas no Advantage+ está disponível, e ampliou o Ads Creative Studio, que cria conceitos e variações de vídeo e permite editar gancho, áudio, duração dos trechos, texto sobreposto, legendas e cena final. Anunciantes com catálogo em beta podem transformar fotos de produto em vídeos em escala.",
+      "effect": "Negócios locais que só têm foto (restaurantes, lojas, clínicas) conseguem testar vídeo em Reels sem produção. Por outro lado, vídeos gerados pela IA podem sair do tom da marca.",
+      "action": "Teste o vídeo gerado a partir das melhores imagens de clientes que só anunciam com foto, e revise a prévia antes de publicar. Não aprove animações em anúncios de saúde ou estética sem conferir se não mudam o resultado mostrado.",
+      "sources": [
+        31,
+        33
+      ]
+    },
+    {
+      "id": "2026-10-06-publico-por-ia-segmentacao",
+      "date": "2026-10-06",
+      "firstSeen": "2026-11-03",
+      "title": "Segmentação detalhada vai aceitar descrição do público em texto até o fim do ano",
+      "category": "publicos",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "A Meta promete para até o fim de 2026 a descoberta de público por IA na segmentação detalhada, a partir de uma descrição em linguagem natural.",
+      "what": "No mesmo anúncio de 6/10, a Meta disse que até o final do ano a segmentação detalhada vai sugerir interesses a partir de uma descrição do público escrita em texto. Também testa um rótulo único de público para excluir um grupo inteiro de clientes atuais.",
+      "effect": "Pode acelerar a montagem de públicos para nichos locais, mas a sugestão ainda passa pelo Advantage+ público, que pode ampliar além do descrito.",
+      "action": "Nada a fazer agora. Quando aparecer, compare as sugestões da IA com os interesses que já funcionam em cada nicho antes de trocar.",
+      "sources": [
+        31
+      ]
+    },
+    {
+      "id": "2026-10-21-whatsapp-mensagens-marketing-api",
+      "date": "2026-10-21",
+      "firstSeen": "2026-11-02",
+      "title": "Mensagens de marketing do WhatsApp vão sair da Cloud API em 13/10/2027",
+      "category": "api",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Disparos de marketing pelo WhatsApp terão de passar pela Marketing Messages API, não mais pela Cloud API.",
+      "what": "A Meta anunciou no blog de desenvolvedores, em 21/10, que as mensagens de marketing deixam de ser enviadas pela Cloud API e passam para a Marketing Messages API, com desligamento em 13/10/2027.",
+      "effect": "Não muda nada agora. Clientes que fazem disparos de ofertas pelo WhatsApp por plataforma de atendimento vão depender da migração do fornecedor.",
+      "action": "Pergunte à plataforma de WhatsApp dos clientes se ela já usa a Marketing Messages API. Há prazo até outubro de 2027.",
+      "sources": [
+        27
+      ]
+    },
+    {
+      "id": "2026-10-21-creator-marketing-hub",
+      "date": "2026-10-21",
+      "firstSeen": "2026-11-02",
+      "title": "Central de marketing com criadores chegou a todos os anunciantes",
+      "category": "anuncios",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "A Meta diz que anúncios de parceria cresceram mais de 97% em um ano e liberou para todos a ferramenta de achar criadores e ativar anúncios com eles.",
+      "what": "Na divulgação de resultados de 21/10, a Meta informou que os anúncios de parceria com criadores cresceram mais de 97% e passaram de US$ 15 bilhões por ano, e que o Creator Marketing Hub (busca de criadores, organização de conteúdo e ativação de anúncios de parceria) foi liberado para todos os anunciantes, com mais de 10 milhões de criadores para encontrar.",
+      "effect": "Fica mais fácil achar influenciadores locais e transformar posts deles em anúncios de parceria sem depender de agência de influência.",
+      "action": "Para restaurantes, estética, academias e pet shops, teste um anúncio de parceria com um criador local da cidade e compare o custo por resultado com os criativos da marca.",
+      "sources": [
+        29
+      ]
+    },
+    {
+      "id": "2026-10-19-publico-por-criativo",
+      "date": "2026-10-19",
+      "firstSeen": "2026-11-02",
+      "title": "API permite definir idade e gênero para cada criativo do anúncio",
+      "category": "publicos",
+      "impact": "medio",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Em vez de segmentar só no conjunto, dá para indicar a faixa de idade e o gênero mais adequados para cada imagem ou vídeo.",
+      "what": "A Meta adicionou à Marketing API, para todas as versões, a opção de ligar no conjunto o pareamento de público por criativo (creative_audience_pairing) e informar idade e gênero no anúncio ou em cada imagem/vídeo. O exemplo da Meta: um banco indica que o vídeo de previdência combina com pessoas de 50 a 65 anos e o de poupança com todas as idades. Por enquanto a novidade veio pela API, para ferramentas de terceiros; a Meta não falou em botão no Gerenciador.",
+      "effect": "Ajuda a entrega a mostrar cada peça para quem ela foi pensada sem precisar abrir um conjunto por público, o que concentra conversões. Útil para clínicas, estética, academias e financiamento, que têm ofertas por faixa etária.",
+      "action": "Se a agência sobe anúncios por ferramenta que usa a API, pergunte ao fornecedor quando a opção chega. No Gerenciador, continue separando por conjunto até a opção aparecer lá.",
+      "sources": [
+        17,
+        25
+      ]
+    },
+    {
+      "id": "2026-10-06-videos-busca-instagram",
+      "date": "2026-10-06",
+      "firstSeen": "2026-11-02",
+      "title": "Anúncios em vídeo podem aparecer nos resultados de busca do Instagram",
+      "category": "posicionamentos",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "O posicionamento de busca do Instagram passou a aceitar vídeo único e carrossel de vídeos, com liberação gradual.",
+      "what": "Segundo o registro oficial de mudanças fora de ciclo da Marketing API, criativos de vídeo único e carrossel de vídeo podem usar o posicionamento de resultados de busca do Instagram, liberado aos poucos para todas as versões.",
+      "effect": "Mais um lugar de entrega para vídeos em campanhas com posicionamentos automáticos; pode aparecer no detalhamento por posicionamento.",
+      "action": "Confira no detalhamento por posicionamento se a busca do Instagram começou a receber verba e como está o custo por resultado ali.",
+      "sources": [
+        17
+      ]
+    },
+    {
       "id": "2026-10-28-relatorio-por-criativo",
       "date": "2026-10-28",
       "firstSeen": "2026-10-31",
@@ -615,6 +794,121 @@
       "action": "Abra o detalhamento por mídia nos anúncios com várias peças e troque as que gastam sem trazer resultado. Se a opção ainda não aparecer na conta, ela deve chegar nas próximas semanas.",
       "sources": [
         9
+      ]
+    },
+    {
+      "id": "2026-11-12-pixel-medicao-aparelho",
+      "date": "2026-11-12",
+      "firstSeen": "2026-10-30",
+      "title": "Pixel passou a medir conversões no aparelho do cliente desde 12/11, ligado por padrão",
+      "category": "medicao",
+      "impact": "alto",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Uma nova opção do pixel, já ligada em todas as contas que enviam eventos, deve fazer a Meta atribuir mais vendas às campanhas.",
+      "what": "Desde 12/11/2026, conforme o aviso da Meta aos anunciantes, a opção \"Medir conversões nos dispositivos dos clientes\" passa a valer em todo conjunto de dados que já envia eventos pelo pixel ou pela API de Conversões. Parte das compras no site é cruzada no próprio aparelho, usando o e-mail que o cliente deu à empresa. Segundo relatos citando a central de ajuda, não vale na União Europeia e no Reino Unido, exige o pixel direto na página e site com login por e-mail ou celular. A janela de atribuição não muda. Atualização de 11/12: um resumo de mercado (AdMake AI) aponta divergência — o texto diz que a medição estava programada para 12/11, mas o próprio calendário do resumo diz que a Meta nunca confirmou a ativação, e nenhum número de ganho foi publicado.",
+      "effect": "O Gerenciador pode passar a mostrar mais compras atribuídas do que antes, bem na Black Friday, sem que as vendas reais tenham subido na mesma proporção. A Meta não disse se essas conversões a mais entram na otimização dos lances.",
+      "action": "Compare as vendas reais por dia de cada cliente de e-commerce com as compras do Gerenciador e com os números de antes de 12/11. A opção pode ser desligada em Gerenciador de Eventos > Fontes de dados > pixel > Configurações; mantenha a API de Conversões ligada e evite mudanças grandes nas campanhas até 18/11. Como a ativação não foi confirmada pela Meta, confira na configuração do pixel de cada cliente se a opção está ligada antes de tirar conclusões.",
+      "sources": [
+        14,
+        15,
+        47,
+        48,
+        83
+      ]
+    },
+    {
+      "id": "2026-10-22-api-campos-novos",
+      "date": "2026-10-22",
+      "firstSeen": "2026-10-30",
+      "title": "API ganha campos de pareamento de criativo com público e de campanhas de vendas unificadas",
+      "category": "api",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Duas mudanças fora do calendário, em todas as versões, só adicionam campos.",
+      "what": "Em 19/10 a Meta adicionou à API o pareamento de criativo com público (creative_audience_pairing na automação de segmentação do conjunto, com uma persona ligada a cada anúncio). Em 22/10 adicionou o campo is_pca_unified nas campanhas, que só aceita o objetivo Vendas e não pode ser mudado depois de criado.",
+      "effect": "Sinal de que a Meta vai combinar cada criativo com um tipo de público automaticamente e unificar as campanhas de vendas. Nada foi removido.",
+      "action": "Nada a fazer agora. Se aparecer no Gerenciador uma opção de pareamento de criativo com público, teste primeiro numa conta com bastante conversão.",
+      "sources": [
+        17
+      ]
+    },
+    {
+      "id": "2026-10-21-aprendizado-black-friday",
+      "date": "2026-10-21",
+      "firstSeen": "2026-10-30",
+      "title": "Meta reforça: conjunto com menos de 50 conversões por semana fica mais caro",
+      "category": "algoritmo",
+      "impact": "medio",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Na orientação para o fim de ano, a Meta diz que conjuntos abaixo de cerca de 50 conversões semanais tiveram custo por compra 28% maior.",
+      "what": "Em orientação de 21/10 para a alta temporada, a Meta repetiu que um conjunto precisa de cerca de 50 conversões por semana para sair da fase de aprendizado e disse que os que ficaram abaixo disso pagaram 28% mais por compra. A Meta não informou amostra nem método.",
+      "effect": "Contas com orçamento espalhado em muitos conjuntos pequenos tendem a ficar presas no aprendizado e pagar mais caro nas datas fortes.",
+      "action": "Antes da Black Friday, junte conjuntos parecidos para concentrar conversões e evite editar campanhas que acabaram de sair do aprendizado. Em clientes com poucas vendas, otimize para um evento mais frequente (adicionar ao carrinho, lead, conversa).",
+      "sources": [
+        15
+      ]
+    },
+    {
+      "id": "2026-10-21-preco-medio-anuncio",
+      "date": "2026-10-21",
+      "firstSeen": "2026-10-30",
+      "title": "Preço médio do anúncio na Meta subiu 14% em um ano (24% na região que inclui o Brasil)",
+      "category": "algoritmo",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "No 3º trimestre, as impressões cresceram 10% e o preço médio por anúncio 14% no mundo; no grupo \"Resto do mundo\", onde entra o Brasil, o preço subiu 24%.",
+      "what": "O resultado da Meta do 3º trimestre de 2026 mostrou receita de anúncios de US$ 63,06 bilhões, alta de 26%. As impressões subiram 10% e o preço médio por anúncio 14% no mundo. Nos EUA e Canadá o preço subiu 23%. No grupo \"Resto do mundo\" (onde a Meta coloca a América Latina) as impressões subiram 8% e o preço médio por anúncio 24%, a maior alta entre as regiões.",
+      "effect": "Há mais concorrência pelo mesmo espaço, o que pressiona o custo por mil, ainda mais no fim de ano.",
+      "action": "Use esse número ao explicar para o cliente por que o custo por mil subiu em relação a 2025, junto com o repasse de impostos no Brasil.",
+      "sources": [
+        18,
+        24
+      ]
+    },
+    {
+      "id": "2026-10-01-whatsapp-mensagens-servico",
+      "date": "2026-10-01",
+      "firstSeen": "2026-10-30",
+      "title": "WhatsApp: respostas de atendimento pela API passaram a ser cobradas",
+      "category": "cobranca",
+      "impact": "medio",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Desde 1º/10 a Meta cobra cada mensagem de atendimento na API do WhatsApp, mas conversas vindas de anúncio de clique para o WhatsApp seguem com janela grátis, que passou de 72 horas para até 7 dias.",
+      "what": "Desde 1º/10/2026, as mensagens livres de atendimento dentro da janela de 24 horas na API do WhatsApp (por atendente ou robô que não seja o da Meta) são cobradas por mensagem, no mesmo valor dos modelos de utilidade de cada país, sem desconto por volume. Os modelos de utilidade dentro da janela também deixaram de ser grátis. O exemplo da Meta para o Brasil é de cerca de US$ 0,0068 por mensagem. O app WhatsApp Business gratuito não muda. Desde 29/9, segundo a documentação da Meta citada pela AdMake, a janela grátis de conversas iniciadas por anúncio de clique para o WhatsApp passou de 72 horas para até 7 dias.",
+      "effect": "Clientes que atendem muito pela API (clínicas, imobiliárias, financiamento de veículos) passam a ter custo por conversa maior. Conversas que começam num anúncio de clique para o WhatsApp ficam com a janela grátis (agora de até 7 dias), o que deixa esse tipo de anúncio mais vantajoso.",
+      "action": "Avise os clientes que usam a API do WhatsApp (por plataformas de atendimento) que a fatura de mensagens aumentou desde outubro. Some esse custo ao custo por lead das campanhas de mensagem e prefira o anúncio de clique para o WhatsApp como porta de entrada.",
+      "sources": [
+        19,
+        20,
+        34
+      ]
+    },
+    {
+      "id": "2026-09-29-muse-pequenas-empresas",
+      "date": "2026-09-29",
+      "firstSeen": "2026-10-30",
+      "title": "Agente Muse da Meta passa a se conectar a contas de anúncios",
+      "category": "gerenciador",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "EUA e Canadá",
+      "confirmed": true,
+      "summary": "A versão para pequenas empresas do Muse lê contas de anúncios, páginas e 15 ferramentas externas.",
+      "what": "Em 29/09 a Meta lançou o Muse para pequenas empresas nos EUA e Canadá, com acesso a contas de anúncios, páginas do Facebook, análises do Instagram e 15 ferramentas como Canva, Shopify e Slack. A Meta diz que nada é publicado ou gasto sem aprovação, mas não deixou claro se ele altera orçamento e campanhas.",
+      "effect": "Ainda sem efeito no Brasil. Quando chegar, o dono do negócio pode mexer na conta por conta própria pelo agente.",
+      "action": "Só acompanhar. Se chegar ao Brasil, combine com os clientes quem pode fazer alterações na conta e acompanhe pela aba Alterações do VIGILO.",
+      "sources": [
+        21
       ]
     },
     {
@@ -684,97 +978,6 @@
       ]
     },
     {
-      "id": "2026-10-22-api-campos-novos",
-      "date": "2026-10-22",
-      "firstSeen": "2026-10-30",
-      "title": "API ganha campos de pareamento de criativo com público e de campanhas de vendas unificadas",
-      "category": "api",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Duas mudanças fora do calendário, em todas as versões, só adicionam campos.",
-      "what": "Em 19/10 a Meta adicionou à API o pareamento de criativo com público (creative_audience_pairing na automação de segmentação do conjunto, com uma persona ligada a cada anúncio). Em 22/10 adicionou o campo is_pca_unified nas campanhas, que só aceita o objetivo Vendas e não pode ser mudado depois de criado.",
-      "effect": "Sinal de que a Meta vai combinar cada criativo com um tipo de público automaticamente e unificar as campanhas de vendas. Nada foi removido.",
-      "action": "Nada a fazer agora. Se aparecer no Gerenciador uma opção de pareamento de criativo com público, teste primeiro numa conta com bastante conversão.",
-      "sources": [
-        17
-      ]
-    },
-    {
-      "id": "2026-10-21-aprendizado-black-friday",
-      "date": "2026-10-21",
-      "firstSeen": "2026-10-30",
-      "title": "Meta reforça: conjunto com menos de 50 conversões por semana fica mais caro",
-      "category": "algoritmo",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Na orientação para o fim de ano, a Meta diz que conjuntos abaixo de cerca de 50 conversões semanais tiveram custo por compra 28% maior.",
-      "what": "Em orientação de 21/10 para a alta temporada, a Meta repetiu que um conjunto precisa de cerca de 50 conversões por semana para sair da fase de aprendizado e disse que os que ficaram abaixo disso pagaram 28% mais por compra. A Meta não informou amostra nem método.",
-      "effect": "Contas com orçamento espalhado em muitos conjuntos pequenos tendem a ficar presas no aprendizado e pagar mais caro nas datas fortes.",
-      "action": "Antes da Black Friday, junte conjuntos parecidos para concentrar conversões e evite editar campanhas que acabaram de sair do aprendizado. Em clientes com poucas vendas, otimize para um evento mais frequente (adicionar ao carrinho, lead, conversa).",
-      "sources": [
-        15
-      ]
-    },
-    {
-      "id": "2026-10-21-preco-medio-anuncio",
-      "date": "2026-10-21",
-      "firstSeen": "2026-10-30",
-      "title": "Preço médio do anúncio na Meta subiu 14% em um ano (24% na região que inclui o Brasil)",
-      "category": "algoritmo",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "No 3º trimestre, as impressões cresceram 10% e o preço médio por anúncio 14% no mundo; no grupo \"Resto do mundo\", onde entra o Brasil, o preço subiu 24%.",
-      "what": "O resultado da Meta do 3º trimestre de 2026 mostrou receita de anúncios de US$ 63,06 bilhões, alta de 26%. As impressões subiram 10% e o preço médio por anúncio 14% no mundo. Nos EUA e Canadá o preço subiu 23%. No grupo \"Resto do mundo\" (onde a Meta coloca a América Latina) as impressões subiram 8% e o preço médio por anúncio 24%, a maior alta entre as regiões.",
-      "effect": "Há mais concorrência pelo mesmo espaço, o que pressiona o custo por mil, ainda mais no fim de ano.",
-      "action": "Use esse número ao explicar para o cliente por que o custo por mil subiu em relação a 2025, junto com o repasse de impostos no Brasil.",
-      "sources": [
-        18,
-        24
-      ]
-    },
-    {
-      "id": "2026-10-21-whatsapp-mensagens-marketing-api",
-      "date": "2026-10-21",
-      "firstSeen": "2026-11-02",
-      "title": "Mensagens de marketing do WhatsApp vão sair da Cloud API em 13/10/2027",
-      "category": "api",
-      "impact": "baixo",
-      "status": "anunciado",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Disparos de marketing pelo WhatsApp terão de passar pela Marketing Messages API, não mais pela Cloud API.",
-      "what": "A Meta anunciou no blog de desenvolvedores, em 21/10, que as mensagens de marketing deixam de ser enviadas pela Cloud API e passam para a Marketing Messages API, com desligamento em 13/10/2027.",
-      "effect": "Não muda nada agora. Clientes que fazem disparos de ofertas pelo WhatsApp por plataforma de atendimento vão depender da migração do fornecedor.",
-      "action": "Pergunte à plataforma de WhatsApp dos clientes se ela já usa a Marketing Messages API. Há prazo até outubro de 2027.",
-      "sources": [
-        27
-      ]
-    },
-    {
-      "id": "2026-10-21-creator-marketing-hub",
-      "date": "2026-10-21",
-      "firstSeen": "2026-11-02",
-      "title": "Central de marketing com criadores chegou a todos os anunciantes",
-      "category": "anuncios",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A Meta diz que anúncios de parceria cresceram mais de 97% em um ano e liberou para todos a ferramenta de achar criadores e ativar anúncios com eles.",
-      "what": "Na divulgação de resultados de 21/10, a Meta informou que os anúncios de parceria com criadores cresceram mais de 97% e passaram de US$ 15 bilhões por ano, e que o Creator Marketing Hub (busca de criadores, organização de conteúdo e ativação de anúncios de parceria) foi liberado para todos os anunciantes, com mais de 10 milhões de criadores para encontrar.",
-      "effect": "Fica mais fácil achar influenciadores locais e transformar posts deles em anúncios de parceria sem depender de agência de influência.",
-      "action": "Para restaurantes, estética, academias e pet shops, teste um anúncio de parceria com um criador local da cidade e compare o custo por resultado com os criativos da marca.",
-      "sources": [
-        29
-      ]
-    },
-    {
       "id": "2026-10-19-threads-padrao",
       "date": "2026-10-19",
       "firstSeen": "2026-10-29",
@@ -791,25 +994,6 @@
       "sources": [
         8,
         9
-      ]
-    },
-    {
-      "id": "2026-10-19-publico-por-criativo",
-      "date": "2026-10-19",
-      "firstSeen": "2026-11-02",
-      "title": "API permite definir idade e gênero para cada criativo do anúncio",
-      "category": "publicos",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Em vez de segmentar só no conjunto, dá para indicar a faixa de idade e o gênero mais adequados para cada imagem ou vídeo.",
-      "what": "A Meta adicionou à Marketing API, para todas as versões, a opção de ligar no conjunto o pareamento de público por criativo (creative_audience_pairing) e informar idade e gênero no anúncio ou em cada imagem/vídeo. O exemplo da Meta: um banco indica que o vídeo de previdência combina com pessoas de 50 a 65 anos e o de poupança com todas as idades. Por enquanto a novidade veio pela API, para ferramentas de terceiros; a Meta não falou em botão no Gerenciador.",
-      "effect": "Ajuda a entrega a mostrar cada peça para quem ela foi pensada sem precisar abrir um conjunto por público, o que concentra conversões. Útil para clínicas, estética, academias e financiamento, que têm ofertas por faixa etária.",
-      "action": "Se a agência sobe anúncios por ferramenta que usa a API, pergunte ao fornecedor quando a opção chega. No Gerenciador, continue separando por conjunto até a opção aparecer lá.",
-      "sources": [
-        17,
-        25
       ]
     },
     {
@@ -870,24 +1054,6 @@
       ]
     },
     {
-      "id": "2026-10-12-exclusao-clientes-730-dias",
-      "date": "2026-10-12",
-      "firstSeen": "2026-11-04",
-      "title": "Relato: 'Adquirir novos clientes' exclui sozinho quem comprou nos últimos 730 dias",
-      "category": "publicos",
-      "impact": "baixo",
-      "status": "em-teste",
-      "region": "Global",
-      "confirmed": false,
-      "summary": "Jon Loomer relatou que, ao escolher 'Adquirir novos clientes', a Meta passou a excluir automaticamente clientes dos dados de conversão dos últimos 730 dias.",
-      "what": "Relato de um especialista (não confirmado pela Meta): em campanhas de vendas com a opção 'Adquirir novos clientes', aparece a exclusão 'Clientes dos seus dados de conversão (730 dias)'.",
-      "effect": "A campanha pode deixar de falar com quem já comprou, o que muda os números de clientes que vivem de recompra (pet shop, estética, varejo).",
-      "action": "Ao montar campanhas de novos clientes, confira na tela de público quais exclusões vieram marcadas e se fazem sentido para o cliente.",
-      "sources": [
-        34
-      ]
-    },
-    {
       "id": "2026-10-11-ciclo-cliente",
       "date": "2026-10-11",
       "firstSeen": "2026-10-29",
@@ -903,42 +1069,6 @@
       "action": "Teste em clientes que vendem para público recorrente (clínicas, lojas, academias) quando a meta for trazer gente nova.",
       "sources": [
         9
-      ]
-    },
-    {
-      "id": "2026-10-08-bloqueio-links-tiktok",
-      "date": "2026-10-08",
-      "firstSeen": "2026-11-04",
-      "title": "Anúncios com link para o TikTok foram proibidos em alguns países",
-      "category": "politicas",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "EUA, Canadá, Egito, Indonésia, Japão, Tailândia e Vietnã",
-      "confirmed": false,
-      "summary": "Segundo a Bloomberg, citada pela AdMake, a Meta proibiu anúncios que levam ao TikTok nos EUA, Canadá, Egito, Indonésia, Japão, Tailândia e Vietnã.",
-      "what": "A regra vale desde 8/10 nos países citados. O Brasil não está na lista.",
-      "effect": "Nenhum efeito nas contas que anunciam só no Brasil.",
-      "action": "Nada a fazer por enquanto. Evite usar o TikTok como destino de anúncios na Meta caso a regra chegue ao Brasil.",
-      "sources": [
-        34
-      ]
-    },
-    {
-      "id": "2026-10-07-revisao-pagina-destino",
-      "date": "2026-10-07",
-      "firstSeen": "2026-11-04",
-      "title": "Revisão de anúncios olha também para a página para onde o anúncio leva",
-      "category": "politicas",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A Meta disse que a revisão dos anúncios considera para onde o anúncio leva, e não só o que ele mostra.",
-      "what": "Em comunicado de 7/10, a Meta afirmou que a análise dos anúncios leva em conta o destino (site, página de captura, conversa) e não apenas a imagem, o vídeo e o texto.",
-      "effect": "Anúncio com criativo dentro das regras pode ser reprovado ou restringido por causa da página de destino: promessas de resultado em clínica, estética, financiamento ou renda, antes e depois, preços enganosos.",
-      "action": "Revise as páginas de destino dos clientes de saúde, estética e financiamento com o mesmo cuidado dos criativos. Quando um anúncio for reprovado sem motivo aparente no criativo, confira primeiro a página.",
-      "sources": [
-        34
       ]
     },
     {
@@ -959,99 +1089,6 @@
         9,
         30,
         31
-      ]
-    },
-    {
-      "id": "2026-10-06-videos-busca-instagram",
-      "date": "2026-10-06",
-      "firstSeen": "2026-11-02",
-      "title": "Anúncios em vídeo podem aparecer nos resultados de busca do Instagram",
-      "category": "posicionamentos",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "O posicionamento de busca do Instagram passou a aceitar vídeo único e carrossel de vídeos, com liberação gradual.",
-      "what": "Segundo o registro oficial de mudanças fora de ciclo da Marketing API, criativos de vídeo único e carrossel de vídeo podem usar o posicionamento de resultados de busca do Instagram, liberado aos poucos para todas as versões.",
-      "effect": "Mais um lugar de entrega para vídeos em campanhas com posicionamentos automáticos; pode aparecer no detalhamento por posicionamento.",
-      "action": "Confira no detalhamento por posicionamento se a busca do Instagram começou a receber verba e como está o custo por resultado ali.",
-      "sources": [
-        17
-      ]
-    },
-    {
-      "id": "2026-10-06-video-de-imagem-creative-studio",
-      "date": "2026-10-06",
-      "firstSeen": "2026-11-03",
-      "title": "Advantage+ transforma imagem estática em vídeo e Ads Creative Studio abre para mais anunciantes",
-      "category": "anuncios",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Já dá para gerar vídeo a partir de fotos estáticas no Advantage+, e o Ads Creative Studio, com edição de vídeo por IA, chegou a mais contas.",
-      "what": "A Meta anunciou em 6/10, com validade para o Brasil, que a geração de vídeo a partir de imagens estáticas no Advantage+ está disponível, e ampliou o Ads Creative Studio, que cria conceitos e variações de vídeo e permite editar gancho, áudio, duração dos trechos, texto sobreposto, legendas e cena final. Anunciantes com catálogo em beta podem transformar fotos de produto em vídeos em escala.",
-      "effect": "Negócios locais que só têm foto (restaurantes, lojas, clínicas) conseguem testar vídeo em Reels sem produção. Por outro lado, vídeos gerados pela IA podem sair do tom da marca.",
-      "action": "Teste o vídeo gerado a partir das melhores imagens de clientes que só anunciam com foto, e revise a prévia antes de publicar. Não aprove animações em anúncios de saúde ou estética sem conferir se não mudam o resultado mostrado.",
-      "sources": [
-        31,
-        33
-      ]
-    },
-    {
-      "id": "2026-10-06-publico-por-ia-segmentacao",
-      "date": "2026-10-06",
-      "firstSeen": "2026-11-03",
-      "title": "Segmentação detalhada vai aceitar descrição do público em texto até o fim do ano",
-      "category": "publicos",
-      "impact": "baixo",
-      "status": "anunciado",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A Meta promete para até o fim de 2026 a descoberta de público por IA na segmentação detalhada, a partir de uma descrição em linguagem natural.",
-      "what": "No mesmo anúncio de 6/10, a Meta disse que até o final do ano a segmentação detalhada vai sugerir interesses a partir de uma descrição do público escrita em texto. Também testa um rótulo único de público para excluir um grupo inteiro de clientes atuais.",
-      "effect": "Pode acelerar a montagem de públicos para nichos locais, mas a sugestão ainda passa pelo Advantage+ público, que pode ampliar além do descrito.",
-      "action": "Nada a fazer agora. Quando aparecer, compare as sugestões da IA com os interesses que já funcionam em cada nicho antes de trocar.",
-      "sources": [
-        31
-      ]
-    },
-    {
-      "id": "2026-10-01-whatsapp-mensagens-servico",
-      "date": "2026-10-01",
-      "firstSeen": "2026-10-30",
-      "title": "WhatsApp: respostas de atendimento pela API passaram a ser cobradas",
-      "category": "cobranca",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Desde 1º/10 a Meta cobra cada mensagem de atendimento na API do WhatsApp, mas conversas vindas de anúncio de clique para o WhatsApp seguem com janela grátis, que passou de 72 horas para até 7 dias.",
-      "what": "Desde 1º/10/2026, as mensagens livres de atendimento dentro da janela de 24 horas na API do WhatsApp (por atendente ou robô que não seja o da Meta) são cobradas por mensagem, no mesmo valor dos modelos de utilidade de cada país, sem desconto por volume. Os modelos de utilidade dentro da janela também deixaram de ser grátis. O exemplo da Meta para o Brasil é de cerca de US$ 0,0068 por mensagem. O app WhatsApp Business gratuito não muda. Desde 29/9, segundo a documentação da Meta citada pela AdMake, a janela grátis de conversas iniciadas por anúncio de clique para o WhatsApp passou de 72 horas para até 7 dias.",
-      "effect": "Clientes que atendem muito pela API (clínicas, imobiliárias, financiamento de veículos) passam a ter custo por conversa maior. Conversas que começam num anúncio de clique para o WhatsApp ficam com a janela grátis (agora de até 7 dias), o que deixa esse tipo de anúncio mais vantajoso.",
-      "action": "Avise os clientes que usam a API do WhatsApp (por plataformas de atendimento) que a fatura de mensagens aumentou desde outubro. Some esse custo ao custo por lead das campanhas de mensagem e prefira o anúncio de clique para o WhatsApp como porta de entrada.",
-      "sources": [
-        19,
-        20,
-        34
-      ]
-    },
-    {
-      "id": "2026-09-29-muse-pequenas-empresas",
-      "date": "2026-09-29",
-      "firstSeen": "2026-10-30",
-      "title": "Agente Muse da Meta passa a se conectar a contas de anúncios",
-      "category": "gerenciador",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "EUA e Canadá",
-      "confirmed": true,
-      "summary": "A versão para pequenas empresas do Muse lê contas de anúncios, páginas e 15 ferramentas externas.",
-      "what": "Em 29/09 a Meta lançou o Muse para pequenas empresas nos EUA e Canadá, com acesso a contas de anúncios, páginas do Facebook, análises do Instagram e 15 ferramentas como Canva, Shopify e Slack. A Meta diz que nada é publicado ou gasto sem aprovação, mas não deixou claro se ele altera orçamento e campanhas.",
-      "effect": "Ainda sem efeito no Brasil. Quando chegar, o dono do negócio pode mexer na conta por conta própria pelo agente.",
-      "action": "Só acompanhar. Se chegar ao Brasil, combine com os clientes quem pode fazer alterações na conta e acompanhe pela aba Alterações do VIGILO.",
-      "sources": [
-        21
       ]
     },
     {
@@ -1126,43 +1163,6 @@
         11,
         8,
         34
-      ]
-    },
-    {
-      "id": "2026-08-03-eventos-automaticos-ia",
-      "date": "2026-08-03",
-      "firstSeen": "2026-11-02",
-      "title": "Pixels novos vêm com 'Eventos automáticos' por IA ligado",
-      "category": "medicao",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": false,
-      "summary": "Uma opção no Gerenciador de Eventos deixa a IA da Meta criar e gerenciar eventos padrão no site; pixels criados desde 03/08/2026 vêm com ela ligada.",
-      "what": "O Gerenciador de Eventos ganhou em Configurações a opção 'Eventos automáticos': ao ligar, o anunciante permite que a IA adicione e gerencie eventos padrão no site, com um painel para revisar e apagar o que ela criou. Segundo Jon Loomer, citando a documentação da Meta, todo pixel criado a partir de 03/08/2026 vem com a opção ligada; não está claro se pixels antigos são afetados.",
-      "effect": "Em pixels novos, a IA pode criar eventos como compra ou cadastro que duplicam ou confundem os eventos já configurados, distorcendo a otimização e os relatórios.",
-      "action": "Em todo pixel criado para cliente novo desde agosto, abra Gerenciador de Eventos > Configurações e veja se 'Eventos automáticos' está ligado. Revise os eventos criados pela IA e desligue a opção se o rastreamento já estiver feito à mão ou pela API de Conversões.",
-      "sources": [
-        28
-      ]
-    },
-    {
-      "id": "2026-07-27-texto-em-imagem",
-      "date": "2026-07-27",
-      "firstSeen": "2026-10-29",
-      "title": "Advantage+ criativo reescreve o texto das imagens por padrão",
-      "category": "anuncios",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": false,
-      "summary": "A IA gera até 8 variações do título escrito dentro da imagem enviada.",
-      "what": "Segundo a Common Thread, desde 27/07 o Advantage+ criativo pode reescrever o texto que está dentro das imagens enviadas, criando até 8 variações de título.",
-      "effect": "Risco de promessa, preço ou termo proibido aparecer num anúncio que ninguém da agência escreveu. Com os novos termos, a responsabilidade é do anunciante.",
-      "action": "Cadastre palavras proibidas nas configurações de marca e desligue a melhoria de texto nos clientes de saúde, financeiro e outros setores sensíveis.",
-      "sources": [
-        9,
-        2
       ]
     },
     {
