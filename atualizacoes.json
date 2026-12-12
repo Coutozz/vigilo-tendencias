@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-11T07:30:00-03:00",
-  "edition": "11 de dezembro de 2026",
-  "summary": "Sem anúncio oficial novo da Meta em anúncios, medição ou cobrança desde a última edição; só duas observações de mercado entraram (CPM recorde nos EUA em novembro e relatos de bloqueios de contas, ambos não confirmados pela Meta). Hoje (11/12) começa a valer, segundo relato de agência, a entrega de carrosséis com coleção no Reels: revise a prévia ou desligue em 'Opções de exibição do formato'. O pixel com medição no aparelho teve ativação não confirmada pela Meta: confira em cada cliente. Termos Comerciais seguem suspensos; API na v27.0.",
+  "updatedAt": "2026-12-12T07:15:00-03:00",
+  "edition": "12 de dezembro de 2026",
+  "summary": "Sem anúncio oficial novo da Meta em anúncios, medição ou cobrança desde a última edição. Entrou só um item de baixo impacto: o Tribunal Geral da UE confirmou que a Meta precisa de consentimento para anúncios comportamentais no EEA (não vale no Brasil). A data de 11/12 dos carrosséis com coleção no Reels passou sem confirmação da Meta: revise a prévia ou desligue em 'Opções de exibição do formato'. Confira o pixel com medição no aparelho em cada cliente. Termos Comerciais seguem suspensos; API na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -57,6 +57,24 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-09-ue-tribunal-consentimento-anuncios",
+      "date": "2026-12-09",
+      "firstSeen": "2026-12-12",
+      "title": "Tribunal da UE confirma: Meta só pode usar anúncios comportamentais com consentimento no Espaço Econômico Europeu",
+      "category": "politicas",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "UE",
+      "confirmed": false,
+      "summary": "O Tribunal Geral da UE rejeitou o recurso da Meta contra a decisão do EDPB de 2023; só cabe recurso por questão de direito.",
+      "what": "Segundo o PPC Land, o tribunal manteve que contrato ou 'interesse legítimo' não bastam para publicidade comportamental no Facebook e Instagram no EEA; o consentimento é o único caminho. A Meta pode recorrer ao Tribunal de Justiça. Não é decisão da Meta nem vale no Brasil.",
+      "effect": "Nenhum efeito direto nas contas brasileiras. Pode pressionar mudanças globais de dados e segmentação no futuro.",
+      "action": "Nenhuma ação agora para contas no Brasil; só acompanhe se a Meta alterar regras de dados ou segmentação em escala global.",
+      "sources": [
+        85
+      ]
+    },
     {
       "id": "2026-12-07-cpm-facebook-novembro",
       "date": "2026-12-07",
@@ -140,7 +158,7 @@
       "status": "anunciado",
       "region": "Global",
       "confirmed": false,
-      "summary": "Segundo newsletter de agência que cita comunicado da Meta a agências, carrosséis com a opção de coleção podem ir para o Reels do Facebook e do Instagram a partir de 11/12, salvo se desligado.",
+      "summary": "Segundo newsletter de agência que cita comunicado da Meta a agências, carrosséis com a opção de coleção podem ir para o Reels do Facebook e do Instagram a partir de 11/12, salvo se desligado. (11/12 já passou; sem confirmação da Meta até 12/12.)",
       "what": "A AdMake AI cita a Gupta Media, que por sua vez cita newsletter da Meta para agências: a partir de 11/12, anúncios de carrossel com a opção de coleção ativada podem começar a ser entregues no Reels do Facebook e do Instagram. Para evitar, é preciso desligar em 'Opções de exibição do formato'. Fonte única, sem página pública da Meta.",
       "effect": "Carrossel feito para feed (imagens quadradas, texto na imagem) pode aparecer cortado ou mal enquadrado no Reels, com resultado pior nesse posicionamento.",
       "action": "Nos carrosséis de catálogo com coleção, revise a prévia do Reels depois de 11/12; se o criativo não serve para tela vertical, desligue a opção em 'Opções de exibição do formato'.",
@@ -1164,24 +1182,6 @@
         8,
         34
       ]
-    },
-    {
-      "id": "2026-01-01-impostos-brasil",
-      "date": "2026-01-01",
-      "firstSeen": "2026-10-29",
-      "title": "Anúncios no Brasil ficaram 12,15% mais caros com o repasse de impostos",
-      "category": "cobranca",
-      "impact": "alto",
-      "status": "em-vigor",
-      "region": "Brasil",
-      "confirmed": true,
-      "summary": "A Meta passou a repassar PIS/COFINS (9,25%) e ISS (2,9%) a quem é faturado pela Meta no Brasil.",
-      "what": "Desde 1º de janeiro de 2026, por causa da transição da reforma tributária, a Meta repassa os impostos que antes absorvia. No pós-pago, R$ 100 de anúncio viram R$ 113,83 na fatura. No pré-pago, os mesmos R$ 100 compram R$ 87,15 de anúncio.",
-      "effect": "O mesmo orçamento entrega menos. O custo por resultado aparente sobe para quem compara com 2025.",
-      "action": "Considere o repasse ao comparar com o ano passado e ao combinar orçamento com os clientes. Nas contas pré-pagas, o saldo acaba mais rápido. A aba Saldo previsto do VIGILO já usa o gasto real.",
-      "sources": [
-        12
-      ]
     }
   ],
   "categories": {
@@ -1596,6 +1596,11 @@
       "id": 84,
       "title": "Meta for Developers: Value Rules (Marketing API)",
       "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/value-rules.md"
+    },
+    {
+      "id": 85,
+      "title": "PPC Land: Meta perde na Justiça da UE disputa sobre dados para anúncios (10/12/2026)",
+      "url": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"
     }
   ]
 }
