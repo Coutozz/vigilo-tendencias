@@ -1128,24 +1128,6 @@
       ]
     },
     {
-      "id": "2026-09-22-threads-sem-instagram",
-      "date": "2026-09-22",
-      "firstSeen": "2026-10-29",
-      "title": "Anúncios no Threads não exigem mais conta no Instagram",
-      "category": "formatos",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": false,
-      "summary": "Marcas sem perfil no Instagram podem anunciar no Threads.",
-      "what": "Segundo a Common Thread, desde 22/09 não é mais preciso ter conta no Instagram para rodar anúncios no Threads.",
-      "effect": "Mais anunciantes no Threads pode aumentar a concorrência nesse posicionamento.",
-      "action": "Nada a fazer agora.",
-      "sources": [
-        9
-      ]
-    },
-    {
       "id": "2026-08-26-diversidade-criativa",
       "date": "2026-08-26",
       "firstSeen": "2026-10-29",
@@ -1181,6 +1163,24 @@
         11,
         8,
         34
+      ]
+    },
+    {
+      "id": "2026-01-01-impostos-brasil",
+      "date": "2026-01-01",
+      "firstSeen": "2026-10-29",
+      "title": "Anúncios no Brasil ficaram 12,15% mais caros com o repasse de impostos",
+      "category": "cobranca",
+      "impact": "alto",
+      "status": "em-vigor",
+      "region": "Brasil",
+      "confirmed": true,
+      "summary": "A Meta passou a repassar PIS/COFINS (9,25%) e ISS (2,9%) a quem é faturado pela Meta no Brasil.",
+      "what": "Desde 1º de janeiro de 2026, por causa da transição da reforma tributária, a Meta repassa os impostos que antes absorvia. No pós-pago, R$ 100 de anúncio viram R$ 113,83 na fatura. No pré-pago, os mesmos R$ 100 compram R$ 87,15 de anúncio.",
+      "effect": "O mesmo orçamento entrega menos. O custo por resultado aparente sobe para quem compara com 2025.",
+      "action": "Considere o repasse ao comparar com o ano passado e ao combinar orçamento com os clientes. Nas contas pré-pagas, o saldo acaba mais rápido. A aba Saldo previsto do VIGILO já usa o gasto real.",
+      "sources": [
+        12
       ]
     }
   ],
