@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T05:40:40-03:00",
-  "edition": "11 de dezembro de 2026",
-  "summary": "Na reta final do Natal ganha a peça com prazo real, retirada e conversa no WhatsApp, e já é hora de gravar janeiro. Em pet, o que mais se repete nos anúncios de vídeo é a cara de criador, o problema do dono dito logo no início e o produto em uso, e quase ninguém abre com o ponto de vista do bicho. Na indústria, o que apareceu de concreto é vídeo de bastidor com formulário nativo e a exigência mínima escrita no anúncio para filtrar pedido pequeno. A Meta passou a liberar em larga escala o vídeo gerado a partir de foto: confira a prévia antes de publicar.",
+  "updatedAt": "2026-12-14T05:50:00-03:00",
+  "edition": "14 de dezembro de 2026",
+  "summary": "Faltam dez dias de Natal: a peça com prazo real e retirada na loja segue valendo, e o vídeo de janeiro precisa estar gravado esta semana. Em academias, os exemplos de anúncio que aparecem na Biblioteca de Anúncios são vídeos curtos com uma promessa de acolhimento ou de conveniência (horário, aula, local) e o convite para conhecer o espaço, sem corpo e sem antes e depois. Em imobiliárias, os anúncios que ficam no ar há mais tempo põem o preço ou a condição escrita na imagem e chamam para visita marcada. Na Meta, o Ads Manager aceita até 10 imagens e vídeos em um conjunto e a IA gera as variantes de formato: dá para subir vários conceitos de uma vez, mas confira a prévia.",
   "rules": [
     {
-      "title": "Reta final do Natal: prazo real, retirada e WhatsApp",
-      "text": "No guia de fim de ano da Meta para pequenos negócios (pesquisa com quase 15 mil compradores em 18 países), 85% dos compradores que usam os apps da Meta já compraram na loja física depois de ver o produto nas redes e 59% mandaram mensagem para uma empresa na temporada. Até o dia 24, ponha na tela o prazo de entrega verdadeiro enquanto ele valer; depois do último dia de entrega, troque a peça para retirada na loja e vale-presente. Para restaurante, a encomenda de ceia precisa de cardápio, rendimento, preço e data-limite do pedido na própria peça. Suba as peças novas em conjunto separado, sem mexer no que já vende, e use esta semana para gravar janeiro de academia, clínica, estética e loja de carro.",
-      "source": 125
+      "title": "Suba vários conceitos de uma vez e deixe a Meta gerar os formatos",
+      "text": "Segundo a eMarketer (25/6/2026), o Ads Manager passou a aceitar até 10 imagens e vídeos em um único conjunto de anúncios; a IA da Meta combina os itens e gera variantes em formatos e proporções diferentes, e o anunciante ainda ajusta corte, texto, link de destino e posicionamento. A própria Meta diz que não é preciso criar anúncios separados para cada posicionamento. Use isso para testar conceitos realmente diferentes (pessoa, gancho, oferta), não 10 variações da mesma foto, porque a nota de diversidade criativa penaliza peças parecidas. Confira se o recurso já aparece na sua conta e olhe a prévia de cada corte antes de publicar, principalmente em saúde, estética e anúncio com preço.",
+      "source": 143
     },
     {
       "title": "Olhe a nota de diversidade criativa de cada conjunto",
@@ -54,7 +54,7 @@
     {
       "name": "Imagem para vídeo e edição com IA da Meta",
       "trend": "up",
-      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Atenção a duas coisas: desde 2/12 post orgânico realista feito com IA sem rótulo perde recomendação, então rotule a pessoa ou a cena gerada antes de impulsionar; e confira a prévia do anúncio, desligando retoque, fundo gerado e oferta detectada em saúde, estética e anúncio com preço. Em 6/10 a Meta informou que o Advantage+ criativo passou a gerar vídeo a partir de imagens de forma ampla e que o Ads Creative Studio, em expansão, edita gancho, áudio, duração e cena final; vídeo de produto em escala para catálogo segue em beta para anunciantes elegíveis. A Meta diz que mais de 60% do tempo nos apps é assistindo a vídeo."
+      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Atenção a duas coisas: desde 2/12 post orgânico realista feito com IA sem rótulo perde recomendação, então rotule a pessoa ou a cena gerada antes de impulsionar; e confira a prévia do anúncio, desligando retoque, fundo gerado e oferta detectada em saúde, estética e anúncio com preço. Em 6/10 a Meta informou que o Advantage+ criativo passou a gerar vídeo a partir de imagens de forma ampla e que o Ads Creative Studio, em expansão, edita gancho, áudio, duração e cena final; vídeo de produto em escala para catálogo segue em beta para anunciantes elegíveis. A Meta diz que mais de 60% do tempo nos apps é assistindo a vídeo. Segundo a eMarketer (25/6/2026), o Ads Manager aceita até 10 imagens e vídeos em um conjunto, com a IA gerando variantes de formato e proporção."
     },
     {
       "name": "Anúncio com criador ou com posts do próprio perfil",
@@ -74,7 +74,7 @@
     {
       "name": "Imagem estática",
       "trend": "steady",
-      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas. Em pet, na base da Benly (Q1 de 2026), a foto limpa de produto foi o tipo com maior vida mediana, 74 dias, e 78% passavam de 30 dias no ar."
+      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas. Em pet, na base da Benly (Q1 de 2026), a foto limpa de produto foi o tipo com maior vida mediana, 74 dias, e 78% passavam de 30 dias no ar. Em imóveis, na amostra da Ryze AI (28 anúncios, 9/12/2026), a imagem com preço ou condição escrita e convite para visita aparece ao lado de carrossel e vídeo; a própria fonte avisa que tempo no ar não é resultado medido."
     }
   ],
   "niches": [
@@ -120,36 +120,6 @@
         18,
         34,
         69
-      ]
-    },
-    {
-      "id": "restaurante-prato-motivo-botao",
-      "title": "Restaurante: um prato, um motivo para pedir hoje e um botão só",
-      "format": "video",
-      "formatLabel": "Vídeo vertical curto",
-      "duration": "6 a 15 s",
-      "ratio": "9:16 e 4:5",
-      "status": "em-alta",
-      "niches": [
-        "Restaurantes"
-      ],
-      "why": "Nos anúncios de restaurante que a Madgicx encontrou no ar em 11/11/2026, 6 de 8 eram vídeo vertical e 7 de 8 usavam um único botão (\"Pedir agora\" ou \"Saiba mais\"). O que se repete é a mesma estrutura: um prato que dá vontade, um motivo para agir já (preço por tempo limitado, prato da semana, horário estendido) e onde pedir. Nos dados de setembro de 2026 da mesma fonte, o CPM mediano de restaurantes foi de US$ 2,26, contra US$ 9,72 da média geral: dá para testar várias versões gastando pouco.",
-      "how": [
-        "Escolha UM prato por peça e grave de perto, no celular, saindo da cozinha ou sendo montado.",
-        "Na tela, no primeiro segundo: nome do prato + motivo (\"só até domingo\", \"todo quinta\", \"aberto até 23h nas férias\").",
-        "Termine com onde pedir (WhatsApp, app de entrega ou reserva) e use um botão só, coerente com isso.",
-        "Grave 3 pratos diferentes e suba como conceitos separados no mesmo conjunto; use um cupom ou link diferente por peça para saber qual trouxe pedido.",
-        "Em janeiro, troque o motivo para férias: horário de verão, almoço de família, prato leve para o calor."
-      ],
-      "hooks": [
-        "\"Feijoada de sábado: sai às 12h e acaba antes das 15h.\"",
-        "\"Quinta é dia de [prato] por R$ [valor]. Só no salão.\"",
-        "\"Férias em [cidade]? A cozinha fica aberta até as 23h.\"",
-        "\"Esse é o prato que mais sai aqui. Pede pelo WhatsApp.\""
-      ],
-      "avoid": "Vários pratos numa peça só e arte cheia de texto. Foto de banco de imagens. Prometer prazo de entrega que a cozinha não cumpre nos dias cheios. Peça centrada em bebida alcoólica sem seguir a política de álcool da Meta (público adulto, sem incentivar consumo excessivo).",
-      "sources": [
-        129
       ]
     },
     {
@@ -412,7 +382,7 @@
       "formatLabel": "Vídeo UGC",
       "duration": "15 a 30 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Pet"
       ],
@@ -443,7 +413,7 @@
       "formatLabel": "Vídeo de bastidor + formulário",
       "duration": "15 a 30 s",
       "ratio": "9:16 e 4:5",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Indústria e B2B"
       ],
@@ -469,59 +439,92 @@
       ]
     },
     {
-      "id": "varejo-parceria-criador-catalogo",
-      "title": "Loja: vídeo de pessoa real em anúncio de parceria somado ao catálogo",
-      "format": "video",
-      "formatLabel": "Anúncio de parceria + catálogo",
-      "duration": "15 a 30 s",
-      "ratio": "9:16 e 4:5",
+      "id": "imobiliaria-preco-na-imagem-visita-mesmo-dia",
+      "title": "Imobiliária: preço ou condição escrito na foto do imóvel e convite para visita marcada",
+      "format": "imagem",
+      "formatLabel": "Imagem única ou carrossel de imóvel",
+      "duration": "—",
+      "ratio": "4:5 (ou 1:1)",
       "status": "novo",
       "niches": [
-        "Varejo e lojas",
-        "Automotivo e financiamento"
+        "Imobiliárias"
       ],
-      "why": "Caso publicado pela Meta em 9/4/2026 (números informados pela Meta e pelos parceiros): a Steve Madden juntou anúncios de parceria com criadores e anúncios de catálogo Advantage+ e, contra catálogo sozinho, teve custo por ação 76,8% menor, 4,3 vezes mais compras e 4,4 vezes mais receita. No Brasil, a campanha de Black Friday do Sam's Club Brasil usou vídeos de criadores com Advantage+ Sales e 46% das assinaturas vieram de anúncios na Meta. São marcas grandes: para a loja local, a ideia aproveitável é combinar uma pessoa real mostrando o produto com o estoque atualizado.",
+      "why": "A Ryze AI reuniu 28 anúncios de Facebook e Instagram de 16 anunciantes de imóveis, todos no ar em 9/12/2026 (o mais antigo rodava havia 2.423 dias). Os padrões que mais se repetem no texto da fonte: um número ou uma oferta impressa na imagem (ex.: \"Starting under $140,000*\", valor fixo de comissão), o rosto do corretor, a foto do imóvel como peça principal e a abordagem de \"vender o momento, não a casa\", com chamada para agendar visita (\"Book a same-day tour\"). Cuidado: a própria página diz que tempo no ar e ranking são sinais públicos, não resultado medido, e os anúncios são dos EUA. Em formato, a amostra mistura imagem, carrossel, vídeo e anúncio dinâmico, então imagem forte continua uma opção barata para testar.",
       "how": [
-        "Convide um cliente ou microcriador da cidade para gravar um vídeo na loja mostrando 3 produtos ou o carro.",
-        "Libere o conteúdo como anúncio de parceria pelo próprio Instagram, com autorização dele.",
-        "Mantenha o catálogo com foto, preço e disponibilidade em dia.",
-        "Rode o vídeo de pessoa e o catálogo no mesmo conjunto e compare com o catálogo sozinho."
+        "Escolha a foto mais forte do imóvel (fachada ou sala com luz) e escreva na imagem o bairro, os quartos e o valor ou a parcela, em letra grande.",
+        "Se houver condição (entrada, FGTS, taxa), escreva também, com o asterisco explicado na legenda.",
+        "Na legenda, uma cena em vez de ficha técnica (\"o café da manhã nessa varanda\") e o convite para uma visita em dia e hora.",
+        "Faça uma versão com o rosto do corretor ao lado do imóvel e compare com a versão só do imóvel.",
+        "Direcione para o WhatsApp com mensagem pronta: \"Quero visitar o imóvel de [bairro]\"."
       ],
       "hooks": [
-        "\"Fui na [loja] e separei 3 achados para o fim de ano.\"",
-        "\"Esse é o carro que mais saiu na loja esta semana. Dá uma olhada.\""
+        "\"3 quartos em [bairro] por R$ [x]. Visita ainda esta semana.\"",
+        "\"Quer ver pessoalmente? Marque sua visita para amanhã.\"",
+        "\"Entrada a partir de R$ [x]: veja se cabe no seu orçamento.\""
       ],
-      "avoid": "Usar o vídeo do criador sem autorização formal. Catálogo com preço ou estoque desatualizado, ainda mais com promoção que a Meta anexa sozinha. Prometer desconto que a loja não cumpre.",
+      "avoid": "Prometer valorização, retorno ou \"oportunidade única\" sem base. Preço sem as condições reais escritas. Foto de outro imóvel ou muito retocada. Mostrar documento, morador ou vizinho sem autorização. Confira se a campanha se enquadra em categoria especial de anúncio (habitação) e respeite as restrições de público dela.",
       "sources": [
-        139
+        141
       ]
     },
     {
-      "id": "todos-master-9x16-zona-segura",
-      "title": "Todos: um vídeo mestre 9:16 que já nasce dentro da zona segura",
+      "id": "academia-espaco-e-conveniencia-formulario",
+      "title": "Academia: um vídeo curto com o que a unidade tem de diferente (horário, professor, aula) e formulário de aula experimental",
       "format": "video",
-      "formatLabel": "Vídeo vertical mestre",
-      "duration": "15 a 30 s",
-      "ratio": "9:16, com cortes em 4:5 e 1:1",
+      "formatLabel": "Vídeo curto do espaço + formulário",
+      "duration": "10 a 20 s",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Academias"
+      ],
+      "why": "Os quatro exemplos de academias que a GetHookd reuniu da Biblioteca de Anúncios (atualizado em 30/10/2026) são vídeos curtos com uma ideia só: acolhimento (\"um espaço que não liga para como você começa, só que você apareceu\"), meta de ano novo com chamada para achar a unidade, \"agora aberta 24 horas\" e uma atividade para a família. A fonte vende uma ferramenta de pesquisa de anúncios, não traz números de resultado e afirma que formulário nativo é o que mais capta matrícula, sem dados que sustentem; trate como hipótese a testar. O guia da TotalPass sugere chamadas simples e diretas, como \"Teste grátis por 7 dias\" e \"Agende uma visita\", e começar com R$ 500 a R$ 1.500 por mês (orçamento sugerido, não resultado).",
+      "how": [
+        "Escolha uma novidade real da sua unidade: horário ampliado, nova turma, professor, espaço novo ou aula experimental.",
+        "Grave 10 a 20 s no celular mostrando o lugar e a pessoa que vai receber o aluno, com a novidade escrita na tela no primeiro segundo.",
+        "Feche com uma chamada única: \"Agende sua aula experimental\" e leve para formulário instantâneo curto (nome, WhatsApp, melhor horário).",
+        "Responda cada contato em minutos com dia e hora sugeridos.",
+        "Teste contra o vídeo de professor de janeiro: um conjunto \"novidade da unidade\" e outro \"aula experimental\"."
+      ],
+      "hooks": [
+        "\"Agora abrimos mais cedo em [bairro]: das 5h da manhã.\"",
+        "\"Primeira aula experimental com o professor ao seu lado. Agende.\"",
+        "\"Veja por dentro a nossa unidade antes de decidir.\""
+      ],
+      "avoid": "Falar do corpo ou da condição de quem assiste (\"você está acima do peso?\", \"chega de se esconder\"). Antes e depois, medidas, promessa de quilos. Pedir cartão para liberar a aula. Prometer resultado em prazo fixo.",
+      "sources": [
+        142,
+        145,
+        146
+      ]
+    },
+    {
+      "id": "todos-varios-conceitos-um-conjunto",
+      "title": "Todos: um conjunto com 3 a 5 conceitos de verdade diferentes (e a Meta gera os cortes)",
+      "format": "video",
+      "formatLabel": "Conjunto com várias mídias",
+      "duration": "conforme cada peça",
+      "ratio": "9:16, 4:5 e 1:1",
       "status": "novo",
       "niches": [
         "Todos"
       ],
-      "why": "Guia da CineRads (publicado em 22/2/2026 e revisado em 7/9/2026; é de uma fornecedora de ferramentas, com chamadas de venda): em Reels e Stories, mantenha texto e logo fora de 14% do topo, 35% da base e 6% de cada lado, onde ficam o botão de ação e o ícone do perfil; use 1440 x 2560 em 9:16 e 4:5 no feed. Para resposta direta, o guia fala em 15 a 30 s com o produto nos primeiros quadros. A Meta diz que mais de 60% do tempo nos seus apps é assistindo a vídeo (6/10/2026).",
+      "why": "Segundo a eMarketer (25/6/2026), o Ads Manager permite subir até 10 imagens e vídeos em um conjunto; a IA combina e gera variantes em outros formatos e proporções, com ajuste de corte, texto, link e posicionamento. A Segwise (atualizada em 3/12/2026) registra que desde 19/8 a Meta AI pode apontar qual criativo deixou de ressoar e por quê, só em campanhas da Meta. Como a coluna de diversidade criativa trata peças parecidas como uma só, o ganho está em subir conceitos diferentes, não cópias.",
       "how": [
-        "Monte o vídeo em 9:16 primeiro, que é a proporção mais restrita, e só depois gere os cortes 4:5 e 1:1.",
-        "Ponha legenda e texto de gancho dentro da zona segura e legende todas as falas.",
-        "Mostre o produto ou o serviço nos primeiros quadros e o pedido (WhatsApp, agendar, orçamento) no final.",
-        "Para variar, troque primeiro o primeiro quadro e a primeira frase; mude uma coisa por vez."
+        "Escolha 3 a 5 conceitos que mudem pelo menos dois pontos: pessoa, gancho, formato, oferta ou tema (ex.: dono falando, bastidor, depoimento, oferta com preço, passo a passo).",
+        "Suba cada conceito em 9:16 e, quando houver, também em 4:5; confira o texto dentro da zona segura.",
+        "Veja a prévia dos cortes gerados e desligue o que ficou ruim ou mostrar algo que a empresa não oferece.",
+        "Depois de 5 a 7 dias, veja quais conceitos ganharam entrega e substitua os que ficaram para trás por um novo ângulo."
       ],
       "hooks": [
-        "\"Em 15 segundos: como funciona [serviço] aqui na [cidade].\"",
-        "\"Antes de pedir orçamento, veja isto.\""
+        "\"Em 15 segundos: como funciona [serviço] aqui em [cidade].\"",
+        "\"O que ninguém conta antes de pedir orçamento de [serviço].\""
       ],
-      "avoid": "Texto e logo na faixa de baixo, escondidos pelo botão. Música licenciada em Reels (segundo o guia, anúncio no Reels do Instagram não pode usar). Reaproveitar peça 16:9 esticada.",
+      "avoid": "Dez variações da mesma foto ou do mesmo vídeo. Deixar a IA cortar rosto, preço ou texto legal. Em saúde e estética, aceitar retoque, fundo gerado ou oferta que a clínica não faz. Se a conta não mostrar o recurso, ele pode ainda não estar liberado.",
       "sources": [
-        140,
-        138
+        143,
+        144,
+        93
       ]
     }
   ],
@@ -755,6 +758,36 @@
       "id": 140,
       "title": "Meta Reels Ad Specs 2026: tamanhos, zonas seguras e duração (CineRads, revisado em 7/9/2026)",
       "url": "https://www.cinerads.com/blog/meta-ads-video-creative-best-practices"
+    },
+    {
+      "id": 141,
+      "title": "Real estate ads: 28 real examples from Facebook and Instagram (Ryze AI, 10/12/2026)",
+      "url": "https://www.get-ryze.ai/ad-examples/real-estate"
+    },
+    {
+      "id": 142,
+      "title": "4 Best Gym Facebook Ads Examples for 2026 (GetHookd, atualizado 30/10/2026)",
+      "url": "https://www.gethookd.ai/learn/4-best-gym-facebook-ads-examples-for-2026/"
+    },
+    {
+      "id": 143,
+      "title": "Meta's AI ad workflow helps marketers get more from existing assets (eMarketer, 25/6/2026)",
+      "url": "https://www.emarketer.com/content/meta-ai-ad-helps-marketers-existing-assets"
+    },
+    {
+      "id": 144,
+      "title": "Meta Ads Updates 2026: What They Mean for Your Creative (Segwise, atualizado 3/12/2026)",
+      "url": "https://segwise.ai/blog/meta-ads-updates"
+    },
+    {
+      "id": 145,
+      "title": "Anúncios para academia: como atrair ainda mais alunos (TotalPass, 12/4/2025)",
+      "url": "https://totalpass.com/br/blog/para-academias/anuncios-para-academia-dicas/"
+    },
+    {
+      "id": 146,
+      "title": "Meta Ads for Fitness Brands: Creative That Converts (MHI Growth Engine, 30/11/2026)",
+      "url": "https://mhigrowthengine.com/blog/meta-ads-for-fitness-brands/"
     }
   ]
 }
