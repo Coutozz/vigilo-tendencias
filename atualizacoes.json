@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-12T07:15:00-03:00",
-  "edition": "12 de dezembro de 2026",
-  "summary": "Sem anúncio oficial novo da Meta em anúncios, medição ou cobrança desde a última edição. Entrou só um item de baixo impacto: o Tribunal Geral da UE confirmou que a Meta precisa de consentimento para anúncios comportamentais no EEA (não vale no Brasil). A data de 11/12 dos carrosséis com coleção no Reels passou sem confirmação da Meta: revise a prévia ou desligue em 'Opções de exibição do formato'. Confira o pixel com medição no aparelho em cada cliente. Termos Comerciais seguem suspensos; API na v27.0.",
+  "updatedAt": "2026-12-14T07:00:00-03:00",
+  "edition": "14 de dezembro de 2026",
+  "summary": "Sem mudança oficial nova da Meta em anúncios, medição ou cobrança desde a última edição; as fontes da semana só repetem itens já listados. A data de 11/12 dos carrosséis com coleção no Reels passou sem confirmação da Meta: revise a prévia ou desligue em 'Opções de exibição do formato'. Confira o pixel com medição no aparelho em cada cliente e espere 4 semanas antes de julgar o ROAS em campanhas de app com janela de 28 dias. Termos Comerciais seguem suspensos; API na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -14,14 +14,6 @@
     ]
   },
   "watch": [
-    {
-      "date": "2026-12-11",
-      "title": "Carrosséis com coleção podem passar a rodar no Reels (relato de agência)",
-      "text": "Segundo newsletter de agência que cita a Meta, carrosséis com a opção de coleção ligada podem ir para o Reels do Facebook e do Instagram a partir de 11/12, salvo se desligado em 'Opções de exibição do formato'.",
-      "sources": [
-        83
-      ]
-    },
     {
       "date": "2027-02-02",
       "title": "Expansão para outros aparelhos vale em todas as versões da API (data aproximada)",
