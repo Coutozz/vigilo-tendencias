@@ -1,12 +1,12 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-15T07:00:00-03:00",
-  "edition": "15 de dezembro de 2026",
-  "summary": "Sem mudança nova de impacto alto desde a última edição; as fontes de 8 a 15/12 repetem itens já listados. O que vale agir: a data de 11/12 dos carrosséis com coleção no Reels passou sem confirmação da Meta, então revise a prévia ou desligue em 'Opções de exibição do formato'. Confira o pixel com medição no aparelho em cada cliente e espere 4 semanas antes de julgar o ROAS em campanhas de app com janela de 28 dias. Termos Comerciais seguem suspensos e a API está na v27.0.",
+  "updatedAt": "2026-12-16T07:00:00-03:00",
+  "edition": "16 de dezembro de 2026",
+  "summary": "Sem mudança nova de impacto alto desde a última edição. O que pede ação: a queda de 14/12 no Gerenciador e na Marketing API (cerca de 3h40) pode ter deixado alterações sem salvar, campanhas duplicadas e buracos nos relatórios, então confira o histórico das contas. Revise os avisos de 'eventos automáticos' no Gerenciador de Eventos de cada pixel (relato: ativação 30 dias após o aviso, sem valor em Purchase). A Meta no Brasil detalhou o que vem em 2027 (Business Agent no WhatsApp, Partnership Ads no Status), ainda sem datas. Termos Comerciais seguem suspensos e a API está na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
-    "note": "A Meta lançou a Graph API e a Marketing API v27.0 em 4/11/2026. Para quem só lê dados: a métrica total_video_consumption_rate deixou de retornar dados no início de novembro em todas as versões, sem substituta (na v26.0 já tinham saído espectadores de 3 segundos e alcance de vídeo). Os demais campos de insights, contas, campanhas, anúncios e criativos seguem iguais. A v24.0 saiu do ar em 10/11/2026; a v25.0 sai em 23/02/2027.",
+    "note": "A Meta lançou a Graph API e a Marketing API v27.0 em 4/11/2026. Para quem só lê dados: a métrica total_video_consumption_rate deixou de retornar dados no início de novembro em todas as versões, sem substituta (na v26.0 já tinham saído espectadores de 3 segundos e alcance de vídeo). Os demais campos de insights, contas, campanhas, anúncios e criativos seguem iguais. A v24.0 saiu do ar em 10/11/2026; a v25.0 sai em 23/02/2027. Em 9/12 o breakdown media_product_type das insights do Instagram ganhou o valor FEATURE (relato do AdsUploader); a página do changelog não abriu nesta execução.",
     "sources": [
       39,
       40,
@@ -14,6 +14,14 @@
     ]
   },
   "watch": [
+    {
+      "date": "2026-12-31",
+      "title": "WhatsApp: migrar paid_messaging_account_id para messaging_account_id (relato)",
+      "text": "Segundo o AdsUploader, que cita a documentação da Meta, integrações do WhatsApp precisam trocar o campo até 31/12/2026. Não abri a página oficial; confirme no changelog do WhatsApp.",
+      "sources": [
+        27
+      ]
+    },
     {
       "date": "2027-02-02",
       "title": "Expansão para outros aparelhos vale em todas as versões da API (data aproximada)",
@@ -49,6 +57,132 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-14-queda-ads-manager-api",
+      "date": "2026-12-14",
+      "firstSeen": "2026-12-16",
+      "title": "Queda de cerca de 3h40 no Gerenciador e na Marketing API em 14/12",
+      "category": "gerenciador",
+      "impact": "medio",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Criação, edição e relatórios ficaram fora do ar na madrugada de 14/12; a entrega de anúncios não aparece como afetada.",
+      "what": "Segundo o Relevant Audience (citando a página de status da Meta e o The Next Web), criação/edição no Gerenciador, relatórios, a Marketing API e a Ads Insights API caíram a partir de 22h50 ET de 13/12 e voltaram entre 01h54 e 02h31 ET de 14/12. O envio pela Cloud API do WhatsApp também falhou por cerca de 1h43. A Meta atribuiu a falha a um problema técnico em sistema interno, não a ataque. A página de status mostrou 'Ads Delivery' sem problemas conhecidos. Não há orientação nem crédito anunciados pela Meta.",
+      "effect": "Mudanças feitas nessa janela (orçamento, pausa, criativo) podem não ter sido gravadas, tentativas repetidas podem ter duplicado campanhas, e scripts ou dashboards via API podem ter gravado dados parciais ou ficado com buracos em 14/12.",
+      "action": "Confira o histórico de atividade das contas e procure campanhas duplicadas ou alterações não salvas de 13 e 14/12. Reprocesse os relatórios do dia 14 antes de julgar resultado e deixe o VIGILO reler os insights de 14/12.",
+      "sources": [
+        88
+      ]
+    },
+    {
+      "id": "2026-12-14-eventos-automaticos-pixel",
+      "date": "2026-12-14",
+      "firstSeen": "2026-12-16",
+      "title": "Relato: pixels existentes recebem 'eventos automáticos' após 30 dias de aviso, salvo opt-out",
+      "category": "medicao",
+      "impact": "medio",
+      "status": "anunciado",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Anunciantes relatam avisos em 14/12; a ativação em pixels atualizados vem 30 dias depois, a menos que se desligue.",
+      "what": "Segundo o AdsUploader, que cita a Central de Ajuda da Meta, pixels atualizados automaticamente recebem a ativação dos eventos automáticos após 30 dias de aviso, salvo opt-out. Cada novo evento automático gera e-mail e tem 7 dias para revisão antes de valer. Os eventos automáticos de Purchase não trazem valor nem moeda. Não abri a página oficial.",
+      "effect": "Se um evento automático de compra entrar sem valor, relatórios de ROAS e a otimização por valor podem ficar distorcidos ou duplicar o evento já enviado pelo site ou pela API de Conversões.",
+      "action": "Entre no Gerenciador de Eventos de cada pixel e leia os avisos. Decida cliente a cliente se desliga os eventos automáticos, principalmente onde Purchase já é enviado com valor pela API de Conversões.",
+      "sources": [
+        27
+      ]
+    },
+    {
+      "id": "2026-12-15-franca-multa-verificadoras",
+      "date": "2026-12-15",
+      "firstSeen": "2026-12-16",
+      "title": "França multa a Meta em €275 milhões por barrar verificadora de anúncios",
+      "category": "politicas",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "França",
+      "confirmed": false,
+      "summary": "A autoridade de concorrência francesa decidiu que a Meta abusou de posição dominante ao recusar a Adloox no programa de parceiros de verificação.",
+      "what": "Segundo o PPC Land, a decisão 26-D-11 de 15/12/2026 aponta critérios de acesso 'não objetivos, não transparentes e desproporcionais' e recusa discriminatória entre 2016 e 2022. A Meta ainda não respondeu e pode recorrer. A Meta precisa publicar um resumo no Le Monde e no Stratégies.",
+      "effect": "Sem efeito direto em campanhas no Brasil. Reforça a pressão regulatória sobre parceiros de verificação e medição de marca.",
+      "action": "Nenhuma ação agora; apenas acompanhe se a Meta mudar o acesso de verificadoras no Brasil.",
+      "sources": [
+        89
+      ]
+    },
+    {
+      "id": "2026-12-14-tendencias-meta-brasil-2027",
+      "date": "2026-12-14",
+      "firstSeen": "2026-12-16",
+      "title": "Meta Brasil detalha apostas para 2027: Partnership Ads no WhatsApp Status, Business Agent e anúncios de vídeo ao vivo",
+      "category": "anuncios",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "Brasil",
+      "confirmed": true,
+      "summary": "Artigo da Meta no Brasil lista o que vem: IA do começo ao fim da campanha, parceria com criadores, vídeo premium e atendimento por IA no WhatsApp.",
+      "what": "A Meta diz que o assistente de IA para negócios entrega 5% mais conversões com o mesmo custo, que Partnership Ads cresceu mais de 97% no 3º tri de 2026 e vai chegar ao WhatsApp Status, e que há campanhas por prompt em teste. Cita 16 lineups de Reels Trending Ads no Brasil, janelas de 3 a 24 horas no Ads Super Burst, anúncios de vídeo ao vivo com mediana de +19% em compras incrementais em 11 estudos e o Meta Business Agent, que atende 24 horas por dia com transferência para humano. Também testa checkout dentro de conversas. Os números são da própria Meta e não foram verificados por terceiros.",
+      "effect": "Negócios locais ganham um canal de atendimento por IA no WhatsApp e mais um posicionamento de criadores. Sem data de lançamento para nenhum item.",
+      "action": "Mantenha o catálogo (títulos, preços, disponibilidade) correto e teste Partnership Ads com criadores locais. Não prometa ao cliente nada que ainda não esteja liberado na conta.",
+      "sources": [
+        90
+      ]
+    },
+    {
+      "id": "2026-12-10-muse-pequenas-empresas",
+      "date": "2026-12-10",
+      "firstSeen": "2026-12-16",
+      "title": "Relato: Muse para pequenas empresas lê conta de anúncios e sugere criativos e orçamento",
+      "category": "gerenciador",
+      "impact": "baixo",
+      "status": "em-teste",
+      "region": "Austrália",
+      "confirmed": false,
+      "summary": "O agente de IA da Meta conecta Instagram, Páginas e conta de anúncios pelo Business Manager e pede aprovação antes de publicar ou gastar.",
+      "what": "Segundo o AdsUploader, que cita post da Meta, o lançamento foi na Austrália em 10/12 e o teste em planos Meta One elegíveis vem 'nas próximas semanas'. Mostra quais anúncios funcionam, quais criativos renovar e onde concentrar orçamento. Não abri o post oficial.",
+      "effect": "Sem efeito no Brasil por enquanto. Clientes podem começar a ver sugestões automáticas de orçamento vindas da própria Meta.",
+      "action": "Nenhuma ação agora; combine com o cliente que mudanças de orçamento passam pela agência.",
+      "sources": [
+        27
+      ]
+    },
+    {
+      "id": "2026-12-09-app-review-sem-screencast",
+      "date": "2026-12-09",
+      "firstSeen": "2026-12-16",
+      "title": "Relato: App Review deixa de exigir vídeo do login para 24 permissões, inclusive ads_read",
+      "category": "api",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Menos burocracia para aprovar apps que leem contas de anúncios; nenhuma permissão foi criada ou removida.",
+      "what": "Segundo o AdsUploader, a referência de permissões da Meta não pede mais o screencast do fluxo completo do Facebook Login para 24 permissões, entre elas ads_management, ads_read e business_management.",
+      "effect": "Facilita a revisão de apps de leitura como o VIGILO; não muda os dados retornados.",
+      "action": "Nenhuma ação; só aproveite se precisar reenviar o app para revisão.",
+      "sources": [
+        27
+      ]
+    },
+    {
+      "id": "2026-12-09-instagram-media-product-type-feature",
+      "date": "2026-12-09",
+      "firstSeen": "2026-12-16",
+      "title": "Relato: insights de conta do Instagram ganham o valor FEATURE em media_product_type",
+      "category": "api",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Um valor novo aparece no breakdown de tipo de mídia em todas as versões da API.",
+      "what": "Segundo o AdsUploader, que cita o changelog da Meta, o breakdown media_product_type das insights de conta do Instagram passou a retornar o valor FEATURE.",
+      "effect": "Quem agrupa insights do Instagram por tipo de mídia pode ver uma categoria nova que antes não existia.",
+      "action": "Verifique se relatórios e scripts que somam por tipo de mídia tratam valores desconhecidos sem quebrar.",
+      "sources": [
+        27
+      ]
+    },
     {
       "id": "2026-11-27-canada-recursos-contas-desativadas",
       "date": "2026-11-27",
@@ -1041,139 +1175,6 @@
       "sources": [
         7
       ]
-    },
-    {
-      "id": "2026-10-14-landing-ia",
-      "date": "2026-10-14",
-      "firstSeen": "2026-10-29",
-      "title": "Teste de páginas de destino geradas por IA pode criar buracos no rastreamento",
-      "category": "medicao",
-      "impact": "medio",
-      "status": "em-teste",
-      "region": "Global",
-      "confirmed": false,
-      "summary": "Relatos de páginas de destino criadas pela Meta em uma pequena parte das impressões, onde o pixel pode não disparar.",
-      "what": "Segundo o registro de mudanças da agência Common Thread, a Meta testa páginas de destino geradas por IA em menos de 5% das impressões. O pixel e o GA4 do anunciante podem não disparar nessas páginas. A Meta não publicou nota sobre isso.",
-      "effect": "Conversões podem aparecer menos no pixel e no Analytics, mesmo com a venda acontecendo.",
-      "action": "Se um cliente mostrar queda de eventos do pixel sem queda de vendas reais, confira as configurações de destino do Advantage+ criativo. A aba Saúde das contas do VIGILO avisa quando o pixel para de receber eventos.",
-      "sources": [
-        9
-      ]
-    },
-    {
-      "id": "2026-10-13-gem",
-      "date": "2026-10-13",
-      "firstSeen": "2026-10-29",
-      "title": "Modelo GEM da Meta passa a guiar a entrega automaticamente",
-      "category": "algoritmo",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A Meta diz que o GEM, seu modelo central de anúncios, melhorou as conversões em 18,9% e a taxa de cliques em 12%.",
-      "what": "O GEM (Generative Ads Model) aprende com o uso de Facebook, Instagram, Reels e outros apps e alimenta os modelos que escolhem qual anúncio cada pessoa vê. Não há botão para ligar ou desligar. Os números são da própria Meta, sem base de comparação divulgada. Em 28/10 a Meta detalhou outras melhorias: as mudanças de ranqueamento do 2º trimestre deram 8,3% mais cliques e 15,7% mais conversões no Facebook; o Andromeda (que escolhe os anúncios candidatos) passou a considerar mais produtos de cada empresa e elevou as conversões no Facebook em 1,4% no 3º trimestre; e um novo modelo, o GenRecs, prevê bem anúncios recém-criados, com pouco histórico. Em post de engenharia de 28/10, a Meta disse ainda que a nova versão do Andromeda avalia mais de 1 bilhão de anúncios por segundo e que, desde 2025, ele trouxe 2,4% mais conversões no Facebook.",
-      "effect": "A entrega depende cada vez mais de sinais da Meta e menos da segmentação manual. Campanhas com público amplo e criativos variados tendem a aproveitar mais, e anúncios novos podem sair do zero mais rápido.",
-      "action": "Não há o que configurar. Compare o custo por resultado dos clientes nas últimas semanas (aba Evolução) para ver se houve mudança real na sua carteira.",
-      "sources": [
-        6,
-        9,
-        30,
-        44
-      ]
-    },
-    {
-      "id": "2026-10-11-ciclo-cliente",
-      "date": "2026-10-11",
-      "firstSeen": "2026-10-29",
-      "title": "Estratégia de ciclo de vida do cliente liberada para todos",
-      "category": "publicos",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": false,
-      "summary": "Uma opção no conjunto de anúncios direciona o orçamento só para clientes novos, com janela de 180 dias.",
-      "what": "De acordo com a Common Thread, a Customer Lifecycle Strategy ficou disponível para todos os anunciantes: um único ajuste no conjunto faz a Meta priorizar quem não comprou nos últimos 180 dias.",
-      "effect": "Ajuda campanhas de aquisição a não gastar com quem já é cliente, o que costuma baixar o custo por cliente novo.",
-      "action": "Teste em clientes que vendem para público recorrente (clínicas, lojas, academias) quando a meta for trazer gente nova.",
-      "sources": [
-        9
-      ]
-    },
-    {
-      "id": "2026-10-07-assistente-ia",
-      "date": "2026-10-07",
-      "firstSeen": "2026-10-29",
-      "title": "Assistente de IA no Gerenciador cria campanhas e mexe em orçamento",
-      "category": "gerenciador",
-      "impact": "medio",
-      "status": "em-teste",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "O assistente de IA do Gerenciador ganhou memória e vai criar campanhas e mexer em público e orçamento por conversa, sempre com aprovação do anunciante.",
-      "what": "Anunciado pela Meta em 6/10 na Advertising Week, com validade para o Brasil: o assistente de IA ganhou análises do Ads Creative Studio e memória mais detalhada; em breve vai planejar e criar campanhas, gerar imagens e textos e alterar público e orçamento pelo chat. Tarefas agendadas e alertas automáticos estão em teste. O que o agente prepara aparece como rascunho no Gerenciador e cada ação depende de permissão e aprovação explícita. A Meta diz que quem segue as recomendações do assistente tem 5% mais conversões pelo mesmo custo.",
-      "effect": "Facilita o trabalho, mas aumenta o risco de mudanças que ninguém da equipe percebeu, principalmente se alguém aprovar rascunhos sem revisar.",
-      "action": "Use a aba Alterações do VIGILO para conferir o que mudou em cada conta e quem mudou. Combine com a equipe quem pode aprovar rascunhos do assistente.",
-      "sources": [
-        9,
-        30,
-        31
-      ]
-    },
-    {
-      "id": "2026-08-26-diversidade-criativa",
-      "date": "2026-08-26",
-      "firstSeen": "2026-10-29",
-      "title": "Nota de diversidade criativa no Gerenciador de Anúncios",
-      "category": "anuncios",
-      "impact": "medio",
-      "status": "em-teste",
-      "region": "Global",
-      "confirmed": false,
-      "summary": "Cada conjunto ativo recebe Baixa, Média ou Alta conforme a variedade dos criativos.",
-      "what": "O Gerenciador passou a mostrar uma nota de diversidade criativa por conjunto, que a própria Meta chama de estimada e em desenvolvimento. Ela olha estilo, mensagem, tipo de gancho, formato e quem aparece no anúncio.",
-      "effect": "Criativos muito parecidos tendem a ser tratados como um só pelo algoritmo, o que pode limitar o alcance. Esse efeito é análise de agência, não confirmado pela Meta.",
-      "action": "Mantenha pelo menos três formatos realmente diferentes por conjunto (vídeo com pessoa, arte estática, carrossel, depoimento). A aba Criativos do VIGILO mostra os anúncios que cansaram.",
-      "sources": [
-        10
-      ]
-    },
-    {
-      "id": "2026-08-26-exclusao-posicionamentos",
-      "date": "2026-08-26",
-      "firstSeen": "2026-10-29",
-      "title": "Escolha manual de posicionamentos sai dos conjuntos de Vendas, Leads e Apps",
-      "category": "posicionamentos",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A Meta avisou em 12/10 que está tirando aos poucos a escolha manual de posicionamentos dos conjuntos de Vendas, Cadastros e Promoção de app; no lugar ficam regras de valor que reduzem o lance em até 90%.",
-      "what": "O que começou em agosto como sumiço em parte das contas virou remoção gradual avisada pela Meta em 12/10 nos conjuntos com objetivo de Vendas, Cadastros (leads) e Promoção de app. A substituta são as regras de valor, que só reduzem o lance em até 90% e não zeram a entrega. A página de ajuda dos posicionamentos também deixou de citar a promessa de custo por resultado 10% menor.",
-      "effect": "Fica mais difícil impedir que o orçamento vá para a Audience Network, o Threads ou outros posicionamentos fracos, justamente nos objetivos mais usados por negócios locais (leads e vendas).",
-      "action": "Confira quais contas já perderam os posicionamentos manuais e acompanhe no VIGILO o gasto por posicionamento. Onde houver gasto sem resultado, use regras de valor para reduzir o lance nesse posicionamento.",
-      "sources": [
-        11,
-        8,
-        34
-      ]
-    },
-    {
-      "id": "2026-01-01-impostos-brasil",
-      "date": "2026-01-01",
-      "firstSeen": "2026-10-29",
-      "title": "Anúncios no Brasil ficaram 12,15% mais caros com o repasse de impostos",
-      "category": "cobranca",
-      "impact": "alto",
-      "status": "em-vigor",
-      "region": "Brasil",
-      "confirmed": true,
-      "summary": "A Meta passou a repassar PIS/COFINS (9,25%) e ISS (2,9%) a quem é faturado pela Meta no Brasil.",
-      "what": "Desde 1º de janeiro de 2026, por causa da transição da reforma tributária, a Meta repassa os impostos que antes absorvia. No pós-pago, R$ 100 de anúncio viram R$ 113,83 na fatura. No pré-pago, os mesmos R$ 100 compram R$ 87,15 de anúncio.",
-      "effect": "O mesmo orçamento entrega menos. O custo por resultado aparente sobe para quem compara com 2025.",
-      "action": "Considere o repasse ao comparar com o ano passado e ao combinar orçamento com os clientes. Nas contas pré-pagas, o saldo acaba mais rápido. A aba Saldo previsto do VIGILO já usa o gasto real.",
-      "sources": [
-        12
-      ]
     }
   ],
   "categories": {
@@ -1603,6 +1604,21 @@
       "id": 87,
       "title": "Blaze Media: Meta Ads in 2026, what's changed (11/12/2026)",
       "url": "https://blazemedia.co.uk/2026/12/11/meta-ads-in-2026-whats-changed"
+    },
+    {
+      "id": 88,
+      "title": "Relevant Audience: queda da Meta em 14/12 no Gerenciador, na Marketing API e no WhatsApp",
+      "url": "https://www.relevantaudience.com/meta/meta-outage-ads-manager-marketing-api-whatsapp-14-december-2026/"
+    },
+    {
+      "id": 89,
+      "title": "PPC Land: França multa a Meta em €275 mi por barrar verificadora de anúncios",
+      "url": "https://ppc.land/france-fines-meta-eur275m-for-shutting-an-ad-checker-out-of-its-partner-scheme/"
+    },
+    {
+      "id": 90,
+      "title": "Meta (Sala de Imprensa Brasil): tendências de marketing digital para negócios no Brasil em 2027 (14/12/2026)",
+      "url": "https://about.fb.com/br/news/2026/12/tendencias-de-marketing-digital-para-negocios-no-brasil-em-2027/"
     }
   ]
 }
