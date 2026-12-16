@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T05:50:00-03:00",
-  "edition": "14 de dezembro de 2026",
-  "summary": "Faltam dez dias de Natal: a peça com prazo real e retirada na loja segue valendo, e o vídeo de janeiro precisa estar gravado esta semana. Em academias, os exemplos de anúncio que aparecem na Biblioteca de Anúncios são vídeos curtos com uma promessa de acolhimento ou de conveniência (horário, aula, local) e o convite para conhecer o espaço, sem corpo e sem antes e depois. Em imobiliárias, os anúncios que ficam no ar há mais tempo põem o preço ou a condição escrita na imagem e chamam para visita marcada. Na Meta, o Ads Manager aceita até 10 imagens e vídeos em um conjunto e a IA gera as variantes de formato: dá para subir vários conceitos de uma vez, mas confira a prévia.",
+  "updatedAt": "2026-12-16T06:00:00-03:00",
+  "edition": "16 de dezembro de 2026",
+  "summary": "Faltam nove dias para o Natal e a virada para janeiro: a peça com prazo real segue valendo, e liquidação e aula experimental precisam ser gravadas esta semana. A New Engen reúne análises da Meta indicando que conjuntos com criativos de ideias diferentes tiveram CPA 32% melhor e que vídeo 9:16 com som, dentro das zonas seguras do Reels, teve CPA 35% menor que imagem estática: o caminho é variar a ideia, não só a cor. Para negócios locais, as guias de pequenas empresas convergem em autenticidade, prova no lugar de promessa, carrossel de 3 a 5 cards para várias ofertas e parceria com criador local.",
   "rules": [
     {
       "title": "Suba vários conceitos de uma vez e deixe a Meta gerar os formatos",
@@ -39,7 +39,7 @@
     {
       "name": "Vídeo vertical curto (até 15 s) ou explicado (30 a 60 s)",
       "trend": "up",
-      "note": "Na Black Friday de 2025, em dados da AppLovin, vídeos com menos de 16 s tiveram o maior ganho de ROAS (83%). Fora de data de oferta, o vídeo pode ser mais longo: entre 10.000 anúncios que escalaram em 2026 (Winning Hunter), a mediana foi de 27 s, 58% eram 9:16 e o vídeo superou a imagem em cerca de 3 para 1. Grave primeiro em 9:16, com legenda em todas as falas. Desde 6/10, a Meta está liberando aos poucos anúncios de vídeo também nos resultados de busca do Instagram (vídeo único e carrossel de vídeos)."
+      "note": "Na Black Friday de 2025, em dados da AppLovin, vídeos com menos de 16 s tiveram o maior ganho de ROAS (83%). Fora de data de oferta, o vídeo pode ser mais longo: entre 10.000 anúncios que escalaram em 2026 (Winning Hunter), a mediana foi de 27 s, 58% eram 9:16 e o vídeo superou a imagem em cerca de 3 para 1. Grave primeiro em 9:16, com legenda em todas as falas. Desde 6/10, a Meta está liberando aos poucos anúncios de vídeo também nos resultados de busca do Instagram (vídeo único e carrossel de vídeos). Em meta-análise de 15 testes citada pela New Engen (dados da Meta), o vídeo 9:16 com som, feito dentro das zonas seguras do Reels, teve CPA 35% menor que a imagem estática."
     },
     {
       "name": "UGC / cara de orgânico",
@@ -59,7 +59,7 @@
     {
       "name": "Anúncio com criador ou com posts do próprio perfil",
       "trend": "up",
-      "note": "Os anúncios em parceria já somam receita anualizada de 15 bilhões de dólares para a Meta, e desde 5/11 dá para ver o resultado por criador no relatório. Novidade de novembro: um mesmo anúncio aceita até cinco posts orgânicos do perfil, o que facilita anunciar o que já foi bem no Instagram. Para negócio local, prefira microcriador da cidade e os posts com mais comentários, como mais um conceito no conjunto. Caso publicado pela Meta em 9/4/2026 (resultado informado pela Meta e pelos parceiros): a Steve Madden combinou anúncio de parceria com catálogo Advantage+ e, contra catálogo sozinho, teve custo por ação 76,8% menor e 4,3 vezes mais compras."
+      "note": "Os anúncios em parceria já somam receita anualizada de 15 bilhões de dólares para a Meta, e desde 5/11 dá para ver o resultado por criador no relatório. Novidade de novembro: um mesmo anúncio aceita até cinco posts orgânicos do perfil, o que facilita anunciar o que já foi bem no Instagram. Para negócio local, prefira microcriador da cidade e os posts com mais comentários, como mais um conceito no conjunto. Caso publicado pela Meta em 9/4/2026 (resultado informado pela Meta e pelos parceiros): a Steve Madden combinou anúncio de parceria com catálogo Advantage+ e, contra catálogo sozinho, teve custo por ação 76,8% menor e 4,3 vezes mais compras. Em experimento da Meta com cerca de 2.400 anunciantes (citado pela New Engen), somar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e elevou o clique em 13%; o desempenho não é garantido."
     },
     {
       "name": "Anúncio de catálogo (estoque de lojas, carros e imóveis)",
@@ -69,7 +69,7 @@
     {
       "name": "Carrossel",
       "trend": "steady",
-      "note": "Forte no catálogo (no estudo da Confect com 2,6 bilhões de impressões da Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média) e bom para guia de presentes por faixa de preço, objeções e \"top 5 do cardápio\". Fora do catálogo, teste contra a imagem única: num levantamento da ShortsIntel com 546 anúncios dos EUA, só 18 eram carrossel, pouco para concluir que dura mais. Em estética, a Web Tonic reúne dados de que o carrossel teve custo por clique 20% a 30% menor que a imagem única: bom para mostrar passo a passo da avaliação ou opções de vale-presente."
+      "note": "Forte no catálogo (no estudo da Confect com 2,6 bilhões de impressões da Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média) e bom para guia de presentes por faixa de preço, objeções e \"top 5 do cardápio\". Fora do catálogo, teste contra a imagem única: num levantamento da ShortsIntel com 546 anúncios dos EUA, só 18 eram carrossel, pouco para concluir que dura mais. Em estética, a Web Tonic reúne dados de que o carrossel teve custo por clique 20% a 30% menor que a imagem única: bom para mostrar passo a passo da avaliação ou opções de vale-presente. Para negócios locais com várias ofertas, a Verde Media aponta de 3 a 5 cards como número ideal (dado da própria agência); a Location3 cita o carrossel entre os formatos fortes de 2026 para quem tem várias ofertas, unidades ou provas."
     },
     {
       "name": "Imagem estática",
@@ -151,71 +151,6 @@
       "sources": [
         131,
         132
-      ]
-    },
-    {
-      "id": "problema-solucao-como-funciona",
-      "title": "Problema do cliente → como a gente resolve, mostrado em 3 passos",
-      "format": "video",
-      "formatLabel": "Vídeo ou arte problema e solução",
-      "duration": "15 a 30 s, ou —",
-      "ratio": "9:16 e 4:5",
-      "status": "em-alta",
-      "niches": [
-        "Todos"
-      ],
-      "why": "No levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas, o tema \"problema e solução\" apareceu em todas as contas, com mediana de 31% da verba dos melhores anúncios, e o \"como funciona\" teve custo por resultado 18% menor que a média da conta, mais baixo em 7 de 11 contas. É um formato que serve para quase todo negócio local e que dá para fazer em vídeo e em arte estática, o que ajuda a diversidade criativa do conjunto.",
-      "how": [
-        "Liste 3 problemas práticos que o cliente tem antes de comprar (demora, preço que muda, não saber como funciona).",
-        "Abra com o problema escrito na tela em até 8 palavras.",
-        "Mostre a solução em 3 passos reais (\"você chama no WhatsApp → a gente avalia → você recebe/agenda\"), com imagens do lugar e da equipe.",
-        "Feche com o primeiro passo como chamada: \"manda 'quero' no WhatsApp\".",
-        "Faça a mesma ideia em vídeo e em arte 4:5, como conceitos diferentes."
-      ],
-      "hooks": [
-        "\"Orçamento que muda na hora de pagar? Aqui funciona assim.\"",
-        "\"Como funciona o pedido de [produto] em 3 passos.\"",
-        "\"Pedir [serviço] em [bairro] sem esperar dias: é assim que a gente faz.\"",
-        "\"Do WhatsApp até a entrega: 3 passos, sem surpresa.\""
-      ],
-      "avoid": "Em saúde, estética e academia, o problema não pode ser da pessoa que assiste (\"está acima do peso?\", \"tem vergonha do sorriso?\"): fale do processo, como \"marcar avaliação é demorado\". Pergunta como gancho principal: na mesma amostra, apareceu em só 5% da verba dos melhores anúncios.",
-      "sources": [
-        128
-      ]
-    },
-    {
-      "id": "varejo-natal-presente-prazo",
-      "title": "Varejo no Natal: guia de presentes por faixa de preço e, a partir de 15/12, \"ainda dá tempo, retire hoje\"",
-      "format": "carrossel",
-      "formatLabel": "Carrossel ou Reels + WhatsApp",
-      "duration": "—",
-      "ratio": "4:5 e 9:16",
-      "status": "em-alta",
-      "niches": [
-        "Varejo e lojas",
-        "Pet",
-        "Restaurantes",
-        "Estética"
-      ],
-      "why": "A partir de 1/12, quem compra presente quer resolver rápido: preço, prazo e onde pegar. A orientação para dezembro é falar de vale-presente, retirada na loja e prazos claros de entrega, e testar Reels contra imagem com ideias de presente e demonstração do produto. Segundo o guia de fim de ano da Meta para 2026, 1 em cada 3 compradores costuma comprar na loja física depois de ver o produto nas redes: para loja de bairro, dizer \"retire hoje\" pesa tanto quanto o desconto.",
-      "how": [
-        "Separe 4 a 6 produtos por faixa: \"até R$ 50\", \"até R$ 100\", \"até R$ 200\".",
-        "Carrossel: 1º cartão com a faixa de preço e \"retire hoje na loja\" ou o prazo de entrega real; um cartão por produto com foto real e preço; último cartão com endereço e WhatsApp.",
-        "Versão Reels: vendedor pegando os produtos na prateleira e mostrando na mão, com a faixa de preço na tela no primeiro segundo.",
-        "Troque o criativo, não a campanha: suba a peça de Natal num conjunto novo da mesma campanha a partir de 1/12.",
-        "A partir de 15/12, suba em conjunto separado um Stories de 6 a 10 s com a data-limite grande na tela (\"pedidos até dia 23\", \"hoje até as 18h\") e o vale-presente enviado pelo WhatsApp (bom também para salão, estética e restaurante)."
-      ],
-      "hooks": [
-        "\"Presente até R$ 100 que ninguém vai trocar: arrasta pro lado.\"",
-        "\"Comprou hoje, retira hoje aqui em [bairro].\"",
-        "\"Ainda falta o presente de alguém? A gente embrulha e você leva na hora.\"",
-        "\"Esqueceu alguém? Vale-presente em 5 minutos pelo WhatsApp.\""
-      ],
-      "avoid": "Prazo de entrega que a loja não cumpre ou contagem regressiva falsa. Papai Noel de banco de imagens e arte cheia de texto. Usar a mesma peça de desconto da Black Friday em dezembro: o motivo de compra mudou.",
-      "sources": [
-        80,
-        81,
-        101
       ]
     },
     {
@@ -308,40 +243,6 @@
         98,
         99,
         100
-      ]
-    },
-    {
-      "id": "restaurante-reveillon-lugar-garantido",
-      "title": "Restaurante: ceia por encomenda e réveillon com lugar pago antecipado",
-      "format": "video",
-      "formatLabel": "Vídeo curto + Stories",
-      "duration": "10 a 20 s",
-      "ratio": "9:16",
-      "status": "em-alta",
-      "niches": [
-        "Restaurantes"
-      ],
-      "why": "Depois da encomenda de Natal, a próxima venda do restaurante é a noite de 31 e o dia 1º. A SevenRooms recomenda vender data especial como lugar pago antecipadamente, com menu fechado e adicionais escolhidos na reserva: em dados dos EUA, 63% dos clientes pagariam mais por um menu de comemoração e reservas com adicional pago antes renderam 16% a mais por pessoa. A TouchBistro (atualizada em 24/11) lista o que costuma encher a casa: menu degustação, festa com tema, open de drinks com opção sem álcool e o almoço de 1º de janeiro com comida de conforto. Vídeo do salão arrumado mostra o que a pessoa está comprando melhor que arte com texto.",
-      "how": [
-        "Para a ceia de Natal e de Ano-Novo por encomenda, ponha na peça o cardápio, quantas pessoas serve, o preço e a data-limite do pedido, e ofereça horários de retirada espalhados para não acumular tudo num só.",
-        "Monte 1 pacote fechado (menu, horário, valor por pessoa) e 1 ou 2 adicionais para escolher na reserva (espumante, mesa com vista, drinks).",
-        "Grave 10 a 20 s do salão sendo decorado ou da mesa posta, com o pacote e o valor na tela no primeiro segundo.",
-        "Leve para o WhatsApp ou link de reserva com sinal via Pix: lugar garantido só com o sinal pago.",
-        "Faça uma peça separada para o almoço de 1º de janeiro (\"ressaca do réveillon\", comida de conforto) e outra para festas de empresa ou grupos que queiram fechar o espaço.",
-        "Nos últimos dias, Stories com o número real de mesas restantes, atualizado quando mudar."
-      ],
-      "hooks": [
-        "\"Réveillon sem lavar louça: menu completo e mesa garantida. Vagas para [x] mesas.\"",
-        "\"Olha como vai ficar o salão no dia 31.\"",
-        "\"1º de janeiro: a gente abre, você só aparece. Almoço de ressaca a partir das 12h.\"",
-        "\"Quer a mesa da janela na virada? Ela vai com o sinal.\"",
-        "\"Ceia para 6 pessoas, pronta para buscar no dia 24. Pedidos até dia 20.\""
-      ],
-      "avoid": "\"Últimas vagas\" que não são as últimas. Foto de salão de banco de imagens. Peça centrada em bebida alcoólica: siga a política de álcool da Meta (só para público adulto, sem incentivar consumo excessivo) e ofereça a opção sem álcool. Vender mais lugares do que a cozinha aguenta. Aceitar mais encomendas do que a cozinha entrega no prazo.",
-      "sources": [
-        115,
-        116,
-        130
       ]
     },
     {
@@ -445,7 +346,7 @@
       "formatLabel": "Imagem única ou carrossel de imóvel",
       "duration": "—",
       "ratio": "4:5 (ou 1:1)",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Imobiliárias"
       ],
@@ -474,7 +375,7 @@
       "formatLabel": "Vídeo curto do espaço + formulário",
       "duration": "10 a 20 s",
       "ratio": "9:16 e 4:5",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Academias"
       ],
@@ -505,11 +406,11 @@
       "formatLabel": "Conjunto com várias mídias",
       "duration": "conforme cada peça",
       "ratio": "9:16, 4:5 e 1:1",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Todos"
       ],
-      "why": "Segundo a eMarketer (25/6/2026), o Ads Manager permite subir até 10 imagens e vídeos em um conjunto; a IA combina e gera variantes em outros formatos e proporções, com ajuste de corte, texto, link e posicionamento. A Segwise (atualizada em 3/12/2026) registra que desde 19/8 a Meta AI pode apontar qual criativo deixou de ressoar e por quê, só em campanhas da Meta. Como a coluna de diversidade criativa trata peças parecidas como uma só, o ganho está em subir conceitos diferentes, não cópias.",
+      "why": "Segundo a eMarketer (25/6/2026), o Ads Manager permite subir até 10 imagens e vídeos em um conjunto; a IA combina e gera variantes em outros formatos e proporções, com ajuste de corte, texto, link e posicionamento. A Segwise (atualizada em 3/12/2026) registra que desde 19/8 a Meta AI pode apontar qual criativo deixou de ressoar e por quê, só em campanhas da Meta. Como a coluna de diversidade criativa trata peças parecidas como uma só, o ganho está em subir conceitos diferentes, não cópias. Em análise interna da Meta com 2.703 conjuntos, os criativamente diversos tiveram CPA 32% melhor que os de anúncios idênticos (New Engen, 9/12/2026). A mesma fonte diz que a Meta trata anúncios muito parecidos como uma ideia só, mesmo em arquivos diferentes.",
       "how": [
         "Escolha 3 a 5 conceitos que mudem pelo menos dois pontos: pessoa, gancho, formato, oferta ou tema (ex.: dono falando, bastidor, depoimento, oferta com preço, passo a passo).",
         "Suba cada conceito em 9:16 e, quando houver, também em 4:5; confira o texto dentro da zona segura.",
@@ -524,7 +425,100 @@
       "sources": [
         143,
         144,
-        93
+        93,
+        147
+      ]
+    },
+    {
+      "id": "varejo-janeiro-carrossel-3-a-5-produtos",
+      "title": "Varejo: carrossel de 3 a 5 produtos com preço e prazo para a liquidação de janeiro",
+      "format": "carrossel",
+      "formatLabel": "Carrossel de produtos",
+      "duration": "—",
+      "ratio": "4:5 ou 1:1",
+      "status": "novo",
+      "niches": [
+        "Varejo e lojas",
+        "Pet"
+      ],
+      "why": "Depois do Natal, a loja tem vários produtos para girar e o carrossel mostra várias ofertas num anúncio só. A Verde Media, guia para pequenas empresas, aponta de 3 a 5 cards como número ideal (dado da própria agência) e diz que texto demais na imagem pesa contra o anúncio. A Location3 lista o carrossel entre os formatos de melhor desempenho em 2026 para quem tem várias ofertas, unidades ou provas. A Verde Media também alerta que desconto sem prazo ensina o cliente a esperar promoção.",
+      "how": [
+        "Card 1: o gancho com a faixa de preço (\"tudo até R$ 99\") e a data final da liquidação.",
+        "Cards 2 a 4: um produto por card, foto real da loja, preço e uma palavra de benefício.",
+        "Último card: endereço, horário e botão de WhatsApp.",
+        "Grave um vídeo vertical curto da vitrine para rodar no mesmo conjunto, com outra ideia, e troque os cards a cada 2 a 4 semanas."
+      ],
+      "hooks": [
+        "\"Liquidação de janeiro: 4 achados até R$ 99, só até domingo.\"",
+        "\"Sobrou do Natal e está com preço de estoque: passa na loja.\"",
+        "\"Se você ainda não trocou [produto], olha estes 4.\""
+      ],
+      "avoid": "Mais de 5 cards, foto de banco de imagem e muito texto sobre a foto. Desconto sem data final. Produto sem preço visível.",
+      "sources": [
+        149,
+        148
+      ]
+    },
+    {
+      "id": "estetica-apresentacao-profissional-60s",
+      "title": "Estética: a profissional se apresenta em 60 s (quem atende, credenciais e a sala)",
+      "format": "video",
+      "formatLabel": "Vídeo de apresentação (especialista)",
+      "duration": "30 a 60 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Estética",
+        "Saúde e odontologia"
+      ],
+      "why": "A Web Tonic, reunindo dados de terceiros, indica que 81% dos novos pacientes verificam credenciais online e que a apresentação da profissional em cerca de 60 s e o passo a passo de tratamento em 30 a 60 s são durações recomendadas por especialistas de marketing do setor (Sky Highway Marketing, citado pela página). Conteúdo filmado no celular e natural tende a superar o muito produzido. A mesma página cita que vídeo converte de 2,7 a 4,1 vezes mais que imagem em cosméticos no Meta, mas é dado secundário de produtos de beleza, não de clínica: use como indício, não como meta.",
+      "how": [
+        "A profissional olha para a câmera e diz nome, formação e há quantos anos atende.",
+        "Mostre a recepção, a sala e os equipamentos em cortes rápidos, com texto na tela.",
+        "Explique em linguagem simples como é o primeiro atendimento, sem falar de resultado.",
+        "Feche com a chamada para agendar avaliação e o bairro."
+      ],
+      "hooks": [
+        "\"Sou [nome], [formação], e é eu quem vai te atender na primeira vez.\"",
+        "\"Quer conhecer a sala antes de marcar? Vem comigo.\"",
+        "\"Três coisas que eu explico em toda avaliação.\""
+      ],
+      "avoid": "Falar da aparência ou da condição de quem assiste (política de atributos pessoais da Meta), antes e depois, promessa de resultado e foto de corpo para emagrecimento. Confira as regras do conselho profissional sobre o que pode aparecer na publicidade.",
+      "sources": [
+        150,
+        151,
+        121
+      ]
+    },
+    {
+      "id": "todos-parceria-criador-local",
+      "title": "Todos: anúncio de parceria com um criador local ou cliente fiel",
+      "format": "ugc",
+      "formatLabel": "Anúncio de parceria (criador local)",
+      "duration": "15 a 30 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Todos"
+      ],
+      "why": "Em experimento da Meta com cerca de 2.400 anunciantes, citado pela New Engen, acrescentar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e aumentou o clique em 13%, sem garantia de que se repita. A Location3 destaca que o anúncio roda pelo perfil do criador e traz mais prova social. A Stackmatix registra que a Meta ampliou os Partnership Ads em dezembro de 2025, com central de conteúdo de criadores. A Verde Media cita de US$ 100 a US$ 300 por vídeo de criador freelancer, valor de referência dos EUA.",
+      "how": [
+        "Escolha um microcriador do bairro ou um cliente fiel com perfil real e combine o roteiro em 3 pontos, não palavra por palavra.",
+        "Peça o vídeo gravado no celular, vertical, com legenda.",
+        "Autorize a parceria no Instagram e use a etiqueta de parceria paga para rodar o anúncio pelo perfil do criador.",
+        "Coloque no mesmo conjunto que o vídeo do dono, com ideias diferentes."
+      ],
+      "hooks": [
+        "\"Eu fui na [negócio] sem esperar muito e olha o que aconteceu.\"",
+        "\"3 motivos pelos quais eu voltei na [negócio] no mesmo mês.\"",
+        "\"O que ninguém te conta sobre [serviço] aqui no [bairro].\""
+      ],
+      "avoid": "Roteiro decorado e produção de estúdio. Em saúde e estética, o criador não pode falar da condição de quem assiste nem prometer resultado. Não rode sem a etiqueta de parceria paga.",
+      "sources": [
+        147,
+        148,
+        149,
+        152
       ]
     }
   ],
@@ -543,11 +537,6 @@
       "id": 18,
       "title": "Why Some Boring Ads Beat Polished Ads on Meta (Segwise)",
       "url": "https://segwise.ai/blog/why-boring-ads-beat-polished-ads"
-    },
-    {
-      "id": 21,
-      "title": "Anúncios de estoque automotivo no Facebook (AdsUploader, 27/10/2026)",
-      "url": "https://adsuploader.com/pt/blog/facebook-automotive-inventory-ads"
     },
     {
       "id": 34,
@@ -573,31 +562,6 @@
       "id": 69,
       "title": "Anatomy of a Scaling Meta Ad: 10.000 criativos que escalaram em 2026 (Winning Hunter, 15/9/2026)",
       "url": "https://winninghunter.com/tr/blog/anatomy-of-a-scaling-meta-ad"
-    },
-    {
-      "id": 80,
-      "title": "2026 Holiday Marketing Strategy: What Meta Says Will Win This Season (TechWyse, 28/9/2026)",
-      "url": "https://www.techwyse.com/blog/social-media-marketing/2026-holiday-marketing-strategy-meta-ads"
-    },
-    {
-      "id": 81,
-      "title": "Meta publishes 2026 holiday planning guide (Social Media Today, 11/6/2026)",
-      "url": "https://www.socialmediatoday.com/news/meta-publishes-2026-holiday-planning-guide/822744/"
-    },
-    {
-      "id": 82,
-      "title": "Social Media for Car Dealerships: The 2026 Playbook (Covideo, 8/7/2026)",
-      "url": "https://www.covideo.com/resources/blog/social-media-for-car-dealerships-the-2026/"
-    },
-    {
-      "id": 83,
-      "title": "Facebook Ads for Car Dealerships: The Complete 2026 Strategy Guide (Graphed, 19/7/2026)",
-      "url": "https://www.graphed.com/blog/facebook-ads-for-car-dealerships"
-    },
-    {
-      "id": 84,
-      "title": "12 vehicle ad Dos and Don'ts (Phyron, atualizado 13/11/2026)",
-      "url": "https://www.phyron.com/resources/twelve-vehicle-ad-dos-and-donts-you-need-to-know-before-your-next-campaign"
     },
     {
       "id": 90,
@@ -630,24 +594,9 @@
       "url": "https://stape.io/blog/real-estate-facebook-ads"
     },
     {
-      "id": 101,
-      "title": "2026 holiday advertising trends: 5 ways to adapt (Smartly, 4/9/2026)",
-      "url": "https://www.smartly.io/resources/2026-holiday-advertising-trends-5-ways-to-adapt"
-    },
-    {
       "id": 108,
       "title": "Fitness Facebook Ads Statistics 2026 (Web Tonic, atualizado 9/10/2026)",
       "url": "https://www.webtonic.io/blog/fitness-facebook-ads-statistics"
-    },
-    {
-      "id": 115,
-      "title": "The Restaurant's Guide to Christmas: Marketing & Promotion Ideas (SevenRooms, 4/9/2026)",
-      "url": "https://sevenrooms.com/blog/the-restaurants-guide-to-christmas-ideas-for-promotions-marketing-and-menus/"
-    },
-    {
-      "id": 116,
-      "title": "12 New Year's Eve Restaurant Marketing Ideas to Ring in 2027 (TouchBistro, atualizado 24/11/2026)",
-      "url": "https://www.touchbistro.com/blog/new-years-eve-restaurant-promotion-ideas/"
     },
     {
       "id": 117,
@@ -675,19 +624,9 @@
       "url": "https://lineardesign.com/blog/meta-ads-for-med-spas/"
     },
     {
-      "id": 122,
-      "title": "How to leverage medspa gift card sales as a high-ROI marketing channel (Zenoti, 17/12/2025)",
-      "url": "https://www.zenoti.com/en-uk/thecheckin/medspa-gift-card-sales-marketing"
-    },
-    {
       "id": 123,
       "title": "Med Spa Facebook & Instagram Ads Statistics: 2026 Benchmarks & Costs (Web Tonic, atualizado 9/10/2026)",
       "url": "https://www.webtonic.io/blog/medical-spa-aesthetics-facebook-ads-statistics"
-    },
-    {
-      "id": 125,
-      "title": "Meta shares holiday 2026 tips for small businesses (Social Media Today, 2/8/2026)",
-      "url": "https://www.socialmediatoday.com/news/meta-shares-holiday-2026-tips-for-small-businesses/826785/"
     },
     {
       "id": 127,
@@ -698,16 +637,6 @@
       "id": 128,
       "title": "What the Best-Performing Meta Ads Have in Common: 2026 Data From 483 Top Creatives (Biddyco, 27/9/2026)",
       "url": "https://www.biddyco.com/blog-posts/best-performing-meta-ads"
-    },
-    {
-      "id": 129,
-      "title": "Restaurant Ad Examples That Fill Tables on Facebook (Madgicx, atualizado 12/11/2026)",
-      "url": "https://madgicx.com/blog/restaurant-ad-examples"
-    },
-    {
-      "id": 130,
-      "title": "Da Black Friday ao Réveillon, restaurantes adaptam estratégias para atrair clientes (ABC da Comunicação, 25/11/2026)",
-      "url": "https://www.abcdacomunicacao.com.br/da-black-friday-ao-reveillon-restaurantes-adaptam-estrategias-para-atrair-clientes/"
     },
     {
       "id": 131,
@@ -730,11 +659,6 @@
       "url": "https://inbeat.agency/blog/pet-advertising-examples"
     },
     {
-      "id": 135,
-      "title": "Pets e animais: Creative DNA Benchmarks do 1º trimestre de 2026 (Benly)",
-      "url": "https://benly.ai/benchmarks/q1-2026/pets-animals"
-    },
-    {
       "id": 136,
       "title": "Ad Creative in the Manufacturing Industry: 2026 Statistics Roundup (Web Tonic, atualizado 9/10/2026)",
       "url": "https://www.webtonic.io/blog/manufacturing-ad-creative-statistics"
@@ -743,21 +667,6 @@
       "id": 137,
       "title": "Caso de fabricante B2B com Meta Ads (Spilno, 20/7/2026)",
       "url": "https://spilnoagency.com.ua/en/cases-us/b2b-manufacturer-meta-ads-case-study"
-    },
-    {
-      "id": 138,
-      "title": "Advertising Week New York 2026: novas capacidades de IA para campanhas (Meta, 6/10/2026)",
-      "url": "https://about.fb.com/br/news/2026/10/advertising-week-new-york-2026-novas-capacidades-de-ia-para-guiar-campanhas-e-alcancar-clientes/"
-    },
-    {
-      "id": 139,
-      "title": "Destaque em performance: tendências globais (Meta, 9/4/2026)",
-      "url": "https://about.fb.com/br/news/2026/04/destaque-em-performance-tendencias-globais/"
-    },
-    {
-      "id": 140,
-      "title": "Meta Reels Ad Specs 2026: tamanhos, zonas seguras e duração (CineRads, revisado em 7/9/2026)",
-      "url": "https://www.cinerads.com/blog/meta-ads-video-creative-best-practices"
     },
     {
       "id": 141,
@@ -788,6 +697,36 @@
       "id": 146,
       "title": "Meta Ads for Fitness Brands: Creative That Converts (MHI Growth Engine, 30/11/2026)",
       "url": "https://mhigrowthengine.com/blog/meta-ads-for-fitness-brands/"
+    },
+    {
+      "id": 147,
+      "title": "Meta Ads Strategy for 2027: Build a Creative System That Compounds (New Engen, 9/12/2026)",
+      "url": "https://newengen.com/insights/meta-ads-strategy/"
+    },
+    {
+      "id": 148,
+      "title": "Stop the Scroll: Social Ad Creative Trends for Multi-Location Brands (Location3, 15/4/2026)",
+      "url": "https://location3.com/blog/social-ad-creative-trends-multi-location-brands/"
+    },
+    {
+      "id": 149,
+      "title": "The Small Business Guide to Meta Ads Creative in 2026 (Verde Media)",
+      "url": "https://verdemedia.com/blog/the-guide-to-meta-ads-creative-2026"
+    },
+    {
+      "id": 150,
+      "title": "Med Spa Video Marketing Statistics: Engagement, ROI & Platform Benchmarks (Web Tonic, atualizado 9/10/2026)",
+      "url": "https://www.webtonic.io/blog/medical-spa-video-marketing-statistics"
+    },
+    {
+      "id": 151,
+      "title": "How Medical Spa & Aesthetics Businesses Use Ad Creative in 2026 (Web Tonic, atualizado 9/10/2026)",
+      "url": "https://www.webtonic.io/blog/medical-spa-ad-creative-statistics"
+    },
+    {
+      "id": 152,
+      "title": "Meta Ads Updates 2026: Latest Features and Changes (Stackmatix, 3/9/2026)",
+      "url": "https://www.stackmatix.com/blog/meta-ads-updates"
     }
   ]
 }
