@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-16T07:00:00-03:00",
-  "edition": "16 de dezembro de 2026",
-  "summary": "Sem mudança nova de impacto alto desde a última edição. O que pede ação: a queda de 14/12 no Gerenciador e na Marketing API (cerca de 3h40) pode ter deixado alterações sem salvar, campanhas duplicadas e buracos nos relatórios, então confira o histórico das contas. Revise os avisos de 'eventos automáticos' no Gerenciador de Eventos de cada pixel (relato: ativação 30 dias após o aviso, sem valor em Purchase). A Meta no Brasil detalhou o que vem em 2027 (Business Agent no WhatsApp, Partnership Ads no Status), ainda sem datas. Termos Comerciais seguem suspensos e a API está na v27.0.",
+  "updatedAt": "2026-12-17T07:00:00-03:00",
+  "edition": "17 de dezembro de 2026",
+  "summary": "Sem mudança nova de impacto alto desde a última edição. Segue o que pede ação: confira o histórico das contas após a queda de 14/12 no Gerenciador e na Marketing API e revise os avisos de 'eventos automáticos' em cada pixel. Novidade leve: a Meta vai pagar a taxa sobre notícias na Austrália (sem efeito no Brasil). Termos Comerciais seguem suspensos e a API está na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -18,6 +18,14 @@
       "date": "2026-12-31",
       "title": "WhatsApp: migrar paid_messaging_account_id para messaging_account_id (relato)",
       "text": "Segundo o AdsUploader, que cita a documentação da Meta, integrações do WhatsApp precisam trocar o campo até 31/12/2026. Não abri a página oficial; confirme no changelog do WhatsApp.",
+      "sources": [
+        27
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "title": "Graph API v21.0 é removida (relato)",
+      "text": "Segundo o AdsUploader, a v21.0 deixa de funcionar em 21/01/2027. Confirme no changelog da Meta e veja se alguma integração ainda chama essa versão.",
       "sources": [
         27
       ]
@@ -57,6 +65,24 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-13-australia-taxa-noticias",
+      "date": "2026-12-13",
+      "firstSeen": "2026-12-17",
+      "title": "Meta diz que vai pagar a taxa australiana sobre receita de anúncios em vez de fechar acordos com veículos de notícia",
+      "category": "cobranca",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "Austrália",
+      "confirmed": false,
+      "summary": "A taxa de 2,75% sobre a receita de anúncios na Austrália vale desde 27/08/2026; a Meta optou por pagar em vez de fazer acordos.",
+      "what": "Segundo o PPC Land (que cita a Guardian Australia de 13/12 e um porta-voz da Meta), a lei do News Bargaining Incentive vale desde 27/08/2026 para plataformas com mais de A$ 250 milhões em receita de anúncios no país. A taxa é de 2,75%, com abatimento por gasto com veículos de notícia. A estimativa do PPC Land é de cerca de A$ 47,85 milhões por ano, não um número oficial. Primeiros relatórios em 01/03/2027.",
+      "effect": "Sem efeito no Brasil. Mostra a pressão regulatória sobre receita de anúncios, que pode virar custo repassado em outros países.",
+      "action": "Nenhuma ação para contas brasileiras; só acompanhe se algo parecido surgir no Brasil.",
+      "sources": [
+        91
+      ]
+    },
     {
       "id": "2026-12-14-queda-ads-manager-api",
       "date": "2026-12-14",
@@ -1619,6 +1645,11 @@
       "id": 90,
       "title": "Meta (Sala de Imprensa Brasil): tendências de marketing digital para negócios no Brasil em 2027 (14/12/2026)",
       "url": "https://about.fb.com/br/news/2026/12/tendencias-de-marketing-digital-para-negocios-no-brasil-em-2027/"
+    },
+    {
+      "id": 91,
+      "title": "PPC Land: Meta opta por pagar a taxa de notícias da Austrália (15/12/2026)",
+      "url": "https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/"
     }
   ]
 }
