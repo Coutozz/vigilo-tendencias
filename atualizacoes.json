@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-17T07:00:00-03:00",
-  "edition": "17 de dezembro de 2026",
-  "summary": "Sem mudança nova de impacto alto desde a última edição. Segue o que pede ação: confira o histórico das contas após a queda de 14/12 no Gerenciador e na Marketing API e revise os avisos de 'eventos automáticos' em cada pixel. Novidade leve: a Meta vai pagar a taxa sobre notícias na Austrália (sem efeito no Brasil). Termos Comerciais seguem suspensos e a API está na v27.0.",
+  "updatedAt": "2026-12-18T07:00:00-03:00",
+  "edition": "18 de dezembro de 2026",
+  "summary": "Sem mudança nova de impacto alto desde a última edição. A Meta divulgou dados da Cyber 5 (custo por compra 13% menor que em outubro, mas com CPM 36% maior), úteis para relatórios de fim de ano, e o Instagram lançou app para TVs no Brasil, sem anúncios por ora. O que ainda pede ação: revise os avisos de 'eventos automáticos' em cada pixel e o histórico das contas após a queda de 14/12. Termos Comerciais seguem suspensos (revisão não esperada antes do início de 2027) e a API está na v27.0.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -65,6 +65,42 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-16-cyber5-custo-compra",
+      "date": "2026-12-16",
+      "firstSeen": "2026-12-18",
+      "title": "Meta divulga números da Cyber 5: custo por compra 13% menor que em outubro",
+      "category": "algoritmo",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Segundo post da Meta de 16/12, o custo por compra mediano na Cyber 5 (26 a 30/11) ficou 13% abaixo de outubro, com CPM 36% maior e conversão 49% maior.",
+      "what": "Segundo o PPC Land, que cita post da Meta for Business de 16/12/2026, o custo por compra mediano de anúncios otimizados para compra ficou 13% abaixo da base de 1 a 28/10 (19% abaixo na Cyber Monday). A taxa de conversão mediana subiu 49% e o CPM mediano subiu 36%. Por segmento, a conversão subiu 86% no varejo, 84% em bens de consumo e 63% em moda. Os dados são globais, sem número de anunciantes nem recorte por país. O PPC Land observa que os números não fecham entre si (o custo implícito seria cerca de 9% menor) e que a Meta não cita a mudança de contagem do pixel de 12/11.",
+      "effect": "Serve de referência para explicar a clientes de varejo e e-commerce por que o CPM subiu mas o custo por compra não. Não é benchmark do Brasil nem de negócios locais.",
+      "action": "Use como contexto em relatórios de fim de ano, sem prometer o mesmo resultado; compare sempre com o histórico da própria conta, e lembre que a Meta recomenda não presumir que o primeiro trimestre será mais barato.",
+      "sources": [
+        92
+      ]
+    },
+    {
+      "id": "2026-12-08-instagram-tv-brasil",
+      "date": "2026-12-08",
+      "firstSeen": "2026-12-18",
+      "title": "Instagram lança app para smart TVs no Brasil, com Reels e Stories",
+      "category": "posicionamentos",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Brasil",
+      "confirmed": true,
+      "summary": "O app do Instagram para TVs (Tizen e Google TV) chegou ao Brasil em liberação gradual; nenhuma fonte cita anúncios nele.",
+      "what": "Segundo o Tecnoblog, que cita comunicado da Meta de 08/12/2026, o app mostra Reels e Stories com reprodução automática, feed, canais e aba de amigos, em TVs Samsung, TCL, Toshiba, Semp, Philips e acessórios Fire TV. A liberação é gradual e sem data para todas as TVs. O formato estreou nos EUA em junho de 2026. A matéria não fala de anúncios.",
+      "effect": "Reels dos clientes podem passar a ser vistos em tela grande. Não há posicionamento de anúncio em TV anunciado, então sem efeito em entrega ou custo por enquanto.",
+      "action": "Nada a mudar em campanhas; se quiser aproveitar, cuide de Reels em vertical de boa qualidade e legenda legível, e só trate TV como posicionamento se a Meta anunciar anúncios no app.",
+      "sources": [
+        93
+      ]
+    },
     {
       "id": "2026-12-13-australia-taxa-noticias",
       "date": "2026-12-13",
@@ -1137,70 +1173,6 @@
         4,
         5
       ]
-    },
-    {
-      "id": "2026-10-23-termos-ia-adiados",
-      "date": "2026-11-18",
-      "firstSeen": "2026-10-29",
-      "title": "Novos Termos Comerciais seguem suspensos: Meta prevê consulta em fases até o início de 2027",
-      "category": "politicas",
-      "impact": "alto",
-      "status": "adiado",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Os novos termos, incluindo a responsabilidade do anunciante pelas edições da IA, não entraram em vigor em 20/11; em 18/11 a Meta descreveu uma consulta em três fases que vai até o início de 2027, e os termos atuais seguem valendo.",
-      "what": "Os novos Termos Comerciais e de anúncios autoatendidos incluem uma seção de recursos de IA: o anunciante é o único responsável pelas alterações que a IA da Meta faz nos anúncios, mesmo nos recursos ligados por padrão (melhorias do Advantage+ criativo, sitelinks automáticos, tradução, imagens geradas). Depois de adiar de 30/10 para 20/11, a Meta publicou aviso (divulgado em 5/11) de que os Termos Comerciais, de Catálogo de Produtos, de anúncios autoatendidos e de IA generativa em criativos atualizados estão suspensos e não entram em vigor em 20/11/2026. Diz que continua consultando o mercado e dará notícia quando tiver novidade; os termos atuais valem até segunda ordem. Em 18/11 a Meta publicou como vai revisar os termos: 1ª fase, conversas com veículos de notícia e associações do setor \"nos próximos meses\"; 2ª fase, reunir as opiniões e revisar o texto; 3ª fase, nova rodada com veículos, entidades e reguladores no \"início de 2027\", antes de lançar, com um documento explicativo. A Meta diz que avisará os titulares das contas com antecedência e dará um período para revisar os termos novos. Um porta-voz disse à Reuters que a empresa quer \"fazer isso direito\". Antes disso, um tribunal da Noruega barrou a entrada em vigor lá, a autoridade de concorrência do Reino Unido abriu investigação em 30/10 e a Comissão Europeia elogiou o adiamento. No Brasil, a Justiça de São Paulo suspendeu em 3/11 a cláusula de rastreamento de sites para os associados de três entidades nacionais de mídia, com multa de R$ 1 milhão por dia, limitada a R$ 100 milhões.",
-      "effect": "Nada muda nas contas por enquanto. Pelo cronograma da própria Meta, termos novos não devem chegar antes do início de 2027, e o texto pode voltar igual ou revisado — o risco de responder pelas edições da IA não sumiu.",
-      "action": "Não é preciso aceitar nada agora; os termos atuais continuam valendo. Mesmo assim, desligue antes da Black Friday as melhorias automáticas do Advantage+ criativo que o cliente não aprovou, e fique atento ao aviso que a Meta promete mandar antes de qualquer termo novo.",
-      "sources": [
-        2,
-        3,
-        26,
-        32,
-        35,
-        42,
-        43,
-        54,
-        60,
-        61
-      ]
-    },
-    {
-      "id": "2026-10-19-threads-padrao",
-      "date": "2026-10-19",
-      "firstSeen": "2026-10-29",
-      "title": "Threads entra como posicionamento padrão nas campanhas",
-      "category": "posicionamentos",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Campanhas com posicionamentos Advantage+ passam a incluir o feed do Threads automaticamente.",
-      "what": "A página oficial de anúncios no Threads diz que campanhas no Gerenciador entram no Threads por padrão. Uma agência relatou que a Meta passou a ligar o Threads em todas as campanhas a partir de 19/10. A Meta ainda permite tirar o Threads em posicionamentos manuais.",
-      "effect": "Parte do orçamento pode ir para o Threads, que tem público e comportamento diferentes do Instagram. O custo por mil pode ser menor, mas o resultado varia por nicho.",
-      "action": "Olhe o detalhamento por posicionamento das contas dos clientes. Se o Threads gastar sem trazer resultado, use posicionamentos manuais para desmarcar, ou uma regra de valor para reduzir o lance (até 90%).",
-      "sources": [
-        8,
-        9
-      ]
-    },
-    {
-      "id": "2026-10-15-super-burst",
-      "date": "2026-10-15",
-      "firstSeen": "2026-10-29",
-      "title": "Novos produtos para marcas: Ads Super Burst, First Impression Ads e Reels Trending Ads",
-      "category": "formatos",
-      "impact": "baixo",
-      "status": "em-teste",
-      "region": "EUA",
-      "confirmed": true,
-      "summary": "Janelas de 3 a 24 horas com exclusividade de categoria, o primeiro anúncio do feed do dia e anúncios ao lado de Reels em alta.",
-      "what": "O Ads Super Burst permite reservar de 3 a 24 horas no Facebook e Instagram, podendo bloquear concorrentes da mesma categoria. O First Impression Ads está em teste nos EUA. O Reels Trending Ads ganhou 15 categorias fixas. A Meta também testa o Aggregated View Time, que soma o tempo que a pessoa passou com a marca na semana.",
-      "effect": "Voltados a grandes marcas e lançamento gradual. Pouco efeito para negócios locais por enquanto.",
-      "action": "Só acompanhar. Se chegar ao Brasil, pode servir para clientes com datas fortes, como inaugurações e grandes promoções.",
-      "sources": [
-        7
-      ]
     }
   ],
   "categories": {
@@ -1650,6 +1622,16 @@
       "id": 91,
       "title": "PPC Land: Meta opta por pagar a taxa de notícias da Austrália (15/12/2026)",
       "url": "https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/"
+    },
+    {
+      "id": 92,
+      "title": "PPC Land: Meta diz que compras na Cyber 5 custaram 13% menos que em outubro (18/12/2026)",
+      "url": "https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october"
+    },
+    {
+      "id": 93,
+      "title": "Tecnoblog: Instagram libera app para TVs brasileiras (08/12/2026)",
+      "url": "https://tecnoblog.net/noticias/tvs-brasileiras-ganham-novo-app-do-instagram/"
     }
   ]
 }
