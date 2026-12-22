@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-18T07:00:00-03:00",
-  "edition": "18 de dezembro de 2026",
-  "summary": "Sem mudança nova de impacto alto desde a última edição. A Meta divulgou dados da Cyber 5 (custo por compra 13% menor que em outubro, mas com CPM 36% maior), úteis para relatórios de fim de ano, e o Instagram lançou app para TVs no Brasil, sem anúncios por ora. O que ainda pede ação: revise os avisos de 'eventos automáticos' em cada pixel e o histórico das contas após a queda de 14/12. Termos Comerciais seguem suspensos (revisão não esperada antes do início de 2027) e a API está na v27.0.",
+  "updatedAt": "2026-12-22T07:00:00-03:00",
+  "edition": "22 de dezembro de 2026",
+  "summary": "Não encontramos mudança nova e confirmada da Meta em anúncios desde a edição de 18/12; vários sites de referência não puderam ser consultados nesta rodada, então vale conferir o Gerenciador por conta própria. O que segue pedindo ação: revise os avisos de 'eventos automáticos' em cada pixel e o histórico das contas após a queda de 14/12. Termos Comerciais seguem suspensos (sem revisão esperada antes de 2027) e a API está na v27.0; a v25.0 sai do ar em 23/02/2027.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
