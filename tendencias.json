@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T05:39:36-03:00",
-  "edition": "18 de dezembro de 2026",
-  "summary": "Faltam sete dias para o Natal: peça com data final de pedido (ceia, encomenda, liquidação) segue valendo, e a de janeiro precisa ser gravada agora. Os casos de varejo que a Meta Brasil divulgou em abril apontam para vídeo de criador (46% das assinaturas do Sam's Club Brasil na Black Friday vieram de anúncios na Meta) e para parceria com criador somada ao catálogo (custo por ação 76,8% menor na Steve Madden, contra catálogo isolado). Nesta edição o foco extra é restaurante e moda/varejo: comida nos primeiros 3 segundos, bastidor no celular e, na loja, uma linha que tira a dúvida de tamanho ou troca.",
+  "updatedAt": "2026-12-23T05:50:00-03:00",
+  "edition": "23 de dezembro de 2026",
+  "summary": "A Meta Brasil publicou em 14/12 suas tendências para 2027 e o recado para quem anuncia é: vários conceitos diferentes, criador/parceria como canal de desempenho e conversa no WhatsApp logo depois do anúncio. Nos nichos em foco (academias e lojas de carro), janeiro pede oferta de entrada fácil com professor ou vendedor em vídeo de celular, e o estoque de carros em vídeo automático pelo catálogo. Em 14/12 a Meta também citou que 47% dos brasileiros que foram à loja após ver um produto nas redes apontaram foto ou vídeo de alta qualidade como influência.",
   "rules": [
     {
       "title": "Suba vários conceitos de uma vez e deixe a Meta gerar os formatos",
@@ -10,9 +10,9 @@
       "source": 143
     },
     {
-      "title": "Olhe a nota de diversidade criativa de cada conjunto",
-      "text": "O Gerenciador ganhou a coluna \"Diversidade criativa\" (Colunas > Personalizar colunas), com nota baixa, média ou alta, ainda em desenvolvimento. Ela mede quanto as imagens e vídeos se parecem: 20 anúncios com a mesma foto, a mesma abertura e a mesma pessoa falando contam como pequenas edições do mesmo criativo. Para subir a nota, troque o gancho, a pessoa, o estilo visual, o ângulo da mensagem ou a oferta, não só a cor ou o título. Mesmo contas com bastante variedade aparecem como \"baixa\" nos testes iniciais, então use a nota como alerta, não como meta. Na prática, o que conta como criativo diferente é mudar pelo menos dois destes pontos: estilo do conteúdo, tema da mensagem, tipo de gancho, formato e a pessoa que aparece.",
-      "source": 93
+      "title": "Anúncio que abre conversa no WhatsApp: responda em minutos",
+      "text": "A Meta Brasil (14/12/2026) coloca a conversa como parte da jornada: anúncios que levam ao WhatsApp, com atendimento rápido, e o Meta Business Agent, que responde dúvidas, recomenda produtos e qualifica contatos, com passagem para atendente humano. No caso que a Meta cita (Agro Amazônia com Zenvia), o tempo médio de resposta caiu de 15 a 45 minutos para 3 segundos e o volume semanal de conversas subiu 242% sem aumentar a equipe; é caso de uma empresa, não média do mercado. Para negócio local, o criativo deve prometer uma resposta simples (\"mande o modelo e o bairro e eu respondo hoje\") e a loja precisa ter horário e preço atualizados nas informações comerciais.",
+      "source": 157
     },
     {
       "title": "Pessoa ou cena feita com IA: rotule antes de impulsionar",
@@ -49,7 +49,7 @@
     {
       "name": "Vídeo com especialista, educativo ou de bastidor",
       "trend": "up",
-      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe. Em estética, segundo os dados reunidos pela Web Tonic, vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens estáticas."
+      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe. Em estética, segundo os dados reunidos pela Web Tonic, vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens estáticas. Para academia, a Stackmatix (agência) recomenda vídeo da comunidade de alunos e do professor, abaixo de 30 s no feed e abaixo de 15 s em Stories e Reels."
     },
     {
       "name": "Imagem para vídeo e edição com IA da Meta",
@@ -59,12 +59,12 @@
     {
       "name": "Anúncio com criador ou com posts do próprio perfil",
       "trend": "up",
-      "note": "Os anúncios em parceria já somam receita anualizada de 15 bilhões de dólares para a Meta, e desde 5/11 dá para ver o resultado por criador no relatório. Novidade de novembro: um mesmo anúncio aceita até cinco posts orgânicos do perfil, o que facilita anunciar o que já foi bem no Instagram. Para negócio local, prefira microcriador da cidade e os posts com mais comentários, como mais um conceito no conjunto. Caso publicado pela Meta em 9/4/2026 (resultado informado pela Meta e pelos parceiros): a Steve Madden combinou anúncio de parceria com catálogo Advantage+ e, contra catálogo sozinho, teve custo por ação 76,8% menor e 4,3 vezes mais compras. Em experimento da Meta com cerca de 2.400 anunciantes (citado pela New Engen), somar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e elevou o clique em 13%; o desempenho não é garantido. Meta Brasil (9/4/2026): no Sam's Club Brasil, vídeos feitos por criadores na Black Friday geraram 46% das assinaturas da campanha; na Steve Madden, parceria somada ao catálogo teve custo por ação 76,8% menor que catálogo isolado."
+      "note": "Os anúncios em parceria já somam receita anualizada de 15 bilhões de dólares para a Meta, e desde 5/11 dá para ver o resultado por criador no relatório. Novidade de novembro: um mesmo anúncio aceita até cinco posts orgânicos do perfil, o que facilita anunciar o que já foi bem no Instagram. Para negócio local, prefira microcriador da cidade e os posts com mais comentários, como mais um conceito no conjunto. Caso publicado pela Meta em 9/4/2026 (resultado informado pela Meta e pelos parceiros): a Steve Madden combinou anúncio de parceria com catálogo Advantage+ e, contra catálogo sozinho, teve custo por ação 76,8% menor e 4,3 vezes mais compras. Em experimento da Meta com cerca de 2.400 anunciantes (citado pela New Engen), somar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e elevou o clique em 13%; o desempenho não é garantido. Meta Brasil (9/4/2026): no Sam's Club Brasil, vídeos feitos por criadores na Black Friday geraram 46% das assinaturas da campanha; na Steve Madden, parceria somada ao catálogo teve custo por ação 76,8% menor que catálogo isolado. Meta Brasil (14/12/2026): os Partnership Ads cresceram mais de 97% no 3º trimestre de 2026 contra o ano anterior (dado global) e, entre profissionais brasileiros ouvidos em pesquisa da EMARKETER, 44,1% planejam aumentar de forma significativa o investimento em criadores nos próximos 12 meses."
     },
     {
       "name": "Anúncio de catálogo (estoque de lojas, carros e imóveis)",
       "trend": "up",
-      "note": "Puxa foto, preço e modelo direto do estoque. No estudo da Confect com 2,6 bilhões de impressões de catálogo na Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média, e a imagem única foi 25% pior para público novo e 9% melhor no remarketing. Catálogos com menos de 500 produtos renderam 21% menos. Para loja de carro, o anúncio de estoque automotivo atualiza sozinho preço e modelo e leva para a página de cada veículo. Parceria com criador junto do catálogo teve custo por ação 76,8% menor que o catálogo isolado na Steve Madden (Meta Brasil, 9/4/2026)."
+      "note": "Puxa foto, preço e modelo direto do estoque. No estudo da Confect com 2,6 bilhões de impressões de catálogo na Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média, e a imagem única foi 25% pior para público novo e 9% melhor no remarketing. Catálogos com menos de 500 produtos renderam 21% menos. Para loja de carro, o anúncio de estoque automotivo atualiza sozinho preço e modelo e leva para a página de cada veículo. Parceria com criador junto do catálogo teve custo por ação 76,8% menor que o catálogo isolado na Steve Madden (Meta Brasil, 9/4/2026). Em caso publicado pela Phyron (fornecedora; piloto em 8 lojas da Ken Garff nos EUA, números não auditados), trocar a apresentação de fotos do estoque por vídeo gerado automaticamente deu CTR 32,2% maior e custo por contato de até 22,9% menor. Confira se o anúncio de estoque automotivo está liberado na sua conta."
     },
     {
       "name": "Carrossel",
@@ -120,64 +120,6 @@
       ]
     },
     {
-      "id": "restaurante-ceia-encomenda-prazo-pedido",
-      "title": "Restaurante e delivery: ceia e encomenda de fim de ano com data limite de pedido",
-      "format": "imagem",
-      "formatLabel": "Imagem de oferta com prazo (e vídeo de apoio)",
-      "duration": "—",
-      "ratio": "4:5 (feed) e 9:16 (stories)",
-      "status": "novo",
-      "niches": [
-        "Restaurantes",
-        "Varejo e lojas"
-      ],
-      "why": "Para fim de ano, a GetHookd lista a oferta por tempo limitado (prato sazonal, especial de fim de semana) como um dos formatos que mais enchem mesa e diz que botões urgentes (\"Peça antes que acabe\") funcionam melhor que \"Saiba mais\" (afirmação da fonte). A Web Tonic, citando a Billo, aponta a janela de conversão mais forte para UGC de comida nas duas semanas antes do Natal e coloca o ROAS médio de UGC em 2,57, subindo para 3,07 em dezembro (dados de terceiros, sem método informado). Em eventos, a mesma fonte cita um caso de buffet de uma agência (4 meses de Meta Ads) em que US$ 4.000 de investimento geraram US$ 32.000 em reservas confirmadas, com criativo, público e página separados por tipo de evento (empresa, casamento, festa privada); trate como caso isolado de vendedor.",
-      "how": [
-        "Imagem do prato real, preço e a data final de encomenda escrita grande (\"Encomendas até 22/12\").",
-        "Um segundo anúncio em vídeo curto: a cozinha preparando e uma pessoa da equipe explicando como pedir.",
-        "Separe por tipo de pedido (ceia da família, confraternização de empresa, marmita de fim de ano) em anúncios diferentes.",
-        "Mande para WhatsApp ou formulário curto e acompanhe pedido confirmado, não só clique."
-      ],
-      "hooks": [
-        "\"Ceia pronta para 6 pessoas: encomende até dia 22.\"",
-        "\"Últimas 20 ceias de Natal. Quando acabar, acabou.\"",
-        "\"Confraternização da empresa sem dor de cabeça: cardápio fechado por pessoa.\""
-      ],
-      "avoid": "Contagem regressiva falsa ou \"últimas unidades\" que não existem, que a Meta trata como prática enganosa. Não aceite pedido que a cozinha não consegue entregar na data e não deixe o prazo de encomenda fora da imagem.",
-      "sources": [
-        153,
-        154
-      ]
-    },
-    {
-      "id": "moda-varejo-linha-que-tira-a-duvida",
-      "title": "Moda e varejo: foto do produto com uma linha que tira a dúvida (tamanho, troca, prazo)",
-      "format": "imagem",
-      "formatLabel": "Imagem estática ou carrossel de tamanhos",
-      "duration": "—",
-      "ratio": "4:5 (feed) e 9:16 (stories e Reels)",
-      "status": "novo",
-      "niches": [
-        "Varejo e lojas"
-      ],
-      "why": "A Superscale (30/11/2026) recomenda estática com o produto grande e uma linha que responde à dúvida de compra, como \"Modelo tem 1,78 m e veste M\" ou \"Troca grátis em 30 dias\", e um carrossel com a mesma peça em três modelos, cada card dizendo o tamanho usado. Para vídeo, indica 6 a 20 s na vertical, com a peça na tela no primeiro segundo e legenda. A fonte também orienta planejar o criativo de 4 a 6 semanas antes de cada data, e dá como exemplo de reprovação falar do corpo de quem assiste.",
-      "how": [
-        "Foto real na loja ou no cabide, produto ocupando a maior parte da imagem, preço visível.",
-        "Uma única linha embaixo: tamanho da modelo, regra de troca ou prazo de entrega.",
-        "Carrossel para faixa de tamanhos: um card por modelo ou por cor, dizendo o tamanho usado.",
-        "Vídeo de 6 a 20 s da peça sendo vestida ou do tecido em close, para rodar junto no mesmo conjunto."
-      ],
-      "hooks": [
-        "\"Tamanho errado? Troque grátis em 30 dias.\"",
-        "\"Mesmo vestido, 3 corpos: veja o P, o M e o G.\"",
-        "\"Liquidação de verão: peças de R$ 49 a R$ 129, só até domingo.\""
-      ],
-      "avoid": "Frase que fala do corpo ou da idade de quem vê (como \"cansada de esconder a barriga?\"), que a fonte diz ser reprovada. Evite falso \"restam 3\", afirmar tecido ou durabilidade sem teste e usar IA para inventar caimento ou depoimento.",
-      "sources": [
-        156
-      ]
-    },
-    {
       "id": "ugc-dono",
       "title": "O dono (ou o cliente) fala direto para a câmera",
       "format": "ugc",
@@ -220,7 +162,7 @@
       "niches": [
         "Automotivo e financiamento"
       ],
-      "why": "Guias de 2026 para concessionárias recomendam o Reels de volta ao carro com o vendedor narrando três pontos, porque vídeo simples e real costuma render mais que comercial caprichado, e o anúncio de estoque, que atualiza sozinho. A AutoSweet observa, nos EUA, que no começo do ano o comprador de seminovo pesquisa em janeiro e fevereiro e fecha em março e abril: quem aparece com o estoque bem mostrado na pesquisa sai na frente. Troque os vídeos a cada 4 a 6 semanas.",
+      "why": "Guias de 2026 para concessionárias recomendam o Reels de volta ao carro com o vendedor narrando três pontos, porque vídeo simples e real costuma render mais que comercial caprichado, e o anúncio de estoque, que atualiza sozinho. A AutoSweet observa, nos EUA, que no começo do ano o comprador de seminovo pesquisa em janeiro e fevereiro e fecha em março e abril: quem aparece com o estoque bem mostrado na pesquisa sai na frente. Troque os vídeos a cada 4 a 6 semanas. A Web Tonic (atualizado em 9/10/2026) recomenda walkarounds de 15 s e depoimentos de clientes de 10 s, mas sem estudo por trás da duração.",
       "how": [
         "Escolha os 5 a 10 carros que mais giram e grave um vídeo de cada: o vendedor dá a volta no carro e fala de 3 pontos (estado, quilometragem, revisões ou garantia).",
         "Na tela: modelo, ano e preço ou \"simule a parcela\", com a loja e o bairro.",
@@ -237,7 +179,8 @@
       "avoid": "Anunciar carro que já foi vendido. Preço ou parcela sem entrada, prazo e CET. \"Aprovação garantida\" ou \"sem consulta\". Se o Gerenciador pedir a categoria especial de crédito, a segmentação por idade, gênero e CEP fica limitada: o criativo é que faz a seleção do público.",
       "sources": [
         131,
-        132
+        132,
+        160
       ]
     },
     {
@@ -283,7 +226,7 @@
       ],
       "why": "Janeiro é a janela mais forte do ano para academia: a Stackmatix aponta o pico de procura entre 1 e 7/1 e recomenda subir a campanha entre 26 e 28/12, com verba de 2 a 3 vezes a de um mês normal, concentrada até dia 14. As ofertas que mais convertem nessa época são de entrada fácil (semana grátis, primeiro mês com desconto sem fidelidade, aula com o professor, traga um amigo); plano anual à vista é citado como o que não funciona. Em dezembro, o vale-presente de academia vende como presente de Natal e traz aluno novo (segundo a Zenoti, 25% de quem usa vale-presente é novo na academia; dado da própria fornecedora). Segundo a Web Tonic, em janeiro o CPC de academia sobe de 15% a 30%, mas é também o mês com a maior taxa de conversão do ano; e pedir cartão de crédito logo na oferta de teste derruba a conversão em 40% a 60%.",
       "how": [
-        "Até 20/12: grave 2 ou 3 vídeos curtos com professores mostrando o ambiente real, a turma e o primeiro treino de quem está começando.",
+        "Esta semana: grave 2 ou 3 vídeos curtos com professores mostrando o ambiente real, a turma e o primeiro treino de quem está começando.",
         "Na tela, no primeiro segundo, a oferta e a data: \"Semana grátis a partir de 2/1\" ou \"Primeiro mês sem fidelidade\".",
         "Em dezembro, rode um conjunto de vale-presente (\"dê um mês de academia de presente\") e deixe aprovado o conjunto de janeiro para entrar no ar entre 26 e 28/12.",
         "Leve para formulário instantâneo com \"Quando você quer começar?\" e responda em minutos sugerindo dia e horário.",
@@ -298,7 +241,8 @@
       "sources": [
         90,
         92,
-        108
+        108,
+        162
       ]
     },
     {
@@ -395,68 +339,6 @@
       ]
     },
     {
-      "id": "industria-bastidor-leadform-prequalifica",
-      "title": "Indústria: bastidor da fábrica com formulário nativo e pedido mínimo no anúncio",
-      "format": "video",
-      "formatLabel": "Vídeo de bastidor + formulário",
-      "duration": "15 a 30 s",
-      "ratio": "9:16 e 4:5",
-      "status": "em-alta",
-      "niches": [
-        "Indústria e B2B"
-      ],
-      "why": "No caso da agência Spilno (fabricante europeu de telhas e painéis de fachada, 14/5 a 30/6/2026), o vídeo superou o banner estático (a fonte não dá número), o formulário nativo do Facebook e do Instagram elevou o volume de leads e a metragem mínima escrita no anúncio filtrou pedido pequeno: 129 leads a US$ 4,83 cada, 28 qualificados (22,6%) e ROI de 2,09 vezes, com parte da receita ainda por vir. É um só cliente, em 1,5 mês, e a página se contradiz no valor investido: é pista, não regra. Como referência de mercado, a Web Tonic reúne CTR de 0,50% a 1,20% e CPL de US$ 30 a US$ 80 para indústria no Meta (dados de várias fontes). Bastidor também é o formato citado para esse setor, sem número próprio.",
-      "how": [
-        "Grave na vertical a máquina rodando e o técnico ou o dono explicando em uma frase o diferencial (prazo, capacidade, tolerância).",
-        "No texto do anúncio, escreva o pedido mínimo, a região atendida e o tipo de cliente (ex.: \"a partir de [x] unidades\").",
-        "Use o formulário nativo com 1 ou 2 perguntas de qualificação (volume e prazo) e responda por WhatsApp no mesmo dia.",
-        "Reaproveite quem assistiu o vídeo como público de remarketing para o orçamento.",
-        "Meça por orçamento e venda, não só pelo custo por lead: o ciclo B2B é longo."
-      ],
-      "hooks": [
-        "\"Fabricamos [produto] a partir de [quantidade]. Veja a linha rodando.\"",
-        "\"Por que nosso prazo é de [x] dias: olha por dentro da fábrica.\"",
-        "\"Pedido para obra ou revenda acima de [x]? Peça orçamento em 1 minuto.\""
-      ],
-      "avoid": "Vídeo institucional longo com trilha genérica. Texto de pedido mínimo que soe como recusa. Formulário com perguntas demais. Mostrar cliente, projeto ou segredo de processo sem autorização, e funcionário sem EPI.",
-      "sources": [
-        44,
-        46,
-        136,
-        137
-      ]
-    },
-    {
-      "id": "todos-varios-conceitos-um-conjunto",
-      "title": "Todos: um conjunto com 3 a 5 conceitos de verdade diferentes (e a Meta gera os cortes)",
-      "format": "video",
-      "formatLabel": "Conjunto com várias mídias",
-      "duration": "conforme cada peça",
-      "ratio": "9:16, 4:5 e 1:1",
-      "status": "em-alta",
-      "niches": [
-        "Todos"
-      ],
-      "why": "Segundo a eMarketer (25/6/2026), o Ads Manager permite subir até 10 imagens e vídeos em um conjunto; a IA combina e gera variantes em outros formatos e proporções, com ajuste de corte, texto, link e posicionamento. A Segwise (atualizada em 3/12/2026) registra que desde 19/8 a Meta AI pode apontar qual criativo deixou de ressoar e por quê, só em campanhas da Meta. Como a coluna de diversidade criativa trata peças parecidas como uma só, o ganho está em subir conceitos diferentes, não cópias. Em análise interna da Meta com 2.703 conjuntos, os criativamente diversos tiveram CPA 32% melhor que os de anúncios idênticos (New Engen, 9/12/2026). A mesma fonte diz que a Meta trata anúncios muito parecidos como uma ideia só, mesmo em arquivos diferentes.",
-      "how": [
-        "Escolha 3 a 5 conceitos que mudem pelo menos dois pontos: pessoa, gancho, formato, oferta ou tema (ex.: dono falando, bastidor, depoimento, oferta com preço, passo a passo).",
-        "Suba cada conceito em 9:16 e, quando houver, também em 4:5; confira o texto dentro da zona segura.",
-        "Veja a prévia dos cortes gerados e desligue o que ficou ruim ou mostrar algo que a empresa não oferece.",
-        "Depois de 5 a 7 dias, veja quais conceitos ganharam entrega e substitua os que ficaram para trás por um novo ângulo."
-      ],
-      "hooks": [
-        "\"Em 15 segundos: como funciona [serviço] aqui em [cidade].\"",
-        "\"O que ninguém conta antes de pedir orçamento de [serviço].\""
-      ],
-      "avoid": "Dez variações da mesma foto ou do mesmo vídeo. Deixar a IA cortar rosto, preço ou texto legal. Em saúde e estética, aceitar retoque, fundo gerado ou oferta que a clínica não faz. Se a conta não mostrar o recurso, ele pode ainda não estar liberado.",
-      "sources": [
-        143,
-        144,
-        93,
-        147
-      ]
-    },
-    {
       "id": "varejo-janeiro-carrossel-3-a-5-produtos",
       "title": "Varejo: carrossel de 3 a 5 produtos com preço e prazo para a liquidação de janeiro",
       "format": "carrossel",
@@ -497,7 +379,7 @@
       "niches": [
         "Todos"
       ],
-      "why": "Em experimento da Meta com cerca de 2.400 anunciantes, citado pela New Engen, acrescentar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e aumentou o clique em 13%, sem garantia de que se repita. A Location3 destaca que o anúncio roda pelo perfil do criador e traz mais prova social. A Stackmatix registra que a Meta ampliou os Partnership Ads em dezembro de 2025, com central de conteúdo de criadores. A Verde Media cita de US$ 100 a US$ 300 por vídeo de criador freelancer, valor de referência dos EUA. A Meta Brasil mostrou dois casos de varejo (9/4/2026): no Sam's Club Brasil, com vídeos produzidos por criadores na Black Friday, 46% das assinaturas da campanha vieram de anúncios na Meta; na Steve Madden, parceria com criador somada a anúncios de catálogo teve custo por ação 76,8% menor que o catálogo isolado.",
+      "why": "Em experimento da Meta com cerca de 2.400 anunciantes, citado pela New Engen, acrescentar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e aumentou o clique em 13%, sem garantia de que se repita. A Location3 destaca que o anúncio roda pelo perfil do criador e traz mais prova social. A Stackmatix registra que a Meta ampliou os Partnership Ads em dezembro de 2025, com central de conteúdo de criadores. A Verde Media cita de US$ 100 a US$ 300 por vídeo de criador freelancer, valor de referência dos EUA. A Meta Brasil mostrou dois casos de varejo (9/4/2026): no Sam's Club Brasil, com vídeos produzidos por criadores na Black Friday, 46% das assinaturas da campanha vieram de anúncios na Meta; na Steve Madden, parceria com criador somada a anúncios de catálogo teve custo por ação 76,8% menor que o catálogo isolado. A Meta Brasil (14/12/2026) informa que, entre brasileiros que compraram na loja física após ver um produto nas redes, 47% apontaram fotos ou vídeos de alta qualidade como influência para a visita e cerca de 30% citaram conteúdo de usuários, como avaliações.",
       "how": [
         "Escolha um microcriador do bairro ou um cliente fiel com perfil real e combine o roteiro em 3 pontos, não palavra por palavra.",
         "Peça o vídeo gravado no celular, vertical, com legenda.",
@@ -515,7 +397,127 @@
         148,
         149,
         152,
-        155
+        155,
+        157
+      ]
+    },
+    {
+      "id": "todos-whatsapp-anuncio-que-abre-conversa",
+      "title": "Todos: anúncio que promete resposta rápida no WhatsApp (modelo, bairro, horário)",
+      "format": "imagem",
+      "formatLabel": "Imagem ou vídeo curto com chamada para WhatsApp",
+      "duration": "—",
+      "ratio": "4:5 e 9:16",
+      "status": "novo",
+      "niches": [
+        "Todos"
+      ],
+      "why": "A Meta Brasil (14/12/2026) trata a conversa como etapa da jornada: o anúncio inicia o papo no WhatsApp e agentes de IA respondem dúvidas e qualificam contatos, passando para humano quando preciso. No caso citado pela Meta, o tempo de resposta foi de 15 a 45 minutos para 3 segundos, com 242% mais conversas por semana (resultado de uma empresa). Para negócio local, a peça que diz o que a pessoa vai receber na conversa (preço, horário, vaga) tende a filtrar quem só curte.",
+      "how": [
+        "Escolha uma pergunta que o cliente já faz (\"tem o modelo X?\", \"qual o valor da avaliação?\") e escreva no anúncio.",
+        "Use foto real do produto, do espaço ou da equipe, com a chamada \"Chame no WhatsApp\".",
+        "Configure a mensagem pronta de abertura e respostas rápidas com preço, horário e endereço.",
+        "Combine um prazo de resposta (ex.: até 10 minutos no horário comercial) e acompanhe quem ficou sem resposta."
+      ],
+      "hooks": [
+        "\"Manda o modelo e o bairro no WhatsApp que eu respondo hoje.\"",
+        "\"Quer saber o valor? Pergunta aqui, sem compromisso.\"",
+        "\"Vaga para amanhã? Chama a gente e vê o horário na hora.\""
+      ],
+      "avoid": "Prometer resposta imediata sem atendente ou automação configurada. Em saúde e estética, não peça dados de saúde na conversa nem insinue condição de quem assiste; em crédito, não prometer aprovação.",
+      "sources": [
+        157,
+        158
+      ]
+    },
+    {
+      "id": "academia-video-comunidade-aluno-nao-me-senti-julgado",
+      "title": "Academia: vídeo da comunidade e frase de aluno (\"finalmente um lugar sem julgamento\")",
+      "format": "ugc",
+      "formatLabel": "Vídeo UGC de alunos + cartão de citação",
+      "duration": "10 a 15 s (Stories e Reels) ou até 30 s (feed)",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Academias"
+      ],
+      "why": "A Stackmatix (agência, 6/9/2026) diz que vídeos da comunidade de alunos geram o maior engajamento entre os criativos de academia e que citações de aluno sobre o ambiente (\"finalmente achei uma academia onde não me sinto julgado\") aprovam e clicam melhor que promessa de quilos; ela recomenda vídeos abaixo de 30 s no feed e abaixo de 15 s em Stories e Reels e sugere dobrar ou triplicar a verba em 1 a 21/1. São afirmações sem número próprio da fonte.",
+      "how": [
+        "Peça a 3 alunos que autorizem por escrito gravar 10 s dizendo o que mudou na rotina (horário, ambiente, professor), sem falar do corpo.",
+        "Monte um vídeo de 15 s com 3 alunos e outro com o professor recebendo quem é novo.",
+        "Faça um cartão estático com a frase mais forte e o nome do aluno ou só a inicial.",
+        "Leve a oferta de entrada (semana grátis ou aula com o professor) para formulário curto com dia de início."
+      ],
+      "hooks": [
+        "\"Eu tinha vergonha de entrar numa academia. Aqui foi diferente.\"",
+        "\"Primeira semana grátis e um professor que te espera na porta.\"",
+        "\"Três alunos contam o que mudou no horário deles.\""
+      ],
+      "avoid": "Frases sobre o corpo do aluno, antes e depois, quilos perdidos e \"corpo novo\". Aluno sem autorização de uso de imagem. Pedir cartão para liberar a semana grátis.",
+      "sources": [
+        162,
+        92,
+        108
+      ]
+    },
+    {
+      "id": "carro-catalogo-video-automatico-do-estoque",
+      "title": "Loja de carro: vídeo automático do estoque no catálogo, com financiamento no WhatsApp",
+      "format": "video",
+      "formatLabel": "Anúncio de estoque em vídeo",
+      "duration": "—",
+      "ratio": "4:5 e 9:16",
+      "status": "novo",
+      "niches": [
+        "Automotivo e financiamento"
+      ],
+      "why": "No piloto da Ken Garff com a Phyron (fornecedora; 8 lojas dos EUA, números não auditados), vídeos gerados a partir do estoque no lugar de apresentação de fotos tiveram CTR 32,2% maior e custo por contato de até 22,9% menor, e o catálogo remove sozinho os carros vendidos. A Meta informou em 6/10/2026 que a geração de vídeo de produto em escala a partir do catálogo está em beta para anunciantes elegíveis (Mercado&Consumo), então confira a sua conta antes de planejar.",
+      "how": [
+        "Mantenha o feed de estoque com foto boa, preço, quilometragem e ano atualizados toda semana.",
+        "Se o recurso de vídeo de catálogo estiver liberado, ative e confira a prévia de cada carro.",
+        "Rode ao lado do vídeo do vendedor (walkaround) e leve para o WhatsApp com a pergunta \"qual carro e quanto de entrada?\".",
+        "Reveja semanalmente: carro vendido fora do ar, preço desatualizado corrigido."
+      ],
+      "hooks": [
+        "\"Chegaram [N] seminovos esta semana. Veja o estoque completo.\"",
+        "\"Esse [modelo] está no estoque. Quer simular a parcela?\"",
+        "\"Seu carro na troca? Manda foto e eu avalio hoje.\""
+      ],
+      "avoid": "Anunciar carro já vendido, parcela sem entrada, prazo e CET, e \"aprovação garantida\". Dados da Phyron são de fornecedor e dos EUA: valide em teste curto antes de escalar.",
+      "sources": [
+        161,
+        159,
+        160
+      ]
+    },
+    {
+      "id": "todos-foto-vira-video-ia-com-rotulo",
+      "title": "Todos: transformar a melhor foto em vídeo curto com o Advantage+ (e conferir a prévia)",
+      "format": "video",
+      "formatLabel": "Vídeo gerado a partir de imagem",
+      "duration": "6 a 15 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Todos"
+      ],
+      "why": "Segundo a Mercado&Consumo (7/10/2026), a Meta liberou de forma ampla a geração de vídeo a partir de imagens no Conteúdo Advantage+, e o Ads Creative Studio, que está sendo liberado a mais anunciantes, permite editar gancho, áudio, duração, textos e cena final; a matéria cita, sem dizer a fonte, 5% mais conversões para quem segue as recomendações. É um atalho para negócio sem vídeo, mas vai como mais um conceito, não como único.",
+      "how": [
+        "Escolha as 3 fotos reais mais fortes (produto, prato, fachada, equipe).",
+        "Gere o vídeo e confira a prévia de cada posicionamento, desligando retoque, fundo gerado e promoção que a loja não oferece.",
+        "Troque o gancho e o texto na tela para a pergunta que o cliente faz.",
+        "Rode ao lado de um vídeo gravado por uma pessoa e compare custo por contato em 7 dias."
+      ],
+      "hooks": [
+        "\"Hoje no cardápio: [prato].\"",
+        "\"Novidade na loja: [produto] em [cores].\"",
+        "\"Horário especial até [data].\""
+      ],
+      "avoid": "Pessoa ou ambiente gerado por IA sem rótulo (a Meta limita o alcance de conteúdo realista não rotulado). Em saúde e estética, não deixe a IA alterar corpo, rosto ou resultado. Texto com promessa que a empresa não cumpre.",
+      "sources": [
+        159,
+        120,
+        143
       ]
     }
   ],
@@ -744,6 +746,36 @@
       "id": 156,
       "title": "Meta ads for fashion brands: what works in 2026 (Superscale, 30/11/2026)",
       "url": "https://superscale.ai/learn/meta-ads-for-fashion-brands"
+    },
+    {
+      "id": 157,
+      "title": "Tendências de marketing digital para negócios no Brasil em 2027 (Meta Brasil, 14/12/2026)",
+      "url": "https://about.fb.com/br/news/2026/12/tendencias-de-marketing-digital-para-negocios-no-brasil-em-2027/"
+    },
+    {
+      "id": 158,
+      "title": "Cinco tendências de marketing digital para 2027, segundo a Meta (Meio & Mensagem, 15/12/2026)",
+      "url": "https://www.meioemensagem.com.br/midia/cinco-tendencias-de-marketing-digital-para-2027-segundo-a-meta"
+    },
+    {
+      "id": 159,
+      "title": "Meta amplia acesso ao Ads Creative Studio e lança recursos de IA para anúncios (Mercado&Consumo, 7/10/2026)",
+      "url": "https://mercadoeconsumo.com.br/07/10/2026/tecnologia/meta-amplia-acesso-ao-ads-creative-studio-e-lanca-recursos-de-ia-para-anuncios/"
+    },
+    {
+      "id": 160,
+      "title": "2026 Ad Creative Stats for Automotive (Web Tonic, atualizado 9/10/2026)",
+      "url": "https://www.webtonic.io/blog/automotive-ad-creative-statistics"
+    },
+    {
+      "id": 161,
+      "title": "Ken Garff: 32% more clicks with Meta Automotive Inventory Ads video (Phyron, atualizado 13/11/2026)",
+      "url": "https://www.phyron.com/resources/ken-garff-meta-automotive-inventory-ads-phyron-video-case-study"
+    },
+    {
+      "id": 162,
+      "title": "Facebook Ads for Gyms: Membership Campaign Structures (Stackmatix, 6/9/2026)",
+      "url": "https://www.stackmatix.com/blog/gym-facebook-ads-membership-campaigns"
     }
   ]
 }
