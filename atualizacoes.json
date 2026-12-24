@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-23T07:00:00-03:00",
-  "edition": "23 de dezembro de 2026",
-  "summary": "Não encontramos mudança nova da Meta em anúncios desde a edição de 22/12; o Meta Newsroom, o changelog da API e parte dos sites de referência não puderam ser abertos nesta rodada, então confira o Gerenciador por conta própria. O que segue pedindo ação: revise os avisos de 'eventos automáticos' em cada pixel e migre integrações do WhatsApp do campo paid_messaging_account_id para messaging_account_id até 31/12 (relato, confirme no changelog). Termos Comerciais seguem suspensos, a API está na v27.0 e a v25.0 sai do ar em 23/02/2027.",
+  "updatedAt": "2026-12-24T07:00:00-03:00",
+  "edition": "24 de dezembro de 2026",
+  "summary": "Pouca novidade desde a edição de 23/12: a única mudança nova é o anúncio, em 16/12, dos modelos de IA Muse Video 2 (vídeo de até 30 segundos com som) e Muse Image 2, que a Meta diz que vão chegar ao Advantage+ creative e ao Ads Creative Studio, sem data. Nenhum item novo de impacto alto. Segue valendo: revisar os avisos de eventos automáticos de cada pixel e migrar a integração do WhatsApp até 31/12 (relato), além de checar chamadas à Graph API v21.0 (sai em 21/01/2027). Fontes oficiais da Meta e o changelog da API não abriram por completo nesta rodada.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -65,6 +65,24 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-16-muse-video-2-image-2",
+      "date": "2026-12-16",
+      "firstSeen": "2026-12-24",
+      "title": "Meta lança Muse Video 2 e Muse Image 2 e promete levá-los ao Advantage+ creative e ao Ads Creative Studio",
+      "category": "anuncios",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "Global",
+      "confirmed": true,
+      "summary": "Segundo o PPC Land, que cita o post da Meta de 16/12, os dois novos modelos de IA vão alimentar a geração de imagem no Advantage+ creative e de vídeo no Ads Creative Studio, sem data definida.",
+      "what": "O Muse Video 2 gera clipes de até 30 segundos com som sincronizado e o Muse Image 2 gera imagens. Já estão no app Muse, Meta AI, Instagram, Edits e WhatsApp, segundo o relato. Nas ferramentas de anúncio (Advantage+ creative e Ads Creative Studio) a Meta diz que os modelos vão alimentar a geração, mas não deu data nem lista de países. Na API para desenvolvedores o preço é de US$ 0,08 por segundo de vídeo e US$ 0,01 por imagem.",
+      "effect": "Nada muda hoje nas contas. Quando chegar, o gerador de criativos dentro do Gerenciador deve produzir vídeos mais longos e com som, o que pode aumentar o volume de criativos gerados por IA e exigir revisão de marca e do rótulo de IA.",
+      "action": "Não precisa fazer nada agora; quando o recurso aparecer na conta, teste em um anúncio de baixo risco e revise cada vídeo antes de publicar, porque o anunciante responde pelo conteúdo gerado. Evite usar pessoas e promessas de resultado em clínicas e estética sem conferir as regras de saúde.",
+      "sources": [
+        94
+      ]
+    },
     {
       "id": "2026-12-16-cyber5-custo-compra",
       "date": "2026-12-16",
@@ -261,24 +279,6 @@
       "action": "Nenhuma ação agora; se a Meta levar prazo parecido ao Brasil, abra recursos com toda a documentação de uma vez.",
       "sources": [
         86
-      ]
-    },
-    {
-      "id": "2026-07-01-taxa-localizacao-reino-unido",
-      "date": "2026-07-01",
-      "firstSeen": "2026-12-15",
-      "title": "Taxa de localização de 2% sobre anúncios no Reino Unido aparece só na fatura",
-      "category": "cobranca",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Reino Unido",
-      "confirmed": false,
-      "summary": "Desde 01/07/2026 a Meta cobra 2% a mais sobre a entrega no Reino Unido, sem aparecer nos relatórios do Gerenciador.",
-      "what": "Segundo a Blaze Media, £1.000 de entrega viram £1.020 antes do IVA, cobrados na fatura e não nos relatórios. O texto cita taxas de 3% na França, Itália e Espanha e de 5% na Áustria e Turquia, sem link oficial lido.",
-      "effect": "Nenhum efeito no Brasil. Serve de lembrete de que custo na fatura pode ser maior que o do relatório.",
-      "action": "Nenhuma ação para contas brasileiras; compare sempre a fatura com o gasto do Gerenciador ao fechar o mês.",
-      "sources": [
-        87
       ]
     },
     {
@@ -1632,6 +1632,11 @@
       "id": 93,
       "title": "Tecnoblog: Instagram libera app para TVs brasileiras (08/12/2026)",
       "url": "https://tecnoblog.net/noticias/tvs-brasileiras-ganham-novo-app-do-instagram/"
+    },
+    {
+      "id": 94,
+      "title": "PPC Land: Muse Video 2 e Muse Image 2 chegam às ferramentas de anúncio da Meta (relato do anúncio de 16/12)",
+      "url": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/"
     }
   ]
 }
