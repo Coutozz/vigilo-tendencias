@@ -1,16 +1,17 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-24T07:00:00-03:00",
-  "edition": "24 de dezembro de 2026",
-  "summary": "Pouca novidade desde a edição de 23/12: a única mudança nova é o anúncio, em 16/12, dos modelos de IA Muse Video 2 (vídeo de até 30 segundos com som) e Muse Image 2, que a Meta diz que vão chegar ao Advantage+ creative e ao Ads Creative Studio, sem data. Nenhum item novo de impacto alto. Segue valendo: revisar os avisos de eventos automáticos de cada pixel e migrar a integração do WhatsApp até 31/12 (relato), além de checar chamadas à Graph API v21.0 (sai em 21/01/2027). Fontes oficiais da Meta e o changelog da API não abriram por completo nesta rodada.",
+  "updatedAt": "2026-12-25T07:00:00-03:00",
+  "edition": "25 de dezembro de 2026",
+  "summary": "Semana de Natal calma: nenhuma mudança nova de impacto alto. O ponto que ainda pede ação é o aviso de eventos automáticos nos pixels existentes (ativação 30 dias após o aviso, sem valor nas compras): confira o Gerenciador de Eventos e desligue onde Purchase já vai com valor. Entram só relatos menores (nome novo do posicionamento Reel Overlay, atalho \"Duplicar e trocar mídia\" em teste) e ações de reguladores no Reino Unido e em Michigan. Segue valendo migrar a integração do WhatsApp até 31/12 e checar chamadas à Graph API v21.0 (sai em 21/01/2027). O changelog oficial da API não mostrou novidade em dezembro.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
-    "note": "A Meta lançou a Graph API e a Marketing API v27.0 em 4/11/2026. Para quem só lê dados: a métrica total_video_consumption_rate deixou de retornar dados no início de novembro em todas as versões, sem substituta (na v26.0 já tinham saído espectadores de 3 segundos e alcance de vídeo). Os demais campos de insights, contas, campanhas, anúncios e criativos seguem iguais. A v24.0 saiu do ar em 10/11/2026; a v25.0 sai em 23/02/2027. Em 9/12 o breakdown media_product_type das insights do Instagram ganhou o valor FEATURE (relato do AdsUploader); a página do changelog não abriu nesta execução.",
+    "note": "A Meta lançou a Graph API e a Marketing API v27.0 em 4/11/2026. Para quem só lê dados: a métrica total_video_consumption_rate deixou de retornar dados no início de novembro em todas as versões, sem substituta (na v26.0 já tinham saído espectadores de 3 segundos e alcance de vídeo). Os demais campos de insights, contas, campanhas, anúncios e criativos seguem iguais. A v24.0 saiu do ar em 10/11/2026; a v25.0 sai em 23/02/2027. Em 9/12 o breakdown media_product_type das insights do Instagram ganhou o valor FEATURE (relato do AdsUploader); a página do changelog não abriu nesta execução. O changelog oficial da v27.0 (aberto em 25/12) não traz entradas novas de dezembro; a v28.0 ainda não foi lançada.",
     "sources": [
+      16,
       39,
       40,
-      16
+      97
     ]
   },
   "watch": [
@@ -47,6 +48,14 @@
       ]
     },
     {
+      "date": "2027-02-16",
+      "title": "Busca por hashtag do Instagram limita top_media a 200 resultados",
+      "text": "Segundo o bir.ch, a partir de 16/02/2027 a API de Busca de Hashtag do Instagram retorna no máximo 200 resultados em top_media; use recent_media para mais. Só afeta quem usa essa busca.",
+      "sources": [
+        96
+      ]
+    },
+    {
       "date": "2027-02-23",
       "title": "Graph API v25.0 é desligada",
       "text": "Próximo desligamento depois da v24.0. Integrações devem migrar para a v26.0 ou mais nova até lá. Segundo relato de agência (não confirmado pela Meta), na mesma data deixam de funcionar os públicos semelhantes baseados em localização.",
@@ -65,6 +74,78 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-14-michigan-processo-anuncios-golpe",
+      "date": "2026-12-14",
+      "firstSeen": "2026-12-25",
+      "title": "Estado de Michigan (EUA) processa a Meta por anúncios de golpe",
+      "category": "politicas",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "EUA",
+      "confirmed": false,
+      "summary": "O procurador-geral cita a falta de exigência de verificação de identidade de todo anunciante.",
+      "what": "Segundo o AdsUploader, o processo foi aberto em 14/12 e cita a recusa da Meta em exigir verificação de identidade de cada anunciante. Soma-se ao parecer preliminar da UE sobre anúncios de golpe já registrado.",
+      "effect": "Sem efeito imediato no Brasil; aumenta a chance de verificação de anunciante mais rígida no futuro.",
+      "action": "Mantenha verificação de negócio e de identidade em dia em todas as contas.",
+      "sources": [
+        27
+      ]
+    },
+    {
+      "id": "2026-12-14-cma-agentes-ia-whatsapp",
+      "date": "2026-12-14",
+      "firstSeen": "2026-12-25",
+      "title": "Reino Unido: órgão regulador impõe medida provisória sobre agentes de IA rivais no WhatsApp",
+      "category": "politicas",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Reino Unido",
+      "confirmed": false,
+      "summary": "A CMA mandou a Meta manter o acesso de outros agentes de IA ao WhatsApp nas mesmas condições de antes da investigação.",
+      "what": "Segundo o AdsUploader, a investigação foi aberta em 9/12 e a medida provisória veio em 14/12, valendo enquanto a apuração durar. A página não cita comunicado da Meta.",
+      "effect": "Sem efeito direto no Brasil; indica a pressão regulatória sobre quem pode operar IA no WhatsApp Business.",
+      "action": "Nenhuma ação agora; acompanhe se a Meta mudar regras de agentes de IA no WhatsApp para o Brasil.",
+      "sources": [
+        27
+      ]
+    },
+    {
+      "id": "2026-12-18-duplicar-trocar-midia",
+      "date": "2026-12-18",
+      "firstSeen": "2026-12-25",
+      "title": "Relato: opção \"Duplicar e trocar mídia\" aparece no Gerenciador de Anúncios",
+      "category": "gerenciador",
+      "impact": "baixo",
+      "status": "em-teste",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Usuários viram um atalho novo no menu do anúncio, entre \"Duplicação rápida\" e \"Copiar\".",
+      "what": "Segundo o JXT Group, o achado foi visto em rede social em 18/12; a Meta não anunciou nem documentou o que é copiado do anúncio original nem quais contas têm o recurso.",
+      "effect": "Se chegar às contas, pode acelerar testes de criativo mantendo texto e configuração.",
+      "action": "Procure a opção no menu das suas contas e teste em um anúncio de baixo risco; não conte com ela até a Meta documentar.",
+      "sources": [
+        95
+      ]
+    },
+    {
+      "id": "2026-12-21-facebook-reel-overlay",
+      "date": "2026-12-21",
+      "firstSeen": "2026-12-25",
+      "title": "Relato: \"Anúncios em Reels do Facebook\" agora se chama \"Facebook Reel Overlay\"",
+      "category": "posicionamentos",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "O posicionamento de banner sobre Reels orgânicos do Facebook mudou de nome no Gerenciador.",
+      "what": "Segundo o JXT Group, citando o Jon Loomer (21/12), é o mesmo posicionamento, só com nome novo.",
+      "effect": "Sem mudança de entrega; o JXT descreve como um posicionamento geralmente barato, mas fraco por impressão.",
+      "action": "Ao ver o nome novo nos relatórios, não trate como posicionamento diferente; confira o resultado por posicionamento antes de cortar ou manter.",
+      "sources": [
+        95
+      ]
+    },
     {
       "id": "2026-12-16-muse-video-2-image-2",
       "date": "2026-12-16",
@@ -166,11 +247,12 @@
       "region": "Global",
       "confirmed": false,
       "summary": "Anunciantes relatam avisos em 14/12; a ativação em pixels atualizados vem 30 dias depois, a menos que se desligue.",
-      "what": "Segundo o AdsUploader, que cita a Central de Ajuda da Meta, pixels atualizados automaticamente recebem a ativação dos eventos automáticos após 30 dias de aviso, salvo opt-out. Cada novo evento automático gera e-mail e tem 7 dias para revisão antes de valer. Os eventos automáticos de Purchase não trazem valor nem moeda. Não abri a página oficial.",
+      "what": "Segundo o AdsUploader, que cita a Central de Ajuda da Meta, pixels atualizados automaticamente recebem a ativação dos eventos automáticos após 30 dias de aviso, salvo opt-out. Cada novo evento automático gera e-mail e tem 7 dias para revisão antes de valer. Os eventos automáticos de Purchase não trazem valor nem moeda. Não abri a página oficial. O JXT Group (21/12) confirma as mesmas regras (30 dias de aviso, 7 dias por evento) e registra atualização da Central de Ajuda em 18/12; o Jon Loomer relatou contagem duplicada com eventos já configurados. O recurso substitui a antiga opção \"rastrear eventos automaticamente sem código\".",
       "effect": "Se um evento automático de compra entrar sem valor, relatórios de ROAS e a otimização por valor podem ficar distorcidos ou duplicar o evento já enviado pelo site ou pela API de Conversões.",
       "action": "Entre no Gerenciador de Eventos de cada pixel e leia os avisos. Decida cliente a cliente se desliga os eventos automáticos, principalmente onde Purchase já é enviado com valor pela API de Conversões.",
       "sources": [
-        27
+        27,
+        95
       ]
     },
     {
@@ -875,24 +957,6 @@
       ]
     },
     {
-      "id": "2026-10-08-bloqueio-links-tiktok",
-      "date": "2026-10-08",
-      "firstSeen": "2026-11-04",
-      "title": "Anúncios com link para o TikTok foram proibidos em alguns países",
-      "category": "politicas",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "EUA, Canadá, Egito, Indonésia, Japão, Tailândia e Vietnã",
-      "confirmed": false,
-      "summary": "Segundo a Bloomberg, citada pela AdMake, a Meta proibiu anúncios que levam ao TikTok nos EUA, Canadá, Egito, Indonésia, Japão, Tailândia e Vietnã.",
-      "what": "A regra vale desde 8/10 nos países citados. O Brasil não está na lista.",
-      "effect": "Nenhum efeito nas contas que anunciam só no Brasil.",
-      "action": "Nada a fazer por enquanto. Evite usar o TikTok como destino de anúncios na Meta caso a regra chegue ao Brasil.",
-      "sources": [
-        34
-      ]
-    },
-    {
       "id": "2026-10-07-revisao-pagina-destino",
       "date": "2026-10-07",
       "firstSeen": "2026-11-04",
@@ -908,43 +972,6 @@
       "action": "Revise as páginas de destino dos clientes de saúde, estética e financiamento com o mesmo cuidado dos criativos. Quando um anúncio for reprovado sem motivo aparente no criativo, confira primeiro a página.",
       "sources": [
         34
-      ]
-    },
-    {
-      "id": "2026-10-06-video-de-imagem-creative-studio",
-      "date": "2026-10-06",
-      "firstSeen": "2026-11-03",
-      "title": "Advantage+ transforma imagem estática em vídeo e Ads Creative Studio abre para mais anunciantes",
-      "category": "anuncios",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Já dá para gerar vídeo a partir de fotos estáticas no Advantage+, e o Ads Creative Studio, com edição de vídeo por IA, chegou a mais contas.",
-      "what": "A Meta anunciou em 6/10, com validade para o Brasil, que a geração de vídeo a partir de imagens estáticas no Advantage+ está disponível, e ampliou o Ads Creative Studio, que cria conceitos e variações de vídeo e permite editar gancho, áudio, duração dos trechos, texto sobreposto, legendas e cena final. Anunciantes com catálogo em beta podem transformar fotos de produto em vídeos em escala.",
-      "effect": "Negócios locais que só têm foto (restaurantes, lojas, clínicas) conseguem testar vídeo em Reels sem produção. Por outro lado, vídeos gerados pela IA podem sair do tom da marca.",
-      "action": "Teste o vídeo gerado a partir das melhores imagens de clientes que só anunciam com foto, e revise a prévia antes de publicar. Não aprove animações em anúncios de saúde ou estética sem conferir se não mudam o resultado mostrado.",
-      "sources": [
-        31,
-        33
-      ]
-    },
-    {
-      "id": "2026-10-06-publico-por-ia-segmentacao",
-      "date": "2026-10-06",
-      "firstSeen": "2026-11-03",
-      "title": "Segmentação detalhada vai aceitar descrição do público em texto até o fim do ano",
-      "category": "publicos",
-      "impact": "baixo",
-      "status": "anunciado",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A Meta promete para até o fim de 2026 a descoberta de público por IA na segmentação detalhada, a partir de uma descrição em linguagem natural.",
-      "what": "No mesmo anúncio de 6/10, a Meta disse que até o final do ano a segmentação detalhada vai sugerir interesses a partir de uma descrição do público escrita em texto. Também testa um rótulo único de público para excluir um grupo inteiro de clientes atuais.",
-      "effect": "Pode acelerar a montagem de públicos para nichos locais, mas a sugestão ainda passa pelo Advantage+ público, que pode ampliar além do descrito.",
-      "action": "Nada a fazer agora. Quando aparecer, compare as sugestões da IA com os interesses que já funcionam em cada nicho antes de trocar.",
-      "sources": [
-        31
       ]
     },
     {
@@ -1000,24 +1027,6 @@
       "sources": [
         17,
         25
-      ]
-    },
-    {
-      "id": "2026-10-06-videos-busca-instagram",
-      "date": "2026-10-06",
-      "firstSeen": "2026-11-02",
-      "title": "Anúncios em vídeo podem aparecer nos resultados de busca do Instagram",
-      "category": "posicionamentos",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "O posicionamento de busca do Instagram passou a aceitar vídeo único e carrossel de vídeos, com liberação gradual.",
-      "what": "Segundo o registro oficial de mudanças fora de ciclo da Marketing API, criativos de vídeo único e carrossel de vídeo podem usar o posicionamento de resultados de busca do Instagram, liberado aos poucos para todas as versões.",
-      "effect": "Mais um lugar de entrega para vídeos em campanhas com posicionamentos automáticos; pode aparecer no detalhamento por posicionamento.",
-      "action": "Confira no detalhamento por posicionamento se a busca do Instagram começou a receber verba e como está o custo por resultado ali.",
-      "sources": [
-        17
       ]
     },
     {
@@ -1637,6 +1646,21 @@
       "id": 94,
       "title": "PPC Land: Muse Video 2 e Muse Image 2 chegam às ferramentas de anúncio da Meta (relato do anúncio de 16/12)",
       "url": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/"
+    },
+    {
+      "id": 95,
+      "title": "JXT Group: mudanças de Google e Meta Ads na semana de 15 a 21/12/2026",
+      "url": "https://www.jxtgroup.com/this-week-google-meta-ads-dec-21-2026/"
+    },
+    {
+      "id": 96,
+      "title": "bir.ch: prazos e mudanças da API de anúncios da Meta (situação em 24/12/2026)",
+      "url": "https://bir.ch/ad-api-changes/platforms/meta-ads/"
+    },
+    {
+      "id": 97,
+      "title": "Meta for Developers: changelog da Marketing API v27.0",
+      "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/marketing-api-changelog/version27.0"
     }
   ]
 }
