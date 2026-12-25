@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T05:50:00-03:00",
-  "edition": "23 de dezembro de 2026",
-  "summary": "A Meta Brasil publicou em 14/12 suas tendências para 2027 e o recado para quem anuncia é: vários conceitos diferentes, criador/parceria como canal de desempenho e conversa no WhatsApp logo depois do anúncio. Nos nichos em foco (academias e lojas de carro), janeiro pede oferta de entrada fácil com professor ou vendedor em vídeo de celular, e o estoque de carros em vídeo automático pelo catálogo. Em 14/12 a Meta também citou que 47% dos brasileiros que foram à loja após ver um produto nas redes apontaram foto ou vídeo de alta qualidade como influência.",
+  "updatedAt": "2026-12-25T05:55:00-03:00",
+  "edition": "25 de dezembro de 2026",
+  "summary": "O recado desta edição: mostre o serviço real e a oferta com data ou horário, em vários conceitos. Em 16/12 a Meta anunciou os modelos Muse Video 2 (vídeo de até 30 s com som) e Muse Image 2, que vão alimentar o Advantage+ criativo e o Ads Creative Studio, ainda sem data; até lá, grave com gente de verdade e rotule o que for IA. Nos nichos em foco (restaurantes e indústria/B2B): em restaurante, prato real, oferta fixa por dia ou horário e anúncio ligado ao raio de entrega; na indústria, bastidor da fábrica e prova de cliente em vídeo, já que a Web Tonic cita que 71% dos compradores industriais assistem a vídeo antes de pedir orçamento (dado de terceiros, não específico de Meta).",
   "rules": [
     {
       "title": "Suba vários conceitos de uma vez e deixe a Meta gerar os formatos",
@@ -15,9 +15,9 @@
       "source": 157
     },
     {
-      "title": "Pessoa ou cena feita com IA: rotule antes de impulsionar",
-      "text": "Desde 2/12, posts orgânicos realistas feitos com IA e sem rótulo deixam de ser recomendados no Facebook e no Instagram, e a regra passou a valer também para foto, não só para vídeo e áudio. O teste da Meta: se alguém pode confundir com foto ou vídeo real, precisa de rótulo. A Meta diz que o rótulo não reduz alcance; a punição é para quem não marca, e pode pegar a página inteira. As postagens não falam de anúncios pagos, mas o post orgânico costuma virar anúncio: marque como IA o que tiver pessoa, ambiente ou produto gerado, e continue conferindo a prévia dos recursos automáticos do Advantage+.",
-      "source": 120
+      "title": "Vídeo e imagem gerados pela Meta estão chegando aos anúncios: prepare os conceitos reais e rotule o que for IA",
+      "text": "Em 16/12 a Meta lançou o Muse Video 2 (clipes de até 30 s com som sincronizado) e o Muse Image 2. Segundo o PPC Land (18/12), os modelos vão alimentar o Advantage+ criativo (imagem) e o Ads Creative Studio (vídeo), mas a Meta não deu data, lista de países nem preço nas ferramentas de anúncio. A marca d'água Content Seal vale para o que é feito no Muse ou no Meta AI; o artigo não diz se vale para o Ads Creative Studio. Desde 2/12, post orgânico realista feito com IA e sem rótulo perde recomendação no Facebook e Instagram (Relevant Audience), então marque como IA pessoa, ambiente ou produto gerado antes de impulsionar. Use a IA como mais um conceito, nunca como único, e confira a prévia em saúde, estética e anúncio com preço.",
+      "source": 163
     },
     {
       "title": "Problema e solução, com texto na tela no primeiro segundo",
@@ -49,12 +49,12 @@
     {
       "name": "Vídeo com especialista, educativo ou de bastidor",
       "trend": "up",
-      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe. Em estética, segundo os dados reunidos pela Web Tonic, vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens estáticas. Para academia, a Stackmatix (agência) recomenda vídeo da comunidade de alunos e do professor, abaixo de 30 s no feed e abaixo de 15 s em Stories e Reels."
+      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe. Em estética, segundo os dados reunidos pela Web Tonic, vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens estáticas. Para academia, a Stackmatix (agência) recomenda vídeo da comunidade de alunos e do professor, abaixo de 30 s no feed e abaixo de 15 s em Stories e Reels. Na indústria, a Web Tonic reúne dados de terceiros (não específicos de Meta) de que 71% dos compradores industriais assistem a vídeo antes de pedir orçamento e de que depoimento de cliente em vídeo aumenta a conversão em 31% sobre peça estática (tabela sem fonte própria no texto)."
     },
     {
       "name": "Imagem para vídeo e edição com IA da Meta",
       "trend": "up",
-      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Atenção a duas coisas: desde 2/12 post orgânico realista feito com IA sem rótulo perde recomendação, então rotule a pessoa ou a cena gerada antes de impulsionar; e confira a prévia do anúncio, desligando retoque, fundo gerado e oferta detectada em saúde, estética e anúncio com preço. Em 6/10 a Meta informou que o Advantage+ criativo passou a gerar vídeo a partir de imagens de forma ampla e que o Ads Creative Studio, em expansão, edita gancho, áudio, duração e cena final; vídeo de produto em escala para catálogo segue em beta para anunciantes elegíveis. A Meta diz que mais de 60% do tempo nos apps é assistindo a vídeo. Segundo a eMarketer (25/6/2026), o Ads Manager aceita até 10 imagens e vídeos em um conjunto, com a IA gerando variantes de formato e proporção."
+      "note": "A transformação de imagem em vídeo está no Advantage+ criativo desde 6/10, e em 2/11 chegou a animação de imagem, que faz um Reels a partir da foto do produto. Bom atalho para quem não tem vídeo. Atenção a duas coisas: desde 2/12 post orgânico realista feito com IA sem rótulo perde recomendação, então rotule a pessoa ou a cena gerada antes de impulsionar; e confira a prévia do anúncio, desligando retoque, fundo gerado e oferta detectada em saúde, estética e anúncio com preço. Em 6/10 a Meta informou que o Advantage+ criativo passou a gerar vídeo a partir de imagens de forma ampla e que o Ads Creative Studio, em expansão, edita gancho, áudio, duração e cena final; vídeo de produto em escala para catálogo segue em beta para anunciantes elegíveis. A Meta diz que mais de 60% do tempo nos apps é assistindo a vídeo. Segundo a eMarketer (25/6/2026), o Ads Manager aceita até 10 imagens e vídeos em um conjunto, com a IA gerando variantes de formato e proporção. Em 16/12 a Meta anunciou o Muse Video 2 (até 30 s com som) e o Muse Image 2, que irão para o Advantage+ criativo e o Ads Creative Studio, sem data (PPC Land, 18/12/2026)."
     },
     {
       "name": "Anúncio com criador ou com posts do próprio perfil",
@@ -69,12 +69,12 @@
     {
       "name": "Carrossel",
       "trend": "steady",
-      "note": "Forte no catálogo (no estudo da Confect com 2,6 bilhões de impressões da Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média) e bom para guia de presentes por faixa de preço, objeções e \"top 5 do cardápio\". Fora do catálogo, teste contra a imagem única: num levantamento da ShortsIntel com 546 anúncios dos EUA, só 18 eram carrossel, pouco para concluir que dura mais. Em estética, a Web Tonic reúne dados de que o carrossel teve custo por clique 20% a 30% menor que a imagem única: bom para mostrar passo a passo da avaliação ou opções de vale-presente. Para negócios locais com várias ofertas, a Verde Media aponta de 3 a 5 cards como número ideal (dado da própria agência); a Location3 cita o carrossel entre os formatos fortes de 2026 para quem tem várias ofertas, unidades ou provas."
+      "note": "Forte no catálogo (no estudo da Confect com 2,6 bilhões de impressões da Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média) e bom para guia de presentes por faixa de preço, objeções e \"top 5 do cardápio\". Fora do catálogo, teste contra a imagem única: num levantamento da ShortsIntel com 546 anúncios dos EUA, só 18 eram carrossel, pouco para concluir que dura mais. Em estética, a Web Tonic reúne dados de que o carrossel teve custo por clique 20% a 30% menor que a imagem única: bom para mostrar passo a passo da avaliação ou opções de vale-presente. Para negócios locais com várias ofertas, a Verde Media aponta de 3 a 5 cards como número ideal (dado da própria agência); a Location3 cita o carrossel entre os formatos fortes de 2026 para quem tem várias ofertas, unidades ou provas. Novidade a confirmar: o AdMakeAI (7/12/2026) relata, com base em newsletter de agência e sem confirmação pública da Meta, que carrosséis de coleção podem passar a rodar também em Reels a partir de 11/12, salvo se o anunciante desmarcar em \"Formatos de exibição\"; confira a prévia."
     },
     {
       "name": "Imagem estática",
       "trend": "steady",
-      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas. Em pet, na base da Benly (Q1 de 2026), a foto limpa de produto foi o tipo com maior vida mediana, 74 dias, e 78% passavam de 30 dias no ar. Em imóveis, na amostra da Ryze AI (28 anúncios, 9/12/2026), a imagem com preço ou condição escrita e convite para visita aparece ao lado de carrossel e vídeo; a própria fonte avisa que tempo no ar não é resultado medido."
+      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas. Em pet, na base da Benly (Q1 de 2026), a foto limpa de produto foi o tipo com maior vida mediana, 74 dias, e 78% passavam de 30 dias no ar. Em imóveis, na amostra da Ryze AI (28 anúncios, 9/12/2026), a imagem com preço ou condição escrita e convite para visita aparece ao lado de carrossel e vídeo; a própria fonte avisa que tempo no ar não é resultado medido. Em restaurantes, na amostra da Ryze AI (28 anúncios de 19 anunciantes dos EUA na Biblioteca de Anúncios, coletados em 9/12/2026), restaurantes independentes rodavam foto simples do prato com horário e endereço na legenda há muito tempo (um deles há 708 dias e outro há 1.325), enquanto campanhas de redes ficavam, em geral, abaixo de 4 meses; a fonte mede tempo no ar, não resultado."
     }
   ],
   "niches": [
@@ -97,7 +97,7 @@
       "formatLabel": "Vídeo curto de prato",
       "duration": "10 a 20 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Restaurantes"
       ],
@@ -117,38 +117,6 @@
       "sources": [
         153,
         154
-      ]
-    },
-    {
-      "id": "ugc-dono",
-      "title": "O dono (ou o cliente) fala direto para a câmera",
-      "format": "ugc",
-      "formatLabel": "Vídeo UGC",
-      "duration": "até 20 s",
-      "ratio": "9:16",
-      "status": "consolidado",
-      "niches": [
-        "Todos"
-      ],
-      "why": "Pessoa real falando para a câmera, gravado no celular, parece conteúdo de um perfil comum e passa confiança. Os criativos que passam de 30 dias no ar costumam ganhar por mensagem clara, não por produção caprichada. Com o Andromeda, conteúdo com cara nativa (dono falando, depoimento, cabeça falante) segura a rolagem, desde que misturado com peças mais produzidas. Num estudo da Motion com US$ 1,3 bilhão em verba, só 4% a 8% dos criativos viraram vencedores: gravar simples permite testar mais ideias. Num levantamento da Winning Hunter com 10.000 anúncios que escalaram em 2026, 64% tinham cara de UGC.",
-      "how": [
-        "Escolha UMA dor ou objeção do cliente (preço, demora, medo).",
-        "Grave no celular, em pé, luz de janela, olhando para a lente.",
-        "Responda a objeção nos primeiros 3 segundos e mostre o lugar/produto.",
-        "Termine com um convite simples: \"chama no WhatsApp\"."
-      ],
-      "hooks": [
-        "\"Todo mundo me pergunta por que a gente é mais caro. Vou te mostrar.\"",
-        "\"Se você mora em [bairro] e ainda não conhece a gente…\"",
-        "\"3 coisas que ninguém te conta antes de [serviço].\""
-      ],
-      "avoid": "Roteiro decorado e lido: tira a energia. Dê tópicos e grave de primeira.",
-      "sources": [
-        4,
-        13,
-        18,
-        34,
-        69
       ]
     },
     {
@@ -408,7 +376,7 @@
       "formatLabel": "Imagem ou vídeo curto com chamada para WhatsApp",
       "duration": "—",
       "ratio": "4:5 e 9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Todos"
       ],
@@ -431,68 +399,8 @@
       ]
     },
     {
-      "id": "academia-video-comunidade-aluno-nao-me-senti-julgado",
-      "title": "Academia: vídeo da comunidade e frase de aluno (\"finalmente um lugar sem julgamento\")",
-      "format": "ugc",
-      "formatLabel": "Vídeo UGC de alunos + cartão de citação",
-      "duration": "10 a 15 s (Stories e Reels) ou até 30 s (feed)",
-      "ratio": "9:16 e 4:5",
-      "status": "novo",
-      "niches": [
-        "Academias"
-      ],
-      "why": "A Stackmatix (agência, 6/9/2026) diz que vídeos da comunidade de alunos geram o maior engajamento entre os criativos de academia e que citações de aluno sobre o ambiente (\"finalmente achei uma academia onde não me sinto julgado\") aprovam e clicam melhor que promessa de quilos; ela recomenda vídeos abaixo de 30 s no feed e abaixo de 15 s em Stories e Reels e sugere dobrar ou triplicar a verba em 1 a 21/1. São afirmações sem número próprio da fonte.",
-      "how": [
-        "Peça a 3 alunos que autorizem por escrito gravar 10 s dizendo o que mudou na rotina (horário, ambiente, professor), sem falar do corpo.",
-        "Monte um vídeo de 15 s com 3 alunos e outro com o professor recebendo quem é novo.",
-        "Faça um cartão estático com a frase mais forte e o nome do aluno ou só a inicial.",
-        "Leve a oferta de entrada (semana grátis ou aula com o professor) para formulário curto com dia de início."
-      ],
-      "hooks": [
-        "\"Eu tinha vergonha de entrar numa academia. Aqui foi diferente.\"",
-        "\"Primeira semana grátis e um professor que te espera na porta.\"",
-        "\"Três alunos contam o que mudou no horário deles.\""
-      ],
-      "avoid": "Frases sobre o corpo do aluno, antes e depois, quilos perdidos e \"corpo novo\". Aluno sem autorização de uso de imagem. Pedir cartão para liberar a semana grátis.",
-      "sources": [
-        162,
-        92,
-        108
-      ]
-    },
-    {
-      "id": "carro-catalogo-video-automatico-do-estoque",
-      "title": "Loja de carro: vídeo automático do estoque no catálogo, com financiamento no WhatsApp",
-      "format": "video",
-      "formatLabel": "Anúncio de estoque em vídeo",
-      "duration": "—",
-      "ratio": "4:5 e 9:16",
-      "status": "novo",
-      "niches": [
-        "Automotivo e financiamento"
-      ],
-      "why": "No piloto da Ken Garff com a Phyron (fornecedora; 8 lojas dos EUA, números não auditados), vídeos gerados a partir do estoque no lugar de apresentação de fotos tiveram CTR 32,2% maior e custo por contato de até 22,9% menor, e o catálogo remove sozinho os carros vendidos. A Meta informou em 6/10/2026 que a geração de vídeo de produto em escala a partir do catálogo está em beta para anunciantes elegíveis (Mercado&Consumo), então confira a sua conta antes de planejar.",
-      "how": [
-        "Mantenha o feed de estoque com foto boa, preço, quilometragem e ano atualizados toda semana.",
-        "Se o recurso de vídeo de catálogo estiver liberado, ative e confira a prévia de cada carro.",
-        "Rode ao lado do vídeo do vendedor (walkaround) e leve para o WhatsApp com a pergunta \"qual carro e quanto de entrada?\".",
-        "Reveja semanalmente: carro vendido fora do ar, preço desatualizado corrigido."
-      ],
-      "hooks": [
-        "\"Chegaram [N] seminovos esta semana. Veja o estoque completo.\"",
-        "\"Esse [modelo] está no estoque. Quer simular a parcela?\"",
-        "\"Seu carro na troca? Manda foto e eu avalio hoje.\""
-      ],
-      "avoid": "Anunciar carro já vendido, parcela sem entrada, prazo e CET, e \"aprovação garantida\". Dados da Phyron são de fornecedor e dos EUA: valide em teste curto antes de escalar.",
-      "sources": [
-        161,
-        159,
-        160
-      ]
-    },
-    {
       "id": "todos-foto-vira-video-ia-com-rotulo",
-      "title": "Todos: transformar a melhor foto em vídeo curto com o Advantage+ (e conferir a prévia)",
+      "title": "Todos: transformar a melhor foto em vídeo curto com IA (Advantage+ hoje, Muse a caminho) e conferir a prévia",
       "format": "video",
       "formatLabel": "Vídeo gerado a partir de imagem",
       "duration": "6 a 15 s",
@@ -501,7 +409,7 @@
       "niches": [
         "Todos"
       ],
-      "why": "Segundo a Mercado&Consumo (7/10/2026), a Meta liberou de forma ampla a geração de vídeo a partir de imagens no Conteúdo Advantage+, e o Ads Creative Studio, que está sendo liberado a mais anunciantes, permite editar gancho, áudio, duração, textos e cena final; a matéria cita, sem dizer a fonte, 5% mais conversões para quem segue as recomendações. É um atalho para negócio sem vídeo, mas vai como mais um conceito, não como único.",
+      "why": "Segundo a Mercado&Consumo (7/10/2026), a Meta liberou de forma ampla a geração de vídeo a partir de imagens no Conteúdo Advantage+, e o Ads Creative Studio, que está sendo liberado a mais anunciantes, permite editar gancho, áudio, duração, textos e cena final; a matéria cita, sem dizer a fonte, 5% mais conversões para quem segue as recomendações. É um atalho para negócio sem vídeo, mas vai como mais um conceito, não como único. Em 16/12 a Meta anunciou o Muse Video 2, de clipes de até 30 s com som, que deve chegar ao Ads Creative Studio sem data definida (PPC Land, 18/12/2026): vale deixar 3 fotos reais e um roteiro curto prontos para testar quando liberar.",
       "how": [
         "Escolha as 3 fotos reais mais fortes (produto, prato, fachada, equipe).",
         "Gere o vídeo e confira a prévia de cada posicionamento, desligando retoque, fundo gerado e promoção que a loja não oferece.",
@@ -517,7 +425,95 @@
       "sources": [
         159,
         120,
-        143
+        143,
+        163
+      ]
+    },
+    {
+      "id": "restaurante-oferta-fixa-dia-horario-raio",
+      "title": "Restaurante e delivery: oferta fixa por dia ou horário, escrita na imagem, só para o raio que você entrega",
+      "format": "imagem",
+      "formatLabel": "Imagem ou vídeo curto de oferta",
+      "duration": "—",
+      "ratio": "4:5 e 9:16",
+      "status": "novo",
+      "niches": [
+        "Restaurantes"
+      ],
+      "why": "A Trafius (blog de fornecedor de ferramenta, 27/4/2026) recomenda oferta com dia ou janela de horário (\"Terça do Hambúrguer\", combo só na quinta, cupom das 19h às 21h) visível no criativo e na primeira linha do texto, e raio de entrega um pouco menor que o real (ex.: 4 km para quem entrega até 5 km). Na amostra da Ryze AI (28 anúncios de redes e independentes dos EUA, 9/12/2026), 8 anúncios traziam oferta impressa e 15 usavam \"Order now\" como chamada; a fonte mede o que roda, não o que converte. Os benchmarks de custo da Trafius não têm fonte e foram deixados de fora.",
+      "how": [
+        "Escolha um prato por dia da semana e uma oferta simples (combo, frete grátis acima de um valor, cupom de horário).",
+        "Foto ou vídeo real do prato, com a oferta, o dia e o horário escritos na imagem.",
+        "Segmente pelo raio de entrega (ou lista de CEPs) e programe o anúncio para os horários de almoço e jantar.",
+        "Feche com \"Peça agora\" e o link do cardápio ou WhatsApp; no remarketing, cupom para quem viu o cardápio e não pediu."
+      ],
+      "hooks": [
+        "\"Terça é dia de [prato]: R$ [preço] só hoje.\"",
+        "\"Combo para dois por R$ [valor], só até as 22h.\"",
+        "\"Entregamos em [bairro]: peça agora e chega quente.\""
+      ],
+      "avoid": "Oferta sem data ou horário, frete ou taxa que muda depois do clique e prato que a cozinha não entrega no horário. Foto de banco de imagem.",
+      "sources": [
+        164,
+        165
+      ]
+    },
+    {
+      "id": "industria-bastidor-fabrica-pedido-de-orcamento",
+      "title": "Indústria e B2B: vídeo de bastidor da fábrica com a pergunta que o comprador faz antes do orçamento",
+      "format": "video",
+      "formatLabel": "Vídeo de bastidor (fábrica e produto)",
+      "duration": "20 a 45 s",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Indústria e B2B"
+      ],
+      "why": "A Web Tonic reúne dados de terceiros (não específicos de Meta) de que 71% dos compradores de indústria assistem a vídeo antes de pedir orçamento e lista o tour da fábrica como formato de confiança, sem número próprio. Para Meta, a mesma página traz referências de um fornecedor dos EUA (CPL de US$ 30 a US$ 80 e CTR de 0,5% a 1,2% para a indústria): são ordem de grandeza gringa, não meta para o Brasil. Um caso B2B citado na página (Digivonk) subiu o CTR de 1,3% para 4,3% com teste estruturado de criativos, o que reforça testar vários conceitos.",
+      "how": [
+        "Grave no celular a máquina funcionando, o controle de qualidade e a expedição, com o responsável técnico explicando em uma frase o que o cliente ganha.",
+        "Primeiro segundo: texto na tela com o produto e o setor atendido (\"Peças usinadas para [setor]\").",
+        "Mostre o dado que o comprador pede: capacidade, prazo, certificação, pedido mínimo.",
+        "Feche com \"Peça orçamento\" e formulário curto (empresa, produto, quantidade) ou WhatsApp comercial.",
+        "Suba 3 vídeos de assuntos diferentes (processo, qualidade, entrega) como conceitos separados."
+      ],
+      "hooks": [
+        "\"Veja como esta peça sai da nossa linha até a sua porta.\"",
+        "\"Prazo de entrega, pedido mínimo e certificação: tudo que você precisa saber antes do orçamento.\"",
+        "\"Por dentro da fábrica: o controle de qualidade que ninguém costuma mostrar.\""
+      ],
+      "avoid": "Vídeo institucional longo com música e sem fala. Mostrar cliente, projeto ou segredo industrial sem autorização. Prometer prazo ou certificação que a empresa não tem.",
+      "sources": [
+        166,
+        136
+      ]
+    },
+    {
+      "id": "industria-prova-de-cliente-em-video",
+      "title": "Indústria e B2B: depoimento curto do cliente (gestor de compras) e caso antes de pedir orçamento",
+      "format": "ugc",
+      "formatLabel": "Vídeo de depoimento de cliente",
+      "duration": "15 a 30 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Indústria e B2B"
+      ],
+      "why": "A tabela da Web Tonic cita, de fonte de terceiros e sem canal definido, que depoimento em vídeo eleva a conversão em 31% sobre peça estática, e que 71% dos compradores industriais assistem a vídeo antes de pedir orçamento. São dados genéricos de B2B, não resultado de Meta. A lógica é prática: quem compra peça ou serviço industrial quer ouvir outro comprador falar de prazo e qualidade.",
+      "how": [
+        "Peça a 2 ou 3 clientes recorrentes que gravem 20 s no celular dizendo o que a empresa resolveu (prazo, qualidade, atendimento), com autorização por escrito.",
+        "Legende em toda fala e escreva o nome da empresa (com permissão) e o setor.",
+        "Rode o depoimento para quem já visitou o site ou viu o vídeo de bastidor.",
+        "Leve para o formulário de orçamento ou WhatsApp comercial."
+      ],
+      "hooks": [
+        "\"Compramos da [empresa] há 3 anos e nunca atrasou um pedido.\"",
+        "\"O que mudou na nossa produção depois que trocamos de fornecedor.\"",
+        "\"Pedimos [peça] com urgência e chegou no prazo combinado.\""
+      ],
+      "avoid": "Depoimento inventado ou lido com texto decorado. Usar nome de cliente sem autorização. Número de resultado do cliente que a empresa não possa comprovar.",
+      "sources": [
+        166
       ]
     }
   ],
@@ -776,6 +772,26 @@
       "id": 162,
       "title": "Facebook Ads for Gyms: Membership Campaign Structures (Stackmatix, 6/9/2026)",
       "url": "https://www.stackmatix.com/blog/gym-facebook-ads-membership-campaigns"
+    },
+    {
+      "id": 163,
+      "title": "Thirty seconds, sound included: Meta's new video model heads for ad tools (PPC Land, 18/12/2026)",
+      "url": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/"
+    },
+    {
+      "id": 164,
+      "title": "Tráfego pago para delivery: táticas que convertem em 2026 (Trafius, 27/4/2026)",
+      "url": "https://trafius.com.br/blog/trafego-pago-pra-delivery-taticas-que-convertem-em-2026"
+    },
+    {
+      "id": 165,
+      "title": "Restaurant ads: 28 real examples from Facebook and Instagram (Ryze AI, 12/12/2026)",
+      "url": "https://www.get-ryze.ai/ad-examples/restaurant"
+    },
+    {
+      "id": 166,
+      "title": "The State of Video Marketing in Manufacturing: 2026 Stats & Trends (Web Tonic, atualizado 9/10/2026)",
+      "url": "https://www.webtonic.io/blog/manufacturing-video-marketing-statistics"
     }
   ]
 }
