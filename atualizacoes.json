@@ -1,12 +1,12 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-25T07:00:00-03:00",
-  "edition": "25 de dezembro de 2026",
-  "summary": "Semana de Natal calma: nenhuma mudança nova de impacto alto. O ponto que ainda pede ação é o aviso de eventos automáticos nos pixels existentes (ativação 30 dias após o aviso, sem valor nas compras): confira o Gerenciador de Eventos e desligue onde Purchase já vai com valor. Entram só relatos menores (nome novo do posicionamento Reel Overlay, atalho \"Duplicar e trocar mídia\" em teste) e ações de reguladores no Reino Unido e em Michigan. Segue valendo migrar a integração do WhatsApp até 31/12 e checar chamadas à Graph API v21.0 (sai em 21/01/2027). O changelog oficial da API não mostrou novidade em dezembro.",
+  "updatedAt": "2026-12-26T07:00:00-03:00",
+  "edition": "26 de dezembro de 2026",
+  "summary": "Semana fraca de notícias entre o Natal e o fim do ano: uma novidade de medição entra, nenhuma de impacto alto. A Meta liberou, de forma opt-in, o ajuste \"Match More Events to Your Customers\" no Gerenciador de Eventos, que liga visitas de retorno em até 90 dias ao cliente conhecido (não disponível na UE); vale testar em contas com Purchase confiável, anotando a data para comparar. Seguem os prazos: migrar a integração do WhatsApp até 31/12, checar chamadas à Graph API v21.0 (sai em 21/01/2027) e o aviso de eventos automáticos nos pixels existentes. Nesta edição, a página do changelog da Marketing API que abriu estava desatualizada (maio/2026), então não deu para confirmar entradas novas de dezembro.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
-    "note": "A Meta lançou a Graph API e a Marketing API v27.0 em 4/11/2026. Para quem só lê dados: a métrica total_video_consumption_rate deixou de retornar dados no início de novembro em todas as versões, sem substituta (na v26.0 já tinham saído espectadores de 3 segundos e alcance de vídeo). Os demais campos de insights, contas, campanhas, anúncios e criativos seguem iguais. A v24.0 saiu do ar em 10/11/2026; a v25.0 sai em 23/02/2027. Em 9/12 o breakdown media_product_type das insights do Instagram ganhou o valor FEATURE (relato do AdsUploader); a página do changelog não abriu nesta execução. O changelog oficial da v27.0 (aberto em 25/12) não traz entradas novas de dezembro; a v28.0 ainda não foi lançada.",
+    "note": "A Meta lançou a Graph API e a Marketing API v27.0 em 4/11/2026. Para quem só lê dados: a métrica total_video_consumption_rate deixou de retornar dados no início de novembro em todas as versões, sem substituta (na v26.0 já tinham saído espectadores de 3 segundos e alcance de vídeo). Os demais campos de insights, contas, campanhas, anúncios e criativos seguem iguais. A v24.0 saiu do ar em 10/11/2026; a v25.0 sai em 23/02/2027. Em 9/12 o breakdown media_product_type das insights do Instagram ganhou o valor FEATURE (relato do AdsUploader); a página do changelog não abriu nesta execução. O changelog oficial da v27.0 (aberto em 25/12) não trazia entradas novas de dezembro; nesta edição a cópia do changelog geral que abriu estava desatualizada (maio/2026). A bir.ch (situação em 25/12) não lista versão nova: a v28.0 não aparece.",
     "sources": [
       16,
       39,
@@ -74,6 +74,26 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-22-match-more-events",
+      "date": "2026-12-22",
+      "firstSeen": "2026-12-26",
+      "title": "Gerenciador de Eventos ganha \"Match More Events to Your Customers\" (cookie de 90 dias)",
+      "category": "medicao",
+      "impact": "medio",
+      "status": "em-vigor",
+      "region": "Global (fora da UE)",
+      "confirmed": true,
+      "summary": "Ajuste opt-in que liga visitas de retorno em até 90 dias ao cliente identificado numa compra anterior.",
+      "what": "Segundo Jon Loomer, que cita o texto da própria interface, o ajuste guarda num cookie de 90 dias os dados do cliente que os eventos já enviam (e-mail, telefone, nome, cidade, país etc.), para que eventos seguintes, como ViewContent, sejam ligados a ele. Fica em Configurações do Gerenciador de Eventos, na API de Conversões, e vem desligado. Não coleta dado novo, só vale no mesmo navegador, não cruza aparelhos nem amplia a janela de atribuição. Segundo o Social Samosa, que cita a documentação da Meta, não está disponível na UE. A Meta não informou data de liberação nem países; o Social Media Today diz que \"alguns anunciantes\" já veem o ajuste.",
+      "effect": "Pode aumentar os eventos associados a clientes e a qualidade da correspondência de eventos, e com isso mexer em atribuição e aprendizado. O ganho de 20 a 30% citado por uma agência não vem da Meta e não deve ser tomado como certo. Quem usa o pixel com muitos visitantes da UE assume o risco de privacidade.",
+      "action": "Teste em uma conta com API de Conversões e dados de cliente já bem enviados: ative, anote a data e compare a qualidade de correspondência dos eventos e o custo por resultado nas semanas seguintes. Antes de ativar, confirme que o aviso de privacidade e o consentimento do site cobrem o uso do cookie, e não ative onde houver tráfego relevante da UE.",
+      "sources": [
+        98,
+        99,
+        100
+      ]
+    },
     {
       "id": "2026-12-14-michigan-processo-anuncios-golpe",
       "date": "2026-12-14",
@@ -1106,25 +1126,6 @@
       ]
     },
     {
-      "id": "2026-10-21-preco-medio-anuncio",
-      "date": "2026-10-21",
-      "firstSeen": "2026-10-30",
-      "title": "Preço médio do anúncio na Meta subiu 14% em um ano (24% na região que inclui o Brasil)",
-      "category": "algoritmo",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "No 3º trimestre, as impressões cresceram 10% e o preço médio por anúncio 14% no mundo; no grupo \"Resto do mundo\", onde entra o Brasil, o preço subiu 24%.",
-      "what": "O resultado da Meta do 3º trimestre de 2026 mostrou receita de anúncios de US$ 63,06 bilhões, alta de 26%. As impressões subiram 10% e o preço médio por anúncio 14% no mundo. Nos EUA e Canadá o preço subiu 23%. No grupo \"Resto do mundo\" (onde a Meta coloca a América Latina) as impressões subiram 8% e o preço médio por anúncio 24%, a maior alta entre as regiões.",
-      "effect": "Há mais concorrência pelo mesmo espaço, o que pressiona o custo por mil, ainda mais no fim de ano.",
-      "action": "Use esse número ao explicar para o cliente por que o custo por mil subiu em relação a 2025, junto com o repasse de impostos no Brasil.",
-      "sources": [
-        18,
-        24
-      ]
-    },
-    {
       "id": "2026-10-01-whatsapp-mensagens-servico",
       "date": "2026-10-01",
       "firstSeen": "2026-10-30",
@@ -1661,6 +1662,21 @@
       "id": 97,
       "title": "Meta for Developers: changelog da Marketing API v27.0",
       "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/marketing-api-changelog/version27.0"
+    },
+    {
+      "id": 98,
+      "title": "Jon Loomer: Match More Events to Your Customers (22/12/2026)",
+      "url": "https://www.jonloomer.com/match-more-events-to-your-customers/"
+    },
+    {
+      "id": 99,
+      "title": "Social Media Today: Meta adiciona dados para ligar anúncios a conversões (22/12/2026)",
+      "url": "https://socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665"
+    },
+    {
+      "id": 100,
+      "title": "Social Samosa: novo ajuste de medição da Meta para ligar mais conversões a clientes",
+      "url": "https://www.socialsamosa.com/news-2/meta-ad-measurement-setting-match-more-conversions-to-customers-12943384"
     }
   ]
 }
