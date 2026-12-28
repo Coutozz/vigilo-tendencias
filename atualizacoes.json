@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-26T07:00:00-03:00",
-  "edition": "26 de dezembro de 2026",
-  "summary": "Semana fraca de notícias entre o Natal e o fim do ano: uma novidade de medição entra, nenhuma de impacto alto. A Meta liberou, de forma opt-in, o ajuste \"Match More Events to Your Customers\" no Gerenciador de Eventos, que liga visitas de retorno em até 90 dias ao cliente conhecido (não disponível na UE); vale testar em contas com Purchase confiável, anotando a data para comparar. Seguem os prazos: migrar a integração do WhatsApp até 31/12, checar chamadas à Graph API v21.0 (sai em 21/01/2027) e o aviso de eventos automáticos nos pixels existentes. Nesta edição, a página do changelog da Marketing API que abriu estava desatualizada (maio/2026), então não deu para confirmar entradas novas de dezembro.",
+  "updatedAt": "2026-12-28T07:00:00-03:00",
+  "edition": "28 de dezembro de 2026",
+  "summary": "Semana de recesso e poucas novidades: nenhuma mudança de impacto alto desde a edição de 26/12. Entra só um teste relatado por agência: um ajuste de qualidade de leads nos formulários instantâneos (\"mais leads\" x \"melhores leads\"), ainda sem confirmação da Meta. Seguem os prazos: migrar a integração do WhatsApp até 31/12, checar chamadas à Graph API v21.0 (sai em 21/01/2027) e testar, com data anotada, o \"Match More Events\" nas contas com Purchase confiável. Os changelogs oficiais que abriram estavam desatualizados, então entradas novas de dezembro podem não aparecer aqui.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -74,6 +74,24 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-26-instant-forms-qualidade-leads",
+      "date": "2026-12-26",
+      "firstSeen": "2026-12-28",
+      "title": "Formulários instantâneos: teste de ajuste de qualidade de leads",
+      "category": "anuncios",
+      "impact": "baixo",
+      "status": "em-teste",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Relato de teste de uma escala de cinco passos entre \"mais leads\" e \"melhores leads\" nos formulários instantâneos.",
+      "what": "Segundo o PowerAds, a Meta testa com alguns anunciantes uma configuração de cinco passos para equilibrar volume e qualidade de leads em formulários instantâneos. Não achei página oficial da Meta nesta execução.",
+      "effect": "Pode reduzir leads de baixa qualidade em clínicas, estética e imobiliárias, com possível alta no custo por lead.",
+      "action": "Se o ajuste aparecer na conta, teste em uma campanha de cada vez e compare custo por lead e taxa de contato por 7 a 14 dias. Sem confirmação oficial, não mude as demais contas.",
+      "sources": [
+        101
+      ]
+    },
     {
       "id": "2026-12-22-match-more-events",
       "date": "2026-12-22",
@@ -959,24 +977,6 @@
       ]
     },
     {
-      "id": "2026-10-12-exclusao-clientes-730-dias",
-      "date": "2026-10-12",
-      "firstSeen": "2026-11-04",
-      "title": "Relato: 'Adquirir novos clientes' exclui sozinho quem comprou nos últimos 730 dias",
-      "category": "publicos",
-      "impact": "baixo",
-      "status": "em-teste",
-      "region": "Global",
-      "confirmed": false,
-      "summary": "Jon Loomer relatou que, ao escolher 'Adquirir novos clientes', a Meta passou a excluir automaticamente clientes dos dados de conversão dos últimos 730 dias.",
-      "what": "Relato de um especialista (não confirmado pela Meta): em campanhas de vendas com a opção 'Adquirir novos clientes', aparece a exclusão 'Clientes dos seus dados de conversão (730 dias)'.",
-      "effect": "A campanha pode deixar de falar com quem já comprou, o que muda os números de clientes que vivem de recompra (pet shop, estética, varejo).",
-      "action": "Ao montar campanhas de novos clientes, confira na tela de público quais exclusões vieram marcadas e se fazem sentido para o cliente.",
-      "sources": [
-        34
-      ]
-    },
-    {
       "id": "2026-10-07-revisao-pagina-destino",
       "date": "2026-10-07",
       "firstSeen": "2026-11-04",
@@ -1677,6 +1677,11 @@
       "id": 100,
       "title": "Social Samosa: novo ajuste de medição da Meta para ligar mais conversões a clientes",
       "url": "https://www.socialsamosa.com/news-2/meta-ad-measurement-setting-match-more-conversions-to-customers-12943384"
+    },
+    {
+      "id": 101,
+      "title": "PowerAds: resumo de mudanças da Meta em dezembro de 2026 (relato de 26/12)",
+      "url": "https://powerads.group/news/2026-12/"
     }
   ]
 }
