@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T05:55:00-03:00",
-  "edition": "25 de dezembro de 2026",
-  "summary": "O recado desta edição: mostre o serviço real e a oferta com data ou horário, em vários conceitos. Em 16/12 a Meta anunciou os modelos Muse Video 2 (vídeo de até 30 s com som) e Muse Image 2, que vão alimentar o Advantage+ criativo e o Ads Creative Studio, ainda sem data; até lá, grave com gente de verdade e rotule o que for IA. Nos nichos em foco (restaurantes e indústria/B2B): em restaurante, prato real, oferta fixa por dia ou horário e anúncio ligado ao raio de entrega; na indústria, bastidor da fábrica e prova de cliente em vídeo, já que a Web Tonic cita que 71% dos compradores industriais assistem a vídeo antes de pedir orçamento (dado de terceiros, não específico de Meta).",
+  "updatedAt": "2026-12-28T06:00:00-03:00",
+  "edition": "28 de dezembro de 2026",
+  "summary": "O recado desta edição: diversidade de conceitos de verdade (não variações da mesma foto), gancho forte nos primeiros segundos e conversa no WhatsApp como destino. Um hub de acompanhamento de mudanças da Meta (não confirmado pela Meta) cita um Creative Diversity Score no Ads Manager que trata 10 fotos parecidas como 1 criativo. Nos nichos em foco (estética/saúde e pet): em estética, vídeo da equipe real explicando o procedimento com clique para o WhatsApp, sem antes e depois; em pet, abrir com o sinal que o dono vê e mostrar o produto em uso na primeira cena.",
   "rules": [
     {
-      "title": "Suba vários conceitos de uma vez e deixe a Meta gerar os formatos",
-      "text": "Segundo a eMarketer (25/6/2026), o Ads Manager passou a aceitar até 10 imagens e vídeos em um único conjunto de anúncios; a IA da Meta combina os itens e gera variantes em formatos e proporções diferentes, e o anunciante ainda ajusta corte, texto, link de destino e posicionamento. A própria Meta diz que não é preciso criar anúncios separados para cada posicionamento. Use isso para testar conceitos realmente diferentes (pessoa, gancho, oferta), não 10 variações da mesma foto, porque a nota de diversidade criativa penaliza peças parecidas. Confira se o recurso já aparece na sua conta e olhe a prévia de cada corte antes de publicar, principalmente em saúde, estética e anúncio com preço.",
-      "source": 143
+      "title": "Suba conceitos realmente diferentes, não variações da mesma foto",
+      "text": "Segundo a eMarketer (25/6/2026), o Ads Manager aceita até 10 imagens e vídeos num conjunto e a IA da Meta gera variantes de formato e proporção. O hub de mudanças da Common Thread (atualizado até 22/12/2026, com algumas datas conflitantes e sem confirmação da Meta) cita, desde 26/8, um Creative Diversity Score por conjunto (baixo, médio, alto) e diz que 10 fotos de produto quase iguais contam como 1 criativo; recomenda pelo menos 3 formatos diferentes e 4 famílias criativas (por exemplo: dono falando, cliente, bastidor, oferta). Teste pessoa, gancho e oferta diferentes, confira a prévia de cada corte e renove quando o clique cair: a Benly (blog, sem fonte para os números) trata queda de 20% no CTR em duas semanas como sinal crítico de fadiga.",
+      "source": 167
     },
     {
       "title": "Anúncio que abre conversa no WhatsApp: responda em minutos",
-      "text": "A Meta Brasil (14/12/2026) coloca a conversa como parte da jornada: anúncios que levam ao WhatsApp, com atendimento rápido, e o Meta Business Agent, que responde dúvidas, recomenda produtos e qualifica contatos, com passagem para atendente humano. No caso que a Meta cita (Agro Amazônia com Zenvia), o tempo médio de resposta caiu de 15 a 45 minutos para 3 segundos e o volume semanal de conversas subiu 242% sem aumentar a equipe; é caso de uma empresa, não média do mercado. Para negócio local, o criativo deve prometer uma resposta simples (\"mande o modelo e o bairro e eu respondo hoje\") e a loja precisa ter horário e preço atualizados nas informações comerciais.",
+      "text": "A Meta Brasil (14/12/2026) coloca a conversa como parte da jornada: anúncios que levam ao WhatsApp, com atendimento rápido, e o Meta Business Agent, que responde dúvidas, recomenda produtos e qualifica contatos, com passagem para atendente humano. No caso que a Meta cita (Agro Amazônia com Zenvia), o tempo médio de resposta caiu de 15 a 45 minutos para 3 segundos e o volume semanal de conversas subiu 242% sem aumentar a equipe; é caso de uma empresa, não média do mercado. Para negócio local, o criativo deve prometer uma resposta simples (\"mande o modelo e o bairro e eu respondo hoje\") e a loja precisa ter horário e preço atualizados nas informações comerciais. Num case publicado pelo WhatsApp Business (Face Doctor, clínica de estética), Reels com clique para o WhatsApp, gravados pela própria equipe, substituíram cartões estáticos e carrosséis, e a conversão de contato em horário marcado foi de 35%-45% para 50% entre quem ainda não era cliente (case da própria plataforma, sem CPL verificável).",
       "source": 157
     },
     {
@@ -25,13 +25,13 @@
       "source": 128
     },
     {
-      "title": "Confira as promoções que a Meta põe sozinha no anúncio",
-      "text": "Desde novembro, anunciantes relatam que \"Ofertas detectadas\" vem marcado por padrão no Gerenciador de Comércio e que a seção \"Destaque suas promoções\", na criação do anúncio, já vem com promoções escolhidas pela Meta. A página de ajuda da Meta diz que não dá para desligar a promoção em um anúncio só: o controle fica no Gerenciador de Comércio. Para quem anuncia preço, parcela, procedimento ou financiamento, confira a prévia antes de publicar e desligue o que não for uma oferta que a empresa realmente dá. Uma promoção errada na peça vira problema com o cliente e, em saúde e crédito, com a política de anúncios.",
-      "source": 127
+      "title": "Teste 3 tipos de gancho e ligue o som",
+      "text": "A Meta, em dicas de dezembro de 2025 resumidas pelo Social Media Today, diz que bons Reels acertam o gancho nos primeiros segundos e sugere testar três tipos: promessa de valor, declaração de intenção e pergunta/convite. A mesma fonte traz a alegação da Meta de que música ou locução em Reels dão até 13% mais conversões incrementais. A Benly (blog, sem fontes) recomenda 6 a 15 s no feed e evitar abertura com logo animado ou \"Oi, eu sou...\". Grave o mesmo vídeo com 3 aberturas diferentes e legende todas as falas.",
+      "source": 176
     },
     {
       "title": "Saúde, estética e academia: fale do serviço, não de quem assiste",
-      "text": "A regra de atributos pessoais proíbe dizer ou insinuar a condição de quem vê. Até \"Tem medo de dentista?\" e \"Você perdeu dentes?\" podem ser reprovados; troque por \"Atendimento com calma para quem tem receio\" ou \"Implantes em [bairro], avaliação esta semana\". Evite promessa absoluta (\"implante sem dor\") e não mande dado de saúde do paciente para a Meta (pixel, lista de clientes, nome de evento com o tratamento). Em estética, a Linear dá o exemplo: em vez de \"Tem vergonha das suas cicatrizes de acne?\", escreva \"Uma avaliação ajuda a definir quais opções podem ser indicadas para cicatrizes de acne\". A Meta também exige público de 18 anos ou mais para procedimentos estéticos.",
+      "text": "A regra de atributos pessoais proíbe dizer ou insinuar a condição de quem vê. Até \"Tem medo de dentista?\" e \"Você perdeu dentes?\" podem ser reprovados; troque por \"Atendimento com calma para quem tem receio\" ou \"Implantes em [bairro], avaliação esta semana\". Evite promessa absoluta (\"implante sem dor\") e não mande dado de saúde do paciente para a Meta (pixel, lista de clientes, nome de evento com o tratamento). Em estética, a Linear dá o exemplo: em vez de \"Tem vergonha das suas cicatrizes de acne?\", escreva \"Uma avaliação ajuda a definir quais opções podem ser indicadas para cicatrizes de acne\". A Meta também exige público de 18 anos ou mais para procedimentos estéticos. Atenção: as fontes divergem sobre antes e depois em estética. A Trafius (26/4/2026) diz que é o motivo de reprovação mais comum; a Wati (18/12/2026) diz que a política atualizada em julho de 2026 permite em estética, só para 18+ e sem criticar a aparência. Não consegui abrir a política oficial da Meta, então siga sem antes e depois e confira no Gerenciador. Conselhos profissionais (CFM, CFO) continuam com regras próprias.",
       "source": 42
     }
   ],
@@ -44,12 +44,12 @@
     {
       "name": "UGC / cara de orgânico",
       "trend": "up",
-      "note": "Dono, professor, vendedor ou cliente falando para a câmera, gravado no celular. No levantamento da Winning Hunter, 64% dos anúncios que escalaram tinham cara de UGC; o melhor padrão foi o híbrido: abre como UGC, mostra o produto bem filmado e fecha de novo com a pessoa. Em academias, vídeo do professor no celular costuma render mais que comercial produzido. Em academias, a Web Tonic reúne dados de que UGC de alunos reais tem CPC 20% a 40% menor que peça de estúdio. Contraponto: no levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas, a peça bem produzida ficou com 63% da verba e a liderada por criador com 33%. Misture as duas no mesmo conjunto. Em pet, na amostra da inBeat (24 marcas, 893 anúncios da Meta em 16/11/2026), 82% dos vídeos pagos tinham visual de criador; mas na base da Benly (Q1 de 2026, 6.108 anúncios de pet) o UGC teve a menor vida mediana entre os tipos, 27 dias, contra 74 dias da foto limpa de produto: renove o UGC com frequência."
+      "note": "Dono, professor, vendedor ou cliente falando para a câmera, gravado no celular. No levantamento da Winning Hunter, 64% dos anúncios que escalaram tinham cara de UGC; o melhor padrão foi o híbrido: abre como UGC, mostra o produto bem filmado e fecha de novo com a pessoa. Em academias, vídeo do professor no celular costuma render mais que comercial produzido. Em academias, a Web Tonic reúne dados de que UGC de alunos reais tem CPC 20% a 40% menor que peça de estúdio. Contraponto: no levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas, a peça bem produzida ficou com 63% da verba e a liderada por criador com 33%. Misture as duas no mesmo conjunto. Em pet, na amostra da inBeat (24 marcas, 893 anúncios da Meta em 16/11/2026), 82% dos vídeos pagos tinham visual de criador; mas na base da Benly (Q1 de 2026, 6.108 anúncios de pet) o UGC teve a menor vida mediana entre os tipos, 27 dias, contra 74 dias da foto limpa de produto: renove o UGC com frequência. Em pet, a Top Growth Marketing (23 anúncios ativos na Biblioteca de Anúncios; ativo não é o mesmo que resultado) indica vídeo estilo UGC para consumíveis e o produto resolvendo o problema no primeiro quadro; a MHI avisa que reação de bicho encenada parece falsa."
     },
     {
       "name": "Vídeo com especialista, educativo ou de bastidor",
       "trend": "up",
-      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe. Em estética, segundo os dados reunidos pela Web Tonic, vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens estáticas. Para academia, a Stackmatix (agência) recomenda vídeo da comunidade de alunos e do professor, abaixo de 30 s no feed e abaixo de 15 s em Stories e Reels. Na indústria, a Web Tonic reúne dados de terceiros (não específicos de Meta) de que 71% dos compradores industriais assistem a vídeo antes de pedir orçamento e de que depoimento de cliente em vídeo aumenta a conversão em 31% sobre peça estática (tabela sem fonte própria no texto)."
+      "note": "Em saúde e estética é dos formatos com mais chance de aprovação: profissional explicando o procedimento na sala e vídeo de celular costumam render mais que peça muito produzida. Na indústria, o bastidor (máquina funcionando, controle de qualidade, expedição) é o equivalente. Em levantamento da Web Tonic, o CPM médio de indústria no Meta foi de US$ 2,40, bem abaixo da média geral. Em imóveis, o corretor narrando o próprio imóvel cumpre o mesmo papel. Em concessionária, o vendedor ou o responsável pelo financiamento explicando parcela, entrada e avaliação do usado cumpre o mesmo papel. Em odontologia, o tour da primeira consulta (recepção, conversa, exame explicado) é o jeito de mostrar o serviço sem preço e sem antes e depois, que o Código de Ética Odontológica restringe. Em estética, segundo os dados reunidos pela Web Tonic, vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens estáticas. Para academia, a Stackmatix (agência) recomenda vídeo da comunidade de alunos e do professor, abaixo de 30 s no feed e abaixo de 15 s em Stories e Reels. Na indústria, a Web Tonic reúne dados de terceiros (não específicos de Meta) de que 71% dos compradores industriais assistem a vídeo antes de pedir orçamento e de que depoimento de cliente em vídeo aumenta a conversão em 31% sobre peça estática (tabela sem fonte própria no texto). Em clínica de estética, o case da Face Doctor (WhatsApp Business) diz que a campanha de melhor desempenho explicava um procedimento caro e mostrava como ele é feito, em Reels gravados pela equipe. A Trafius lista cinco formatos de saúde que costumam passar: tour da clínica (30 a 60 s), pílulas com especialista, animação educativa, carrossel de benefícios e depoimento sobre a experiência."
     },
     {
       "name": "Imagem para vídeo e edição com IA da Meta",
@@ -69,7 +69,7 @@
     {
       "name": "Carrossel",
       "trend": "steady",
-      "note": "Forte no catálogo (no estudo da Confect com 2,6 bilhões de impressões da Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média) e bom para guia de presentes por faixa de preço, objeções e \"top 5 do cardápio\". Fora do catálogo, teste contra a imagem única: num levantamento da ShortsIntel com 546 anúncios dos EUA, só 18 eram carrossel, pouco para concluir que dura mais. Em estética, a Web Tonic reúne dados de que o carrossel teve custo por clique 20% a 30% menor que a imagem única: bom para mostrar passo a passo da avaliação ou opções de vale-presente. Para negócios locais com várias ofertas, a Verde Media aponta de 3 a 5 cards como número ideal (dado da própria agência); a Location3 cita o carrossel entre os formatos fortes de 2026 para quem tem várias ofertas, unidades ou provas. Novidade a confirmar: o AdMakeAI (7/12/2026) relata, com base em newsletter de agência e sem confirmação pública da Meta, que carrosséis de coleção podem passar a rodar também em Reels a partir de 11/12, salvo se o anunciante desmarcar em \"Formatos de exibição\"; confira a prévia."
+      "note": "Forte no catálogo (no estudo da Confect com 2,6 bilhões de impressões da Black Month de 2025, o catálogo em carrossel teve ROAS 8,8% acima da média) e bom para guia de presentes por faixa de preço, objeções e \"top 5 do cardápio\". Fora do catálogo, teste contra a imagem única: num levantamento da ShortsIntel com 546 anúncios dos EUA, só 18 eram carrossel, pouco para concluir que dura mais. Em estética, a Web Tonic reúne dados de que o carrossel teve custo por clique 20% a 30% menor que a imagem única: bom para mostrar passo a passo da avaliação ou opções de vale-presente. Para negócios locais com várias ofertas, a Verde Media aponta de 3 a 5 cards como número ideal (dado da própria agência); a Location3 cita o carrossel entre os formatos fortes de 2026 para quem tem várias ofertas, unidades ou provas. Novidade a confirmar: o AdMakeAI (7/12/2026) relata, com base em newsletter de agência e sem confirmação pública da Meta, que carrosséis de coleção podem passar a rodar também em Reels a partir de 11/12, salvo se o anunciante desmarcar em \"Formatos de exibição\"; confira a prévia. A Benly (blog) diz que a maioria das pessoas não passa do 3º card, então ponha o essencial nos dois primeiros."
     },
     {
       "name": "Imagem estática",
@@ -307,36 +307,6 @@
       ]
     },
     {
-      "id": "varejo-janeiro-carrossel-3-a-5-produtos",
-      "title": "Varejo: carrossel de 3 a 5 produtos com preço e prazo para a liquidação de janeiro",
-      "format": "carrossel",
-      "formatLabel": "Carrossel de produtos",
-      "duration": "—",
-      "ratio": "4:5 ou 1:1",
-      "status": "em-alta",
-      "niches": [
-        "Varejo e lojas",
-        "Pet"
-      ],
-      "why": "Depois do Natal, a loja tem vários produtos para girar e o carrossel mostra várias ofertas num anúncio só. A Verde Media, guia para pequenas empresas, aponta de 3 a 5 cards como número ideal (dado da própria agência) e diz que texto demais na imagem pesa contra o anúncio. A Location3 lista o carrossel entre os formatos de melhor desempenho em 2026 para quem tem várias ofertas, unidades ou provas. A Verde Media também alerta que desconto sem prazo ensina o cliente a esperar promoção.",
-      "how": [
-        "Card 1: o gancho com a faixa de preço (\"tudo até R$ 99\") e a data final da liquidação.",
-        "Cards 2 a 4: um produto por card, foto real da loja, preço e uma palavra de benefício.",
-        "Último card: endereço, horário e botão de WhatsApp.",
-        "Grave um vídeo vertical curto da vitrine para rodar no mesmo conjunto, com outra ideia, e troque os cards a cada 2 a 4 semanas."
-      ],
-      "hooks": [
-        "\"Liquidação de janeiro: 4 achados até R$ 99, só até domingo.\"",
-        "\"Sobrou do Natal e está com preço de estoque: passa na loja.\"",
-        "\"Se você ainda não trocou [produto], olha estes 4.\""
-      ],
-      "avoid": "Mais de 5 cards, foto de banco de imagem e muito texto sobre a foto. Desconto sem data final. Produto sem preço visível.",
-      "sources": [
-        149,
-        148
-      ]
-    },
-    {
       "id": "todos-parceria-criador-local",
       "title": "Todos: anúncio de parceria com um criador local ou cliente fiel",
       "format": "ugc",
@@ -399,73 +369,13 @@
       ]
     },
     {
-      "id": "todos-foto-vira-video-ia-com-rotulo",
-      "title": "Todos: transformar a melhor foto em vídeo curto com IA (Advantage+ hoje, Muse a caminho) e conferir a prévia",
-      "format": "video",
-      "formatLabel": "Vídeo gerado a partir de imagem",
-      "duration": "6 a 15 s",
-      "ratio": "9:16",
-      "status": "novo",
-      "niches": [
-        "Todos"
-      ],
-      "why": "Segundo a Mercado&Consumo (7/10/2026), a Meta liberou de forma ampla a geração de vídeo a partir de imagens no Conteúdo Advantage+, e o Ads Creative Studio, que está sendo liberado a mais anunciantes, permite editar gancho, áudio, duração, textos e cena final; a matéria cita, sem dizer a fonte, 5% mais conversões para quem segue as recomendações. É um atalho para negócio sem vídeo, mas vai como mais um conceito, não como único. Em 16/12 a Meta anunciou o Muse Video 2, de clipes de até 30 s com som, que deve chegar ao Ads Creative Studio sem data definida (PPC Land, 18/12/2026): vale deixar 3 fotos reais e um roteiro curto prontos para testar quando liberar.",
-      "how": [
-        "Escolha as 3 fotos reais mais fortes (produto, prato, fachada, equipe).",
-        "Gere o vídeo e confira a prévia de cada posicionamento, desligando retoque, fundo gerado e promoção que a loja não oferece.",
-        "Troque o gancho e o texto na tela para a pergunta que o cliente faz.",
-        "Rode ao lado de um vídeo gravado por uma pessoa e compare custo por contato em 7 dias."
-      ],
-      "hooks": [
-        "\"Hoje no cardápio: [prato].\"",
-        "\"Novidade na loja: [produto] em [cores].\"",
-        "\"Horário especial até [data].\""
-      ],
-      "avoid": "Pessoa ou ambiente gerado por IA sem rótulo (a Meta limita o alcance de conteúdo realista não rotulado). Em saúde e estética, não deixe a IA alterar corpo, rosto ou resultado. Texto com promessa que a empresa não cumpre.",
-      "sources": [
-        159,
-        120,
-        143,
-        163
-      ]
-    },
-    {
-      "id": "restaurante-oferta-fixa-dia-horario-raio",
-      "title": "Restaurante e delivery: oferta fixa por dia ou horário, escrita na imagem, só para o raio que você entrega",
-      "format": "imagem",
-      "formatLabel": "Imagem ou vídeo curto de oferta",
-      "duration": "—",
-      "ratio": "4:5 e 9:16",
-      "status": "novo",
-      "niches": [
-        "Restaurantes"
-      ],
-      "why": "A Trafius (blog de fornecedor de ferramenta, 27/4/2026) recomenda oferta com dia ou janela de horário (\"Terça do Hambúrguer\", combo só na quinta, cupom das 19h às 21h) visível no criativo e na primeira linha do texto, e raio de entrega um pouco menor que o real (ex.: 4 km para quem entrega até 5 km). Na amostra da Ryze AI (28 anúncios de redes e independentes dos EUA, 9/12/2026), 8 anúncios traziam oferta impressa e 15 usavam \"Order now\" como chamada; a fonte mede o que roda, não o que converte. Os benchmarks de custo da Trafius não têm fonte e foram deixados de fora.",
-      "how": [
-        "Escolha um prato por dia da semana e uma oferta simples (combo, frete grátis acima de um valor, cupom de horário).",
-        "Foto ou vídeo real do prato, com a oferta, o dia e o horário escritos na imagem.",
-        "Segmente pelo raio de entrega (ou lista de CEPs) e programe o anúncio para os horários de almoço e jantar.",
-        "Feche com \"Peça agora\" e o link do cardápio ou WhatsApp; no remarketing, cupom para quem viu o cardápio e não pediu."
-      ],
-      "hooks": [
-        "\"Terça é dia de [prato]: R$ [preço] só hoje.\"",
-        "\"Combo para dois por R$ [valor], só até as 22h.\"",
-        "\"Entregamos em [bairro]: peça agora e chega quente.\""
-      ],
-      "avoid": "Oferta sem data ou horário, frete ou taxa que muda depois do clique e prato que a cozinha não entrega no horário. Foto de banco de imagem.",
-      "sources": [
-        164,
-        165
-      ]
-    },
-    {
       "id": "industria-bastidor-fabrica-pedido-de-orcamento",
       "title": "Indústria e B2B: vídeo de bastidor da fábrica com a pergunta que o comprador faz antes do orçamento",
       "format": "video",
       "formatLabel": "Vídeo de bastidor (fábrica e produto)",
       "duration": "20 a 45 s",
       "ratio": "9:16 e 4:5",
-      "status": "novo",
+      "status": "consolidado",
       "niches": [
         "Indústria e B2B"
       ],
@@ -489,31 +399,129 @@
       ]
     },
     {
-      "id": "industria-prova-de-cliente-em-video",
-      "title": "Indústria e B2B: depoimento curto do cliente (gestor de compras) e caso antes de pedir orçamento",
+      "id": "estetica-reels-procedimento-clique-whatsapp",
+      "title": "Estética: Reels da equipe explicando um procedimento, com clique para o WhatsApp",
+      "format": "video",
+      "formatLabel": "Reels de especialista + WhatsApp",
+      "duration": "20 a 40 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Estética",
+        "Saúde e odontologia"
+      ],
+      "why": "No case da Face Doctor publicado pelo WhatsApp Business (clínica de estética, 3 unidades), Reels com clique para o WhatsApp, gravados pela própria equipe e com cara natural, substituíram cartões e carrosséis estáticos; a campanha de melhor desempenho explicava um procedimento caro e mostrava como é feito. O case cita quase 1.200 conversas por mês e conversão de contato em horário marcado de 35%-45% para 50% entre quem ainda não era cliente, com atendimento mais organizado (é case da plataforma, sem CPL verificável). A ValorFinal sugere anunciar a avaliação na cidade da clínica e mostrar estrutura e equipe em vez de resultado.",
+      "how": [
+        "Escolha o procedimento que mais gera dúvida ou tem ticket mais alto e grave a profissional explicando em linguagem simples o que é, como é feito e quanto tempo leva.",
+        "Abra com texto na tela no primeiro segundo: nome do serviço e \"avaliação em [bairro]\".",
+        "Mostre a sala, o equipamento e a equipe reais; nada de ator ou banco de imagem.",
+        "Feche com convite para agendar a avaliação pelo WhatsApp e deixe respostas rápidas com horários.",
+        "Responda em minutos e acompanhe quantos contatos viram horário marcado."
+      ],
+      "hooks": [
+        "\"Vou te mostrar como é feito [procedimento], passo a passo, aqui na [clínica].\"",
+        "\"Quanto tempo leva e como é a recuperação: eu explico em 30 segundos.\"",
+        "\"Avaliação em [bairro]: venha conhecer a sala e conversar comigo antes de decidir.\""
+      ],
+      "avoid": "Antes e depois, promessa de resultado e frases sobre a aparência de quem assiste (\"cansada dessas manchas?\"). Preço e desconto onde o conselho profissional proíbe. Público abaixo de 18 anos. Pedir dado de saúde no WhatsApp.",
+      "sources": [
+        172,
+        175,
+        171,
+        170
+      ]
+    },
+    {
+      "id": "saude-educativo-animacao-ou-carrossel",
+      "title": "Saúde e estética: carrossel ou animação \"o que perguntar antes de marcar\"",
+      "format": "carrossel",
+      "formatLabel": "Carrossel educativo",
+      "duration": "—",
+      "ratio": "4:5",
+      "status": "novo",
+      "niches": [
+        "Saúde e odontologia",
+        "Estética"
+      ],
+      "why": "A Trafius (26/4/2026) lista carrossel de benefícios e animação educativa entre os formatos de saúde que costumam passar na revisão, ao lado de tour da clínica e depoimento sobre a experiência. A Benly (blog) diz que a maioria das pessoas não passa do 3º card, então o essencial vai nos dois primeiros. É conteúdo útil que não fala da condição de quem vê, o que reduz o risco com a política de atributos pessoais.",
+      "how": [
+        "Card 1: pergunta sobre o serviço, não sobre a pessoa (\"3 perguntas para fazer antes de marcar uma avaliação\").",
+        "Cards 2 e 3: as respostas curtas, escritas pela profissional.",
+        "Card 4 ou 5: como funciona a avaliação aqui, horários e bairro.",
+        "Último card: botão de WhatsApp para marcar.",
+        "Rode ao lado do Reels da equipe como conceito diferente."
+      ],
+      "hooks": [
+        "\"3 perguntas para fazer antes de fechar qualquer procedimento.\"",
+        "\"O que acontece na avaliação, em 4 passos.\"",
+        "\"Mitos e verdades sobre [procedimento], explicados pela [nome].\""
+      ],
+      "avoid": "Título com \"você\" + condição (\"você tem [problema]?\"), zoom em partes do corpo, promessa de prazo ou de cura e imagem chocante (agulha, sangue).",
+      "sources": [
+        171,
+        169,
+        170
+      ]
+    },
+    {
+      "id": "pet-sinal-do-dono-e-reacao-natural",
+      "title": "Pet: abrir com o sinal que o dono já vê e mostrar o bicho reagindo de verdade",
       "format": "ugc",
-      "formatLabel": "Vídeo de depoimento de cliente",
+      "formatLabel": "Vídeo UGC (consumíveis e serviço)",
       "duration": "15 a 30 s",
       "ratio": "9:16",
       "status": "novo",
       "niches": [
-        "Indústria e B2B"
+        "Pet"
       ],
-      "why": "A tabela da Web Tonic cita, de fonte de terceiros e sem canal definido, que depoimento em vídeo eleva a conversão em 31% sobre peça estática, e que 71% dos compradores industriais assistem a vídeo antes de pedir orçamento. São dados genéricos de B2B, não resultado de Meta. A lógica é prática: quem compra peça ou serviço industrial quer ouvir outro comprador falar de prazo e qualidade.",
+      "why": "Num levantamento da Top Growth Marketing com 23 anúncios pet ativos na Biblioteca de Anúncios (atualizado em 14/11/2026), os títulos mais comuns afirmavam um benefício (8 de 23) ou posicionavam a marca (6); um exemplo abre com sinais que o dono observa (lamber as patas, coçar). A página recomenda mostrar o produto resolvendo o problema no primeiro quadro e UGC para consumíveis; \"ativo\" não prova resultado. A MHI (agência) avisa que reação encenada do bicho parece falsa e sugere ganchos como \"o veterinário percebeu\" e \"[N] meses com [produto]: o que mudou\".",
       "how": [
-        "Peça a 2 ou 3 clientes recorrentes que gravem 20 s no celular dizendo o que a empresa resolveu (prazo, qualidade, atendimento), com autorização por escrito.",
-        "Legende em toda fala e escreva o nome da empresa (com permissão) e o setor.",
-        "Rode o depoimento para quem já visitou o site ou viu o vídeo de bastidor.",
-        "Leve para o formulário de orçamento ou WhatsApp comercial."
+        "Escolha o sinal que o dono reconhece (coçar, enjoar da ração, pelo embaraçado) e filme o bicho de verdade, sem forçar.",
+        "Escreva o problema na tela no primeiro segundo e mostre o produto ou o banho e tosa em uso na primeira cena.",
+        "Feche com prova simples (garantia de troca, avaliação de cliente) e o WhatsApp ou endereço.",
+        "Suba 3 sinais diferentes como conceitos separados e renove quando o clique cair."
       ],
       "hooks": [
-        "\"Compramos da [empresa] há 3 anos e nunca atrasou um pedido.\"",
-        "\"O que mudou na nossa produção depois que trocamos de fornecedor.\"",
-        "\"Pedimos [peça] com urgência e chegou no prazo combinado.\""
+        "\"Seu cachorro vive lambendo a pata? Olha o que eu fiz aqui em casa.\"",
+        "\"[N] meses com essa ração: o que mudou no [nome do bicho].\"",
+        "\"Se não gostar, a gente troca: veja como funciona.\""
       ],
-      "avoid": "Depoimento inventado ou lido com texto decorado. Usar nome de cliente sem autorização. Número de resultado do cliente que a empresa não possa comprovar.",
+      "avoid": "Prometer cura ou efeito de saúde do animal sem comprovação veterinária, \"recomendado por veterinário\" sem prova, encenar reação do bicho e usar vídeo de cliente sem autorização por escrito.",
       "sources": [
-        166
+        173,
+        174
+      ]
+    },
+    {
+      "id": "todos-quatro-familias-criativas",
+      "title": "Todos: montar o conjunto com 4 famílias criativas (dono, cliente, bastidor, oferta)",
+      "format": "video",
+      "formatLabel": "Conjunto de conceitos diferentes",
+      "duration": "15 a 30 s",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Todos"
+      ],
+      "why": "O hub da Common Thread (não confirmado pela Meta; atualizado até 22/12/2026) cita um Creative Diversity Score por conjunto e diz que 10 fotos de produto quase iguais contam como 1 criativo, com recomendação de 4 famílias distintas. A Meta, em outubro, apresentou o Ads Creative Studio com dados de desempenho por peça e edição de gancho, áudio e duração; segundo a Meta, quem segue as recomendações do assistente registra 5% mais conversões no mesmo custo. Para negócio local, isso vira um roteiro simples de produção da semana.",
+      "how": [
+        "Família 1: dono ou profissional falando para a câmera.",
+        "Família 2: cliente real (com autorização) contando a experiência.",
+        "Família 3: bastidor ou o serviço sendo feito.",
+        "Família 4: oferta com data, preço legível e chamada para WhatsApp.",
+        "Veja o desempenho de cada peça no relatório por criativo e troque a que cair primeiro."
+      ],
+      "hooks": [
+        "\"Eu sou [nome] e vou te explicar em 20 segundos como funciona.\"",
+        "\"Perguntei para uma cliente o que ela achou. Olha a resposta.\"",
+        "\"Hoje vale até as [hora]: [oferta].\""
+      ],
+      "avoid": "Dez variações da mesma foto com cor ou texto diferente. Oferta sem data. Em saúde e estética, depoimento que fale de resultado ou da condição de quem assiste.",
+      "sources": [
+        167,
+        168,
+        143,
+        93
       ]
     }
   ],
@@ -792,6 +800,56 @@
       "id": 166,
       "title": "The State of Video Marketing in Manufacturing: 2026 Stats & Trends (Web Tonic, atualizado 9/10/2026)",
       "url": "https://www.webtonic.io/blog/manufacturing-video-marketing-statistics"
+    },
+    {
+      "id": 167,
+      "title": "Every Meta Ads Change in 2026 (Common Thread Collective, hub atualizado até 22/12/2026)",
+      "url": "https://commonthreadco.com/blogs/coachs-corner/meta-ads-changes-2026"
+    },
+    {
+      "id": 168,
+      "title": "Advertising Week New York 2026: novas capacidades de IA (Meta Brasil, 6/10/2026)",
+      "url": "https://about.fb.com/br/news/2026/10/advertising-week-new-york-2026-novas-capacidades-de-ia-para-guiar-campanhas-e-alcancar-clientes/amp/"
+    },
+    {
+      "id": 169,
+      "title": "Meta Ads Creative Best Practices (Benly, atualizado 24/3/2026)",
+      "url": "https://benly.ai/learn/meta-ads/creative-best-practices"
+    },
+    {
+      "id": 170,
+      "title": "Facebook Ads para Saúde: Divulgue Tratamentos Sem Violar as Regras da Meta (Wati, atualizado 18/12/2026)",
+      "url": "https://www.wati.io/pt-br/blog/facebook-ads-for-healthcare-clinics/"
+    },
+    {
+      "id": 171,
+      "title": "Meta Ads para Clínica de Saúde: Regras, Criativos e Métricas (Trafius, 26/4/2026)",
+      "url": "https://trafius.com.br/blog/meta-ads-pra-clinica-de-saude-regras-e-criativos"
+    },
+    {
+      "id": 172,
+      "title": "Face Doctor Piedade: crescimento com WhatsApp Business (WhatsApp Business, 27/10/2025)",
+      "url": "https://whatsappbusiness.com/pt-br/blog/face-doctor-piedade-business-growth-whatsapp/"
+    },
+    {
+      "id": 173,
+      "title": "Pet Ads That Are Actually Working Right Now (Top Growth Marketing, atualizado 14/11/2026)",
+      "url": "https://topgrowthmarketing.com/paid-ads-library/pet-ads-that-are-actually-working-right-now/"
+    },
+    {
+      "id": 174,
+      "title": "Meta Ads for Pet Product Brands (MHI Growth Engine, 1/11/2026)",
+      "url": "https://mhigrowthengine.com/blog/meta-ads-for-pet-product-brands/"
+    },
+    {
+      "id": 175,
+      "title": "Tráfego pago para clínica, estética e saúde (ValorFinal, atualizado 6/11/2026)",
+      "url": "https://valorfinal.com.br/cursos/trafego-pago/estrategia-por-tipo-de-negocio/clinica-estetica-saude"
+    },
+    {
+      "id": 176,
+      "title": "Meta Shares Tips on Reels Hooks, Creative Diversification in Ads (Social Media Today, 17/12/2025)",
+      "url": "https://www.socialmediatoday.com/news/meta-shares-tips-on-reels-hooks-creative-diversification-in-ads-and-threa/808182"
     }
   ]
 }
