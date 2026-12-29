@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-28T07:00:00-03:00",
-  "edition": "28 de dezembro de 2026",
-  "summary": "Semana de recesso e poucas novidades: nenhuma mudança de impacto alto desde a edição de 26/12. Entra só um teste relatado por agência: um ajuste de qualidade de leads nos formulários instantâneos (\"mais leads\" x \"melhores leads\"), ainda sem confirmação da Meta. Seguem os prazos: migrar a integração do WhatsApp até 31/12, checar chamadas à Graph API v21.0 (sai em 21/01/2027) e testar, com data anotada, o \"Match More Events\" nas contas com Purchase confiável. Os changelogs oficiais que abriram estavam desatualizados, então entradas novas de dezembro podem não aparecer aqui.",
+  "updatedAt": "2026-12-29T07:00:00-03:00",
+  "edition": "29 de dezembro de 2026",
+  "summary": "Dia de recesso e sem mudança de impacto alto desde a edição de 28/12. Entra só um item baixo: relato de parceiro sobre novos valores do WhatsApp Business em 1/1/2027, sem mudança listada para o Brasil. Seguem os prazos: migrar a integração do WhatsApp até 31/12, checar chamadas à Graph API v21.0 (sai em 21/01/2027) e, para quem usa WhatsApp em reais, a migração para contas BRL até 30/06/2027 (confirmada na página oficial da Meta). Não achei anúncio oficial novo de anúncios nos últimos dias.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -66,10 +66,10 @@
     },
     {
       "date": "2027-06-30",
-      "title": "Relato: WhatsApp passa a cobrar em reais no Brasil",
-      "text": "Segundo cronologia do AdMakeAI, sem link oficial da Meta, a cobrança do WhatsApp Business no Brasil passa a ser em BRL em 30/06/2027. Confirme no gerenciador da WhatsApp quando a Meta divulgar.",
+      "title": "WhatsApp: contas em reais (BRL) obrigatórias no Brasil até 30/06/2027",
+      "text": "A página oficial de preços da Meta diz que clientes elegíveis com país de faturamento Brasil devem migrar todas as contas de mensagens para BRL até 30/06/2027; a partir de 01/07/2027 a Meta deixa de entregar mensagens de contas que não sejam em BRL. As cobranças em BRL vêm da Facebook Brasil. Confira no gerenciador do WhatsApp se a conta já está elegível.",
       "sources": [
-        83
+        102
       ]
     }
   ],
@@ -995,24 +995,6 @@
       ]
     },
     {
-      "id": "2026-10-21-whatsapp-mensagens-marketing-api",
-      "date": "2026-10-21",
-      "firstSeen": "2026-11-02",
-      "title": "Mensagens de marketing do WhatsApp vão sair da Cloud API em 13/10/2027",
-      "category": "api",
-      "impact": "baixo",
-      "status": "anunciado",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Disparos de marketing pelo WhatsApp terão de passar pela Marketing Messages API, não mais pela Cloud API.",
-      "what": "A Meta anunciou no blog de desenvolvedores, em 21/10, que as mensagens de marketing deixam de ser enviadas pela Cloud API e passam para a Marketing Messages API, com desligamento em 13/10/2027.",
-      "effect": "Não muda nada agora. Clientes que fazem disparos de ofertas pelo WhatsApp por plataforma de atendimento vão depender da migração do fornecedor.",
-      "action": "Pergunte à plataforma de WhatsApp dos clientes se ela já usa a Marketing Messages API. Há prazo até outubro de 2027.",
-      "sources": [
-        27
-      ]
-    },
-    {
       "id": "2026-10-21-creator-marketing-hub",
       "date": "2026-10-21",
       "firstSeen": "2026-11-02",
@@ -1182,6 +1164,25 @@
       "sources": [
         4,
         5
+      ]
+    },
+    {
+      "id": "2026-12-29-whatsapp-precos-2027",
+      "date": "2027-01-01",
+      "firstSeen": "2026-12-29",
+      "title": "WhatsApp Business: novos valores por país em 1/1/2027 (sem mudança listada para o Brasil)",
+      "category": "cobranca",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Parceiro da Meta relata ajuste nas tabelas de preço em USD, INR e IDR a partir de 1/1/2027; o material lido não lista mudança para o Brasil em USD.",
+      "what": "Segundo a YCloud (parceiro da Meta), em 1/1/2027 a Meta atualiza as tabelas em USD, INR e IDR por variação cambial, com mudanças citadas só para Índia, Indonésia e Colômbia em USD. A página oficial da Meta que abri não lista esses valores; ela confirma que a migração para contas em BRL tem prazo em 30/06/2027.",
+      "effect": "Para contas brasileiras cobradas em reais ou em USD sem mudança listada, o impacto direto é nulo ou pequeno. Quem usa conta em INR ou IDR por meio de fornecedor pode ver reajuste.",
+      "action": "Se a agência paga mensagens de WhatsApp em USD, confira a tabela de preços atual no gerenciador antes de 01/01 e avise o cliente só se a fatura mudar. Sem confirmação oficial, não altere orçamentos.",
+      "sources": [
+        103,
+        102
       ]
     }
   ],
@@ -1682,6 +1683,16 @@
       "id": 101,
       "title": "PowerAds: resumo de mudanças da Meta em dezembro de 2026 (relato de 26/12)",
       "url": "https://powerads.group/news/2026-12/"
+    },
+    {
+      "id": 102,
+      "title": "Meta for Developers: preços da WhatsApp Business Platform (página oficial, atualizada em 30/09/2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "id": 103,
+      "title": "YCloud: atualização de preços da API do WhatsApp a partir de 1/1/2027",
+      "url": "https://www.ycloud.com/blog/whatsapp-api-message-pricing-update-effective-january-1-2027"
     }
   ]
 }
