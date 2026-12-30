@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:00:00-03:00",
-  "edition": "28 de dezembro de 2026",
-  "summary": "O recado desta edição: diversidade de conceitos de verdade (não variações da mesma foto), gancho forte nos primeiros segundos e conversa no WhatsApp como destino. Um hub de acompanhamento de mudanças da Meta (não confirmado pela Meta) cita um Creative Diversity Score no Ads Manager que trata 10 fotos parecidas como 1 criativo. Nos nichos em foco (estética/saúde e pet): em estética, vídeo da equipe real explicando o procedimento com clique para o WhatsApp, sem antes e depois; em pet, abrir com o sinal que o dono vê e mostrar o produto em uso na primeira cena.",
+  "updatedAt": "2026-12-30T06:00:00-03:00",
+  "edition": "30 de dezembro de 2026",
+  "summary": "O que está funcionando agora: vídeo vertical curto, gravado no celular, com a oferta ou o problema escrito na tela no primeiro segundo, e conceitos realmente diferentes no mesmo conjunto. Nesta edição, o foco foi academias (pico de procura em janeiro, abrindo com promessa clara e prova social, sem antes e depois) e varejo/lojas (demonstração curta do produto e imagem estática com conceito forte). Do lado da Meta, fontes de terceiros reportam rótulo de IA em anúncios e a exigência de usar Partnership Ads com criadores; confira no Gerenciador antes de rodar.",
   "rules": [
     {
       "title": "Suba conceitos realmente diferentes, não variações da mesma foto",
@@ -16,12 +16,12 @@
     },
     {
       "title": "Vídeo e imagem gerados pela Meta estão chegando aos anúncios: prepare os conceitos reais e rotule o que for IA",
-      "text": "Em 16/12 a Meta lançou o Muse Video 2 (clipes de até 30 s com som sincronizado) e o Muse Image 2. Segundo o PPC Land (18/12), os modelos vão alimentar o Advantage+ criativo (imagem) e o Ads Creative Studio (vídeo), mas a Meta não deu data, lista de países nem preço nas ferramentas de anúncio. A marca d'água Content Seal vale para o que é feito no Muse ou no Meta AI; o artigo não diz se vale para o Ads Creative Studio. Desde 2/12, post orgânico realista feito com IA e sem rótulo perde recomendação no Facebook e Instagram (Relevant Audience), então marque como IA pessoa, ambiente ou produto gerado antes de impulsionar. Use a IA como mais um conceito, nunca como único, e confira a prévia em saúde, estética e anúncio com preço.",
+      "text": "Em 16/12 a Meta lançou o Muse Video 2 (clipes de até 30 s com som sincronizado) e o Muse Image 2. Segundo o PPC Land (18/12), os modelos vão alimentar o Advantage+ criativo (imagem) e o Ads Creative Studio (vídeo), mas a Meta não deu data, lista de países nem preço nas ferramentas de anúncio. A marca d'água Content Seal vale para o que é feito no Muse ou no Meta AI; o artigo não diz se vale para o Ads Creative Studio. Desde 2/12, post orgânico realista feito com IA e sem rótulo perde recomendação no Facebook e Instagram (Relevant Audience), então marque como IA pessoa, ambiente ou produto gerado antes de impulsionar. Use a IA como mais um conceito, nunca como único, e confira a prévia em saúde, estética e anúncio com preço. A ContentGrip (10/7/2026, conteúdo de parceiro, sem data exata de vigência) diz que a Meta passou a mostrar um rótulo de IA no menu de informações do anúncio, também para ferramentas de terceiros quando há metadados detectáveis (como C2PA).",
       "source": 163
     },
     {
       "title": "Problema e solução, com texto na tela no primeiro segundo",
-      "text": "Num levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas dos EUA (agosto e setembro de 2026), o tema \"problema e solução\" estava em todas as 17 contas, com mediana de 31% da verba dos melhores anúncios; depoimento ficou com 17% e benefícios com 15%. O gancho com texto na tela apareceu em 16 das 17 contas (25% da verba), e o \"como funciona\" teve custo por resultado 18% menor que a média da conta. Em saúde e estética, o \"problema\" é do serviço (\"marcar avaliação é demorado\"), nunca da pessoa que assiste. Em pet o padrão é parecido: num estudo da inBeat com 893 anúncios da Meta (16/11/2026), 74% dos vídeos pagos nomeavam um problema concreto do dono, contra 26% a 29% dos posts orgânicos.",
+      "text": "Num levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas dos EUA (agosto e setembro de 2026), o tema \"problema e solução\" estava em todas as 17 contas, com mediana de 31% da verba dos melhores anúncios; depoimento ficou com 17% e benefícios com 15%. O gancho com texto na tela apareceu em 16 das 17 contas (25% da verba), e o \"como funciona\" teve custo por resultado 18% menor que a média da conta. Em saúde e estética, o \"problema\" é do serviço (\"marcar avaliação é demorado\"), nunca da pessoa que assiste. Em pet o padrão é parecido: num estudo da inBeat com 893 anúncios da Meta (16/11/2026), 74% dos vídeos pagos nomeavam um problema concreto do dono, contra 26% a 29% dos posts orgânicos. Para varejo, a Segwise cita como referência (de terceiros, não verificada) hook rate de 25% como mínimo, 30% como bom e 40% ou mais como excelente (visualizações de 3 s dividido por impressões).",
       "source": 128
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "UGC / cara de orgânico",
       "trend": "up",
-      "note": "Dono, professor, vendedor ou cliente falando para a câmera, gravado no celular. No levantamento da Winning Hunter, 64% dos anúncios que escalaram tinham cara de UGC; o melhor padrão foi o híbrido: abre como UGC, mostra o produto bem filmado e fecha de novo com a pessoa. Em academias, vídeo do professor no celular costuma render mais que comercial produzido. Em academias, a Web Tonic reúne dados de que UGC de alunos reais tem CPC 20% a 40% menor que peça de estúdio. Contraponto: no levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas, a peça bem produzida ficou com 63% da verba e a liderada por criador com 33%. Misture as duas no mesmo conjunto. Em pet, na amostra da inBeat (24 marcas, 893 anúncios da Meta em 16/11/2026), 82% dos vídeos pagos tinham visual de criador; mas na base da Benly (Q1 de 2026, 6.108 anúncios de pet) o UGC teve a menor vida mediana entre os tipos, 27 dias, contra 74 dias da foto limpa de produto: renove o UGC com frequência. Em pet, a Top Growth Marketing (23 anúncios ativos na Biblioteca de Anúncios; ativo não é o mesmo que resultado) indica vídeo estilo UGC para consumíveis e o produto resolvendo o problema no primeiro quadro; a MHI avisa que reação de bicho encenada parece falsa."
+      "note": "Dono, professor, vendedor ou cliente falando para a câmera, gravado no celular. No levantamento da Winning Hunter, 64% dos anúncios que escalaram tinham cara de UGC; o melhor padrão foi o híbrido: abre como UGC, mostra o produto bem filmado e fecha de novo com a pessoa. Em academias, vídeo do professor no celular costuma render mais que comercial produzido. Em academias, a Web Tonic reúne dados de que UGC de alunos reais tem CPC 20% a 40% menor que peça de estúdio. Contraponto: no levantamento da Biddyco com 483 anúncios que mais receberam verba em 17 contas, a peça bem produzida ficou com 63% da verba e a liderada por criador com 33%. Misture as duas no mesmo conjunto. Em pet, na amostra da inBeat (24 marcas, 893 anúncios da Meta em 16/11/2026), 82% dos vídeos pagos tinham visual de criador; mas na base da Benly (Q1 de 2026, 6.108 anúncios de pet) o UGC teve a menor vida mediana entre os tipos, 27 dias, contra 74 dias da foto limpa de produto: renove o UGC com frequência. Em pet, a Top Growth Marketing (23 anúncios ativos na Biblioteca de Anúncios; ativo não é o mesmo que resultado) indica vídeo estilo UGC para consumíveis e o produto resolvendo o problema no primeiro quadro; a MHI avisa que reação de bicho encenada parece falsa. Para varejo, a Segwise (15/12/2026), citando fontes de terceiros que não verifiquei, diz que UGC reduz o CPA em cerca de 23% em média e funciona melhor em prospecção fria e produtos baratos (abaixo de US$ 100); produto caro e lançamento pedem produção mais cuidada."
     },
     {
       "name": "Vídeo com especialista, educativo ou de bastidor",
@@ -59,7 +59,7 @@
     {
       "name": "Anúncio com criador ou com posts do próprio perfil",
       "trend": "up",
-      "note": "Os anúncios em parceria já somam receita anualizada de 15 bilhões de dólares para a Meta, e desde 5/11 dá para ver o resultado por criador no relatório. Novidade de novembro: um mesmo anúncio aceita até cinco posts orgânicos do perfil, o que facilita anunciar o que já foi bem no Instagram. Para negócio local, prefira microcriador da cidade e os posts com mais comentários, como mais um conceito no conjunto. Caso publicado pela Meta em 9/4/2026 (resultado informado pela Meta e pelos parceiros): a Steve Madden combinou anúncio de parceria com catálogo Advantage+ e, contra catálogo sozinho, teve custo por ação 76,8% menor e 4,3 vezes mais compras. Em experimento da Meta com cerca de 2.400 anunciantes (citado pela New Engen), somar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e elevou o clique em 13%; o desempenho não é garantido. Meta Brasil (9/4/2026): no Sam's Club Brasil, vídeos feitos por criadores na Black Friday geraram 46% das assinaturas da campanha; na Steve Madden, parceria somada ao catálogo teve custo por ação 76,8% menor que catálogo isolado. Meta Brasil (14/12/2026): os Partnership Ads cresceram mais de 97% no 3º trimestre de 2026 contra o ano anterior (dado global) e, entre profissionais brasileiros ouvidos em pesquisa da EMARKETER, 44,1% planejam aumentar de forma significativa o investimento em criadores nos próximos 12 meses."
+      "note": "Os anúncios em parceria já somam receita anualizada de 15 bilhões de dólares para a Meta, e desde 5/11 dá para ver o resultado por criador no relatório. Novidade de novembro: um mesmo anúncio aceita até cinco posts orgânicos do perfil, o que facilita anunciar o que já foi bem no Instagram. Para negócio local, prefira microcriador da cidade e os posts com mais comentários, como mais um conceito no conjunto. Caso publicado pela Meta em 9/4/2026 (resultado informado pela Meta e pelos parceiros): a Steve Madden combinou anúncio de parceria com catálogo Advantage+ e, contra catálogo sozinho, teve custo por ação 76,8% menor e 4,3 vezes mais compras. Em experimento da Meta com cerca de 2.400 anunciantes (citado pela New Engen), somar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e elevou o clique em 13%; o desempenho não é garantido. Meta Brasil (9/4/2026): no Sam's Club Brasil, vídeos feitos por criadores na Black Friday geraram 46% das assinaturas da campanha; na Steve Madden, parceria somada ao catálogo teve custo por ação 76,8% menor que catálogo isolado. Meta Brasil (14/12/2026): os Partnership Ads cresceram mais de 97% no 3º trimestre de 2026 contra o ano anterior (dado global) e, entre profissionais brasileiros ouvidos em pesquisa da EMARKETER, 44,1% planejam aumentar de forma significativa o investimento em criadores nos próximos 12 meses. A ContentGrip (26/6/2026), citando uma análise de maio de 2026, diz que a Meta passou a exigir o formato Partnership Ads para conteúdo de criador em campanha paga, sem data exata de vigência; confira no Gerenciador."
     },
     {
       "name": "Anúncio de catálogo (estoque de lojas, carros e imóveis)",
@@ -74,7 +74,7 @@
     {
       "name": "Imagem estática",
       "trend": "steady",
-      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas. Em pet, na base da Benly (Q1 de 2026), a foto limpa de produto foi o tipo com maior vida mediana, 74 dias, e 78% passavam de 30 dias no ar. Em imóveis, na amostra da Ryze AI (28 anúncios, 9/12/2026), a imagem com preço ou condição escrita e convite para visita aparece ao lado de carrossel e vídeo; a própria fonte avisa que tempo no ar não é resultado medido. Em restaurantes, na amostra da Ryze AI (28 anúncios de 19 anunciantes dos EUA na Biblioteca de Anúncios, coletados em 9/12/2026), restaurantes independentes rodavam foto simples do prato com horário e endereço na legenda há muito tempo (um deles há 708 dias e outro há 1.325), enquanto campanhas de redes ficavam, em geral, abaixo de 4 meses; a fonte mede tempo no ar, não resultado."
+      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas. Em pet, na base da Benly (Q1 de 2026), a foto limpa de produto foi o tipo com maior vida mediana, 74 dias, e 78% passavam de 30 dias no ar. Em imóveis, na amostra da Ryze AI (28 anúncios, 9/12/2026), a imagem com preço ou condição escrita e convite para visita aparece ao lado de carrossel e vídeo; a própria fonte avisa que tempo no ar não é resultado medido. Em restaurantes, na amostra da Ryze AI (28 anúncios de 19 anunciantes dos EUA na Biblioteca de Anúncios, coletados em 9/12/2026), restaurantes independentes rodavam foto simples do prato com horário e endereço na legenda há muito tempo (um deles há 708 dias e outro há 1.325), enquanto campanhas de redes ficavam, em geral, abaixo de 4 meses; a fonte mede tempo no ar, não resultado. A Segwise afirma que a imagem estática segue como formato de maior ROAS em resposta direta de e-commerce quando o conceito é forte; a Dropified cita o comparativo \"nós contra eles\" como bom formato estático, sem dados."
     }
   ],
   "niches": [
@@ -194,9 +194,9 @@
       ],
       "why": "Janeiro é a janela mais forte do ano para academia: a Stackmatix aponta o pico de procura entre 1 e 7/1 e recomenda subir a campanha entre 26 e 28/12, com verba de 2 a 3 vezes a de um mês normal, concentrada até dia 14. As ofertas que mais convertem nessa época são de entrada fácil (semana grátis, primeiro mês com desconto sem fidelidade, aula com o professor, traga um amigo); plano anual à vista é citado como o que não funciona. Em dezembro, o vale-presente de academia vende como presente de Natal e traz aluno novo (segundo a Zenoti, 25% de quem usa vale-presente é novo na academia; dado da própria fornecedora). Segundo a Web Tonic, em janeiro o CPC de academia sobe de 15% a 30%, mas é também o mês com a maior taxa de conversão do ano; e pedir cartão de crédito logo na oferta de teste derruba a conversão em 40% a 60%.",
       "how": [
-        "Esta semana: grave 2 ou 3 vídeos curtos com professores mostrando o ambiente real, a turma e o primeiro treino de quem está começando.",
+        "Hoje e amanhã: grave 2 ou 3 vídeos curtos com professores mostrando o ambiente real, a turma e o primeiro treino de quem está começando.",
         "Na tela, no primeiro segundo, a oferta e a data: \"Semana grátis a partir de 2/1\" ou \"Primeiro mês sem fidelidade\".",
-        "Em dezembro, rode um conjunto de vale-presente (\"dê um mês de academia de presente\") e deixe aprovado o conjunto de janeiro para entrar no ar entre 26 e 28/12.",
+        "Se o conjunto de janeiro ainda não está no ar, suba hoje: o pico de procura vai de 1 a 7/1. Mantenha o vale-presente só se ainda houver tempo de uso.",
         "Leve para formulário instantâneo com \"Quando você quer começar?\" e responda em minutos sugerindo dia e horário.",
         "Para quem se matriculou em janeiro e não apareceu em 7 dias, rode um lembrete simples com a agenda de aulas da semana."
       ],
@@ -317,7 +317,7 @@
       "niches": [
         "Todos"
       ],
-      "why": "Em experimento da Meta com cerca de 2.400 anunciantes, citado pela New Engen, acrescentar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e aumentou o clique em 13%, sem garantia de que se repita. A Location3 destaca que o anúncio roda pelo perfil do criador e traz mais prova social. A Stackmatix registra que a Meta ampliou os Partnership Ads em dezembro de 2025, com central de conteúdo de criadores. A Verde Media cita de US$ 100 a US$ 300 por vídeo de criador freelancer, valor de referência dos EUA. A Meta Brasil mostrou dois casos de varejo (9/4/2026): no Sam's Club Brasil, com vídeos produzidos por criadores na Black Friday, 46% das assinaturas da campanha vieram de anúncios na Meta; na Steve Madden, parceria com criador somada a anúncios de catálogo teve custo por ação 76,8% menor que o catálogo isolado. A Meta Brasil (14/12/2026) informa que, entre brasileiros que compraram na loja física após ver um produto nas redes, 47% apontaram fotos ou vídeos de alta qualidade como influência para a visita e cerca de 30% citaram conteúdo de usuários, como avaliações.",
+      "why": "Em experimento da Meta com cerca de 2.400 anunciantes, citado pela New Engen, acrescentar anúncios de parceria às campanhas habituais reduziu o CPA em 19% e aumentou o clique em 13%, sem garantia de que se repita. A Location3 destaca que o anúncio roda pelo perfil do criador e traz mais prova social. A Stackmatix registra que a Meta ampliou os Partnership Ads em dezembro de 2025, com central de conteúdo de criadores. A Verde Media cita de US$ 100 a US$ 300 por vídeo de criador freelancer, valor de referência dos EUA. A Meta Brasil mostrou dois casos de varejo (9/4/2026): no Sam's Club Brasil, com vídeos produzidos por criadores na Black Friday, 46% das assinaturas da campanha vieram de anúncios na Meta; na Steve Madden, parceria com criador somada a anúncios de catálogo teve custo por ação 76,8% menor que o catálogo isolado. A Meta Brasil (14/12/2026) informa que, entre brasileiros que compraram na loja física após ver um produto nas redes, 47% apontaram fotos ou vídeos de alta qualidade como influência para a visita e cerca de 30% citaram conteúdo de usuários, como avaliações. A ContentGrip (26/6/2026), citando análise de maio de 2026, diz que conteúdo de criador em campanha paga precisa usar o formato Partnership Ads e que a marca responde pelas alegações feitas pelo criador (sem data exata de vigência; confira no Gerenciador).",
       "how": [
         "Escolha um microcriador do bairro ou um cliente fiel com perfil real e combine o roteiro em 3 pontos, não palavra por palavra.",
         "Peça o vídeo gravado no celular, vertical, com legenda.",
@@ -336,7 +336,8 @@
         149,
         152,
         155,
-        157
+        157,
+        182
       ]
     },
     {
@@ -405,7 +406,7 @@
       "formatLabel": "Reels de especialista + WhatsApp",
       "duration": "20 a 40 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Estética",
         "Saúde e odontologia"
@@ -432,96 +433,94 @@
       ]
     },
     {
-      "id": "saude-educativo-animacao-ou-carrossel",
-      "title": "Saúde e estética: carrossel ou animação \"o que perguntar antes de marcar\"",
-      "format": "carrossel",
-      "formatLabel": "Carrossel educativo",
-      "duration": "—",
-      "ratio": "4:5",
-      "status": "novo",
-      "niches": [
-        "Saúde e odontologia",
-        "Estética"
-      ],
-      "why": "A Trafius (26/4/2026) lista carrossel de benefícios e animação educativa entre os formatos de saúde que costumam passar na revisão, ao lado de tour da clínica e depoimento sobre a experiência. A Benly (blog) diz que a maioria das pessoas não passa do 3º card, então o essencial vai nos dois primeiros. É conteúdo útil que não fala da condição de quem vê, o que reduz o risco com a política de atributos pessoais.",
-      "how": [
-        "Card 1: pergunta sobre o serviço, não sobre a pessoa (\"3 perguntas para fazer antes de marcar uma avaliação\").",
-        "Cards 2 e 3: as respostas curtas, escritas pela profissional.",
-        "Card 4 ou 5: como funciona a avaliação aqui, horários e bairro.",
-        "Último card: botão de WhatsApp para marcar.",
-        "Rode ao lado do Reels da equipe como conceito diferente."
-      ],
-      "hooks": [
-        "\"3 perguntas para fazer antes de fechar qualquer procedimento.\"",
-        "\"O que acontece na avaliação, em 4 passos.\"",
-        "\"Mitos e verdades sobre [procedimento], explicados pela [nome].\""
-      ],
-      "avoid": "Título com \"você\" + condição (\"você tem [problema]?\"), zoom em partes do corpo, promessa de prazo ou de cura e imagem chocante (agulha, sangue).",
-      "sources": [
-        171,
-        169,
-        170
-      ]
-    },
-    {
-      "id": "pet-sinal-do-dono-e-reacao-natural",
-      "title": "Pet: abrir com o sinal que o dono já vê e mostrar o bicho reagindo de verdade",
-      "format": "ugc",
-      "formatLabel": "Vídeo UGC (consumíveis e serviço)",
+      "id": "academia-promessa-clara-e-prova-social",
+      "title": "Academia: abrir com promessa clara e prova social de aluno real (aula grátis, sem antes e depois)",
+      "format": "video",
+      "formatLabel": "Vídeo curto (aluno e professor)",
       "duration": "15 a 30 s",
       "ratio": "9:16",
       "status": "novo",
       "niches": [
-        "Pet"
+        "Academias"
       ],
-      "why": "Num levantamento da Top Growth Marketing com 23 anúncios pet ativos na Biblioteca de Anúncios (atualizado em 14/11/2026), os títulos mais comuns afirmavam um benefício (8 de 23) ou posicionavam a marca (6); um exemplo abre com sinais que o dono observa (lamber as patas, coçar). A página recomenda mostrar o produto resolvendo o problema no primeiro quadro e UGC para consumíveis; \"ativo\" não prova resultado. A MHI (agência) avisa que reação encenada do bicho parece falsa e sugere ganchos como \"o veterinário percebeu\" e \"[N] meses com [produto]: o que mudou\".",
+      "why": "A Magier (agência, atualizado em 21/8/2026) afirma que trocar só o gancho pode mudar o resultado em 50% a 200%, enquanto mudar o corpo do anúncio raramente passa de 20% a 30% (sem fonte primária), pede texto na tela nos primeiros 2 segundos e diz que academias costumam se dar melhor com promessa direta e prova social. A Madgicx (29/12/2026), ao analisar 8 anúncios de fitness vistos em novembro, mostra ofertas de entrada simples (primeira aula grátis, teste de 7 dias) e recomenda mostrar a atividade e o esforço, não um antes e depois de corpo. A Graphed (15/4/2026) diz que vídeo abaixo de 15 s funciona melhor e que promessa genérica tipo \"fique em forma\" deve ser evitada (afirmações dos blogs, sem dados primários).",
       "how": [
-        "Escolha o sinal que o dono reconhece (coçar, enjoar da ração, pelo embaraçado) e filme o bicho de verdade, sem forçar.",
-        "Escreva o problema na tela no primeiro segundo e mostre o produto ou o banho e tosa em uso na primeira cena.",
-        "Feche com prova simples (garantia de troca, avaliação de cliente) e o WhatsApp ou endereço.",
-        "Suba 3 sinais diferentes como conceitos separados e renove quando o clique cair."
+        "Escolha uma promessa concreta e verificável: aula experimental, horário, professor ou modalidade (e não resultado no corpo).",
+        "Segundo 0 a 2: texto grande na tela com a promessa e a data, e a imagem de um aluno de verdade treinando.",
+        "Segundos 3 a 15: um aluno (com autorização escrita) diz em uma frase o que gosta da turma ou do horário; o professor fecha com a oferta.",
+        "Grave 3 aberturas diferentes do mesmo vídeo (promessa, prova social, convite) e compare em uma semana.",
+        "Leve para o WhatsApp com a mensagem pronta \"Quero minha aula grátis\"."
       ],
       "hooks": [
-        "\"Seu cachorro vive lambendo a pata? Olha o que eu fiz aqui em casa.\"",
-        "\"[N] meses com essa ração: o que mudou no [nome do bicho].\"",
-        "\"Se não gostar, a gente troca: veja como funciona.\""
+        "\"Primeira aula grátis na [academia], em [bairro], de segunda a sábado.\"",
+        "\"Treino de 40 minutos, turma pequena, professor do seu lado.\"",
+        "\"Eu tinha preguiça de academia. Foi isso que me fez ficar na [academia].\""
       ],
-      "avoid": "Prometer cura ou efeito de saúde do animal sem comprovação veterinária, \"recomendado por veterinário\" sem prova, encenar reação do bicho e usar vídeo de cliente sem autorização por escrito.",
+      "avoid": "Antes e depois de corpo, promessa de quilos ou de resultado em prazo, e frases que apontem o corpo de quem assiste (política de atributos pessoais e imagem corporal da Meta). Público de 18 anos ou mais para oferta ligada a saúde e emagrecimento. Aluno em vídeo sem autorização escrita.",
       "sources": [
-        173,
-        174
+        177,
+        178,
+        179
       ]
     },
     {
-      "id": "todos-quatro-familias-criativas",
-      "title": "Todos: montar o conjunto com 4 famílias criativas (dono, cliente, bastidor, oferta)",
+      "id": "varejo-demo-15s-celular-legenda",
+      "title": "Loja: demonstração do produto em 15 segundos, gravada no celular, com legenda e gancho nos 2 primeiros segundos",
       "format": "video",
-      "formatLabel": "Conjunto de conceitos diferentes",
+      "formatLabel": "Vídeo curto de demonstração",
       "duration": "15 a 30 s",
-      "ratio": "9:16 e 4:5",
+      "ratio": "9:16",
       "status": "novo",
       "niches": [
-        "Todos"
+        "Varejo e lojas"
       ],
-      "why": "O hub da Common Thread (não confirmado pela Meta; atualizado até 22/12/2026) cita um Creative Diversity Score por conjunto e diz que 10 fotos de produto quase iguais contam como 1 criativo, com recomendação de 4 famílias distintas. A Meta, em outubro, apresentou o Ads Creative Studio com dados de desempenho por peça e edição de gancho, áudio e duração; segundo a Meta, quem segue as recomendações do assistente registra 5% mais conversões no mesmo custo. Para negócio local, isso vira um roteiro simples de produção da semana.",
+      "why": "A Segwise (atualizado em 15/12/2026) lista vídeo único em 9:16 para Reels e Stories, de 15 a 60 s, e usa como referência de terceiros (não verificada) hook rate de 25% como mínimo e 40% ou mais como excelente; recomenda 5 variações de gancho por conceito e novos criativos a cada 10 a 14 dias, porque a fadiga aparece em 3 a 6 semanas. A Dropified (atualizado em 28/12/2026) defende vídeo vertical estilo Reels com demonstração de 15 s gravada no iPhone e visual forte em 0 a 2 s, mas sem dados que sustentem os números dela. Para quem vende no balcão e no WhatsApp, é o formato mais barato de testar.",
       "how": [
-        "Família 1: dono ou profissional falando para a câmera.",
-        "Família 2: cliente real (com autorização) contando a experiência.",
-        "Família 3: bastidor ou o serviço sendo feito.",
-        "Família 4: oferta com data, preço legível e chamada para WhatsApp.",
-        "Veja o desempenho de cada peça no relatório por criativo e troque a que cair primeiro."
+        "Escolha 1 produto por vídeo, de preferência o mais pedido ou com margem boa.",
+        "Segundo 0 a 2: o produto em uso ou o problema que ele resolve, com uma frase escrita na tela.",
+        "Segundos 3 a 12: mostre a demonstração real (abrir, vestir, ligar, comparar tamanho) com a voz do vendedor ou dono.",
+        "Feche com preço, condição de pagamento e chamada para o WhatsApp ou \"Retire hoje na loja\".",
+        "Grave 3 aberturas do mesmo produto e troque o vídeo a cada 2 semanas."
       ],
       "hooks": [
-        "\"Eu sou [nome] e vou te explicar em 20 segundos como funciona.\"",
-        "\"Perguntei para uma cliente o que ela achou. Olha a resposta.\"",
-        "\"Hoje vale até as [hora]: [oferta].\""
+        "\"Olha o que chegou na loja hoje: [produto], R$ [preço] no PIX.\"",
+        "\"Você não precisa pagar caro por isso. Veja como funciona.\"",
+        "\"Os 3 itens que mais saíram esta semana na [loja].\""
       ],
-      "avoid": "Dez variações da mesma foto com cor ou texto diferente. Oferta sem data. Em saúde e estética, depoimento que fale de resultado ou da condição de quem assiste.",
+      "avoid": "Abrir com logo ou música sem produto na tela, gravar sem legenda e prometer estoque que acabou. Preço sem condição (data ou quantidade). Usar foto de banco de imagem no lugar do produto real da loja.",
       "sources": [
-        167,
-        168,
-        143,
-        93
+        180,
+        181
+      ]
+    },
+    {
+      "id": "varejo-imagem-conceito-forte-comparativo",
+      "title": "Loja: imagem única com conceito forte (comparativo \"sem a gente x com a gente\" ou oferta com data)",
+      "format": "imagem",
+      "formatLabel": "Imagem estática com oferta",
+      "duration": "—",
+      "ratio": "4:5 e 9:16",
+      "status": "consolidado",
+      "niches": [
+        "Varejo e lojas"
+      ],
+      "why": "A Segwise (15/12/2026) afirma que a imagem estática continua sendo o formato de maior ROAS em e-commerce de resposta direta quando o conceito é forte; a Dropified (28/12/2026) cita o comparativo \"nós contra eles\" como bom formato estático, sem dados. Pela regra de diversidade de conceitos (hub da Common Thread, não confirmado pela Meta), uma imagem boa por conceito vale mais que 10 variações da mesma foto.",
+      "how": [
+        "Escolha uma ideia por imagem: comparativo, oferta com data, lista dos 3 mais vendidos ou \"antes de comprar, veja\".",
+        "Use foto real do produto, fundo limpo, preço legível e no máximo uma frase de apoio.",
+        "Deixe a chamada (WhatsApp ou \"Chame agora\") dentro da zona segura, sem cobrir o produto.",
+        "Suba junto com um vídeo curto no mesmo conjunto, com conceitos diferentes, não só cor e texto trocados."
+      ],
+      "hooks": [
+        "\"Comprar aqui x comprar em qualquer lugar: veja a diferença.\"",
+        "\"Só até domingo: [produto] por R$ [preço].\"",
+        "\"Os 3 mais vendidos da semana na [loja].\""
+      ],
+      "avoid": "Dez imagens quase iguais, texto demais na arte, comparativo que cite concorrente pelo nome ou faça afirmação que você não possa provar, e preço sem data de validade.",
+      "sources": [
+        180,
+        181,
+        167
       ]
     }
   ],
@@ -850,6 +849,41 @@
       "id": 176,
       "title": "Meta Shares Tips on Reels Hooks, Creative Diversification in Ads (Social Media Today, 17/12/2025)",
       "url": "https://www.socialmediatoday.com/news/meta-shares-tips-on-reels-hooks-creative-diversification-in-ads-and-threa/808182"
+    },
+    {
+      "id": 177,
+      "title": "Meta Ads Creative Best Practices for Health and Fitness Brands (Magier, atualizado 21/8/2026)",
+      "url": "https://www.magier.com/blog/meta-ads-creative-best-practices-for-health-and-fitness-brands"
+    },
+    {
+      "id": 178,
+      "title": "Fitness Ad Examples (Madgicx, atualizado 29/12/2026)",
+      "url": "https://madgicx.com/blog/fitness-ad-examples"
+    },
+    {
+      "id": 179,
+      "title": "Facebook Ads for Gyms: The Complete 2026 Strategy Guide (Graphed, 15/4/2026)",
+      "url": "https://graphed.com/blog/facebook-ads-for-gyms"
+    },
+    {
+      "id": 180,
+      "title": "Meta Creative Strategy for Ecommerce (Segwise, publicado 2/6/2026, atualizado 15/12/2026)",
+      "url": "https://segwise.ai/blog/meta-creative-strategy-ecommerce-2026"
+    },
+    {
+      "id": 181,
+      "title": "Facebook eCommerce Ads: 4 Formats That Actually Convert (Dropified, atualizado 28/12/2026)",
+      "url": "https://www.dropified.com/blog/facebook-ecommerce-ads"
+    },
+    {
+      "id": 182,
+      "title": "Meta's branded content and disclosure rules just changed (ContentGrip, 26/6/2026)",
+      "url": "https://www.contentgrip.com/meta-branded-content-rules-update/"
+    },
+    {
+      "id": 183,
+      "title": "Meta adds AI ad labels as synthetic creative becomes routine (ContentGrip, 10/7/2026)",
+      "url": "https://www.contentgrip.com/meta-ai-ad-labels/"
     }
   ]
 }
