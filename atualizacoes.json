@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-29T07:00:00-03:00",
-  "edition": "29 de dezembro de 2026",
-  "summary": "Dia de recesso e sem mudança de impacto alto desde a edição de 28/12. Entra só um item baixo: relato de parceiro sobre novos valores do WhatsApp Business em 1/1/2027, sem mudança listada para o Brasil. Seguem os prazos: migrar a integração do WhatsApp até 31/12, checar chamadas à Graph API v21.0 (sai em 21/01/2027) e, para quem usa WhatsApp em reais, a migração para contas BRL até 30/06/2027 (confirmada na página oficial da Meta). Não achei anúncio oficial novo de anúncios nos últimos dias.",
+  "updatedAt": "2026-12-30T07:00:00-03:00",
+  "edition": "30 de dezembro de 2026",
+  "summary": "Semana de recesso, sem mudança de impacto alto desde a edição de 29/12. Entra só um item baixo: relato de que anúncios no Threads deixam de exigir perfil do Instagram, sem confirmação da Meta. Seguem os prazos: migrar a integração do WhatsApp até 31/12, checar chamadas à Graph API v21.0 (sai em 21/01/2027) e, para quem usa WhatsApp em reais, a migração para contas BRL até 30/06/2027. Não achei anúncio oficial novo de anúncios nos últimos dias; as fontes abertas só repetem o que já está na lista.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
@@ -74,6 +74,24 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-21-threads-sem-perfil-instagram",
+      "date": "2026-12-21",
+      "firstSeen": "2026-12-30",
+      "title": "Relato: anúncios no Threads deixam de exigir perfil do Instagram",
+      "category": "posicionamentos",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Um blog de mídia paga relata que anunciar no Threads não exige mais um perfil do Instagram ligado.",
+      "what": "Segundo o RZNBase (21/12), os anúncios no Threads não precisam mais de um perfil do Instagram correspondente. Não há data nem link para fonte oficial da Meta, e não achei página da Meta nesta execução.",
+      "effect": "Pode facilitar o uso do Threads por negócios locais sem Instagram ativo; o impacto em custo e entrega ainda não foi medido.",
+      "action": "Não mude nada por conta deste relato. Se o Threads aparecer nos posicionamentos da conta, confira se a identidade do anúncio continua a esperada antes de liberar verba.",
+      "sources": [
+        104
+      ]
+    },
     {
       "id": "2026-12-26-instant-forms-qualidade-leads",
       "date": "2026-12-26",
@@ -959,24 +977,6 @@
       ]
     },
     {
-      "id": "2026-10-31-sdk-19-eventos-app",
-      "date": "2026-10-31",
-      "firstSeen": "2026-11-04",
-      "title": "SDK do Facebook 19 envia título da tela e link do app junto com os eventos",
-      "category": "medicao",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A versão 19 do SDK do Facebook para apps manda, por padrão, o título de cada tela e o AppLink junto com os eventos do app.",
-      "what": "Segundo o registro de mudanças do SDK citado pela AdMake, a partir da versão 19 (31/10) os eventos de app passam a levar o título da tela e a URL do AppLink sem configuração extra.",
-      "effect": "Só afeta clientes com aplicativo próprio que atualizarem o SDK. Mais dados chegam à Meta, o que pode exigir revisão da política de privacidade do app.",
-      "action": "Nada a fazer para quem não anuncia app. Se algum cliente tiver app, avise o desenvolvedor antes de atualizar o SDK para a versão 19.",
-      "sources": [
-        34
-      ]
-    },
-    {
       "id": "2026-10-07-revisao-pagina-destino",
       "date": "2026-10-07",
       "firstSeen": "2026-11-04",
@@ -1693,6 +1693,11 @@
       "id": 103,
       "title": "YCloud: atualização de preços da API do WhatsApp a partir de 1/1/2027",
       "url": "https://www.ycloud.com/blog/whatsapp-api-message-pricing-update-effective-january-1-2027"
+    },
+    {
+      "id": 104,
+      "title": "RZNBase: Meta Ads em dezembro de 2026 (relato, 21/12)",
+      "url": "https://rznbase.com/meta-ads-in-december-2026-your-carousel-ads-are-now-showing-in-reels-and-3-more-changes-to-know/"
     }
   ]
 }
