@@ -1,12 +1,12 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-30T07:00:00-03:00",
-  "edition": "30 de dezembro de 2026",
-  "summary": "Semana de recesso, sem mudança de impacto alto desde a edição de 29/12. Entra só um item baixo: relato de que anúncios no Threads deixam de exigir perfil do Instagram, sem confirmação da Meta. Seguem os prazos: migrar a integração do WhatsApp até 31/12, checar chamadas à Graph API v21.0 (sai em 21/01/2027) e, para quem usa WhatsApp em reais, a migração para contas BRL até 30/06/2027. Não achei anúncio oficial novo de anúncios nos últimos dias; as fontes abertas só repetem o que já está na lista.",
+  "updatedAt": "2026-12-31T07:00:00-03:00",
+  "edition": "31 de dezembro de 2026",
+  "summary": "Virada de ano sem mudança de impacto alto. Entram relatos de que o Criativo Dinâmico e o Formato Flexível estão sendo substituídos por um novo fluxo de criativos (sem data, não confirmado pela Meta) e de uma ativação da API de Conversões em um clique. Hoje, 31/12, vence a troca do campo da integração do WhatsApp; confira também chamadas à Graph API v21.0 (sai em 21/01/2027) e a migração para contas em reais até 30/06/2027.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
-    "note": "A Meta lançou a Graph API e a Marketing API v27.0 em 4/11/2026. Para quem só lê dados: a métrica total_video_consumption_rate deixou de retornar dados no início de novembro em todas as versões, sem substituta (na v26.0 já tinham saído espectadores de 3 segundos e alcance de vídeo). Os demais campos de insights, contas, campanhas, anúncios e criativos seguem iguais. A v24.0 saiu do ar em 10/11/2026; a v25.0 sai em 23/02/2027. Em 9/12 o breakdown media_product_type das insights do Instagram ganhou o valor FEATURE (relato do AdsUploader); a página do changelog não abriu nesta execução. O changelog oficial da v27.0 (aberto em 25/12) não trazia entradas novas de dezembro; nesta edição a cópia do changelog geral que abriu estava desatualizada (maio/2026). A bir.ch (situação em 25/12) não lista versão nova: a v28.0 não aparece.",
+    "note": "A Meta lançou a Graph API e a Marketing API v27.0 em 4/11/2026. Para quem só lê dados: a métrica total_video_consumption_rate deixou de retornar dados no início de novembro em todas as versões, sem substituta (na v26.0 já tinham saído espectadores de 3 segundos e alcance de vídeo). Os demais campos de insights, contas, campanhas, anúncios e criativos seguem iguais. A v24.0 saiu do ar em 10/11/2026; a v25.0 sai em 23/02/2027. Em 9/12 o breakdown media_product_type das insights do Instagram ganhou o valor FEATURE (relato do AdsUploader); a página do changelog não abriu nesta execução. O changelog oficial da v27.0 (aberto em 25/12) não trazia entradas novas de dezembro; nesta edição a cópia do changelog geral que abriu estava desatualizada (maio/2026). A bir.ch (situação em 25/12) não lista versão nova: a v28.0 não aparece. Nesta edição não consegui abrir o changelog oficial da Meta (acesso negado); sem novidade de versão confirmada além da v27.0.",
     "sources": [
       16,
       39,
@@ -21,6 +21,14 @@
       "text": "Segundo o AdsUploader, que cita a documentação da Meta, integrações do WhatsApp precisam trocar o campo até 31/12/2026. Não abri a página oficial; confirme no changelog do WhatsApp.",
       "sources": [
         27
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Turquia: taxa de localização cai para 2,5% (relato)",
+      "text": "Segundo o JXT Group, a taxa passa de 5% para 2,5%. Só importa para contas que anunciam para a Turquia.",
+      "sources": [
+        106
       ]
     },
     {
@@ -74,6 +82,78 @@
     }
   ],
   "updates": [
+    {
+      "id": "2026-12-29-multimedia-experience-criativo",
+      "date": "2026-12-29",
+      "firstSeen": "2026-12-31",
+      "title": "Relato: \"Multimedia Experience\" substitui Criativo Dinâmico e Formato Flexível",
+      "category": "anuncios",
+      "impact": "medio",
+      "status": "anunciado",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Jon Loomer relata que a Meta diz estar retirando o Criativo Dinâmico e o Formato Flexível em favor de um novo fluxo de criativos.",
+      "what": "Na retrospectiva de 2026 (publicada em 29/12), Jon Loomer descreve o \"Multimedia Experience\" como novo fluxo de criativos e diz que a Meta está eliminando gradualmente o Criativo Dinâmico e o Formato Flexível. O texto não traz data de vigência e não achei página oficial da Meta.",
+      "effect": "Anúncios que hoje usam Criativo Dinâmico ou Formato Flexível podem ter de ser recriados no novo fluxo quando a retirada chegar; ainda não há prazo.",
+      "action": "Não mexa em anúncios que estão rodando por causa deste relato. Veja no Gerenciador se as contas usam Criativo Dinâmico ou Formato Flexível e acompanhe a Central de Ajuda da Meta por data de retirada.",
+      "sources": [
+        105
+      ]
+    },
+    {
+      "id": "2026-12-29-capi-gateway-um-clique",
+      "date": "2026-12-29",
+      "firstSeen": "2026-12-31",
+      "title": "Relato: configuração em um clique do Conversions API Gateway sem custo",
+      "category": "medicao",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "Global",
+      "confirmed": false,
+      "summary": "Segundo Jon Loomer, a Meta passou a oferecer ativação em um clique da API de Conversões via Gateway, sem custo de envio dos eventos.",
+      "what": "A retrospectiva de Jon Loomer diz que a configuração do Gateway agora é \"literalmente um clique\" e que a Meta removeu o custo de enviar eventos web por ele. Sem data nem fonte oficial aberta.",
+      "effect": "Facilita ligar a API de Conversões em contas sem servidor próprio, o que tende a melhorar a qualidade de correspondência dos eventos.",
+      "action": "Para contas sem API de Conversões, veja no Gerenciador de Eventos se a opção de um clique aparece e confirme a cobrança antes de ativar.",
+      "sources": [
+        105
+      ]
+    },
+    {
+      "id": "2026-12-21-eua-justica-golpes-anuncios",
+      "date": "2026-12-21",
+      "firstSeen": "2026-12-31",
+      "title": "EUA: juiz libera ação de consumidores contra a Meta sobre golpes em anúncios",
+      "category": "politicas",
+      "impact": "baixo",
+      "status": "em-vigor",
+      "region": "EUA",
+      "confirmed": false,
+      "summary": "Um tribunal de Washington (DC) rejeitou o pedido da Meta para encerrar a ação sobre o que ela diz combater golpes em anúncios.",
+      "what": "Segundo o PPC Land, em 21/12 a juíza Yvonne Williams negou o pedido da Meta para arquivar a ação da Consumer Federation of America. A ação alega que a Meta enganou usuários sobre o combate a golpes em anúncios. É decisão judicial nos EUA, ainda sem sentença final.",
+      "effect": "Sem efeito direto nas contas brasileiras. Reforça a pressão por regras mais duras contra anúncios fraudulentos, que já vêm gerando bloqueios de contas.",
+      "action": "Nada a fazer agora. Mantenha verificação de conta, domínio e página de destino em dia para não cair em revisões mais rígidas.",
+      "sources": [
+        107
+      ]
+    },
+    {
+      "id": "2027-01-01-turquia-taxa-localizacao",
+      "date": "2027-01-01",
+      "firstSeen": "2026-12-31",
+      "title": "Turquia: taxa de localização da Meta cai de 5% para 2,5% em 1º/01/2027",
+      "category": "cobranca",
+      "impact": "baixo",
+      "status": "anunciado",
+      "region": "Turquia",
+      "confirmed": false,
+      "summary": "Segundo o JXT Group, a taxa que a Meta cobra de anunciantes ligada à Turquia cai de 5% para 2,5% a partir de 01/01/2027.",
+      "what": "O JXT Group cita a Central de Ajuda para Empresas da Meta (não abri a página): a taxa de localização para a Turquia é de 5% até 31/12/2026 e passa a 2,5% em 01/01/2027.",
+      "effect": "Só afeta contas que anunciam para a Turquia.",
+      "action": "Se alguma conta anuncia para a Turquia, ajuste a previsão de custo a partir de janeiro.",
+      "sources": [
+        106
+      ]
+    },
     {
       "id": "2026-12-21-threads-sem-perfil-instagram",
       "date": "2026-12-21",
@@ -977,61 +1057,6 @@
       ]
     },
     {
-      "id": "2026-10-07-revisao-pagina-destino",
-      "date": "2026-10-07",
-      "firstSeen": "2026-11-04",
-      "title": "Revisão de anúncios olha também para a página para onde o anúncio leva",
-      "category": "politicas",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A Meta disse que a revisão dos anúncios considera para onde o anúncio leva, e não só o que ele mostra.",
-      "what": "Em comunicado de 7/10, a Meta afirmou que a análise dos anúncios leva em conta o destino (site, página de captura, conversa) e não apenas a imagem, o vídeo e o texto.",
-      "effect": "Anúncio com criativo dentro das regras pode ser reprovado ou restringido por causa da página de destino: promessas de resultado em clínica, estética, financiamento ou renda, antes e depois, preços enganosos.",
-      "action": "Revise as páginas de destino dos clientes de saúde, estética e financiamento com o mesmo cuidado dos criativos. Quando um anúncio for reprovado sem motivo aparente no criativo, confira primeiro a página.",
-      "sources": [
-        34
-      ]
-    },
-    {
-      "id": "2026-10-21-creator-marketing-hub",
-      "date": "2026-10-21",
-      "firstSeen": "2026-11-02",
-      "title": "Central de marketing com criadores chegou a todos os anunciantes",
-      "category": "anuncios",
-      "impact": "baixo",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "A Meta diz que anúncios de parceria cresceram mais de 97% em um ano e liberou para todos a ferramenta de achar criadores e ativar anúncios com eles.",
-      "what": "Na divulgação de resultados de 21/10, a Meta informou que os anúncios de parceria com criadores cresceram mais de 97% e passaram de US$ 15 bilhões por ano, e que o Creator Marketing Hub (busca de criadores, organização de conteúdo e ativação de anúncios de parceria) foi liberado para todos os anunciantes, com mais de 10 milhões de criadores para encontrar.",
-      "effect": "Fica mais fácil achar influenciadores locais e transformar posts deles em anúncios de parceria sem depender de agência de influência.",
-      "action": "Para restaurantes, estética, academias e pet shops, teste um anúncio de parceria com um criador local da cidade e compare o custo por resultado com os criativos da marca.",
-      "sources": [
-        29
-      ]
-    },
-    {
-      "id": "2026-10-19-publico-por-criativo",
-      "date": "2026-10-19",
-      "firstSeen": "2026-11-02",
-      "title": "API permite definir idade e gênero para cada criativo do anúncio",
-      "category": "publicos",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Em vez de segmentar só no conjunto, dá para indicar a faixa de idade e o gênero mais adequados para cada imagem ou vídeo.",
-      "what": "A Meta adicionou à Marketing API, para todas as versões, a opção de ligar no conjunto o pareamento de público por criativo (creative_audience_pairing) e informar idade e gênero no anúncio ou em cada imagem/vídeo. O exemplo da Meta: um banco indica que o vídeo de previdência combina com pessoas de 50 a 65 anos e o de poupança com todas as idades. Por enquanto a novidade veio pela API, para ferramentas de terceiros; a Meta não falou em botão no Gerenciador.",
-      "effect": "Ajuda a entrega a mostrar cada peça para quem ela foi pensada sem precisar abrir um conjunto por público, o que concentra conversões. Útil para clínicas, estética, academias e financiamento, que têm ofertas por faixa etária.",
-      "action": "Se a agência sobe anúncios por ferramenta que usa a API, pergunte ao fornecedor quando a opção chega. No Gerenciador, continue separando por conjunto até a opção aparecer lá.",
-      "sources": [
-        17,
-        25
-      ]
-    },
-    {
       "id": "2026-10-28-relatorio-por-criativo",
       "date": "2026-10-28",
       "firstSeen": "2026-10-31",
@@ -1105,26 +1130,6 @@
       "action": "Antes da Black Friday, junte conjuntos parecidos para concentrar conversões e evite editar campanhas que acabaram de sair do aprendizado. Em clientes com poucas vendas, otimize para um evento mais frequente (adicionar ao carrinho, lead, conversa).",
       "sources": [
         15
-      ]
-    },
-    {
-      "id": "2026-10-01-whatsapp-mensagens-servico",
-      "date": "2026-10-01",
-      "firstSeen": "2026-10-30",
-      "title": "WhatsApp: respostas de atendimento pela API passaram a ser cobradas",
-      "category": "cobranca",
-      "impact": "medio",
-      "status": "em-vigor",
-      "region": "Global",
-      "confirmed": true,
-      "summary": "Desde 1º/10 a Meta cobra cada mensagem de atendimento na API do WhatsApp, mas conversas vindas de anúncio de clique para o WhatsApp seguem com janela grátis, que passou de 72 horas para até 7 dias.",
-      "what": "Desde 1º/10/2026, as mensagens livres de atendimento dentro da janela de 24 horas na API do WhatsApp (por atendente ou robô que não seja o da Meta) são cobradas por mensagem, no mesmo valor dos modelos de utilidade de cada país, sem desconto por volume. Os modelos de utilidade dentro da janela também deixaram de ser grátis. O exemplo da Meta para o Brasil é de cerca de US$ 0,0068 por mensagem. O app WhatsApp Business gratuito não muda. Desde 29/9, segundo a documentação da Meta citada pela AdMake, a janela grátis de conversas iniciadas por anúncio de clique para o WhatsApp passou de 72 horas para até 7 dias.",
-      "effect": "Clientes que atendem muito pela API (clínicas, imobiliárias, financiamento de veículos) passam a ter custo por conversa maior. Conversas que começam num anúncio de clique para o WhatsApp ficam com a janela grátis (agora de até 7 dias), o que deixa esse tipo de anúncio mais vantajoso.",
-      "action": "Avise os clientes que usam a API do WhatsApp (por plataformas de atendimento) que a fatura de mensagens aumentou desde outubro. Some esse custo ao custo por lead das campanhas de mensagem e prefira o anúncio de clique para o WhatsApp como porta de entrada.",
-      "sources": [
-        19,
-        20,
-        34
       ]
     },
     {
@@ -1698,6 +1703,21 @@
       "id": 104,
       "title": "RZNBase: Meta Ads em dezembro de 2026 (relato, 21/12)",
       "url": "https://rznbase.com/meta-ads-in-december-2026-your-carousel-ads-are-now-showing-in-reels-and-3-more-changes-to-know/"
+    },
+    {
+      "id": 105,
+      "title": "Jon Loomer: As 8 maiores mudanças de anúncios da Meta em 2026",
+      "url": "https://www.jonloomer.com/meta-ads-changes-2026/"
+    },
+    {
+      "id": 106,
+      "title": "JXT Group: mudanças de Google e Meta Ads (22 a 28/12/2026)",
+      "url": "https://www.jxtgroup.com/this-week-google-meta-ads-dec-28-2026/"
+    },
+    {
+      "id": 107,
+      "title": "PPC Land: juiz deixa grupo de consumidores processar a Meta por golpes em anúncios",
+      "url": "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/"
     }
   ]
 }
