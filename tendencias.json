@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:00:00-03:00",
-  "edition": "30 de dezembro de 2026",
-  "summary": "O que está funcionando agora: vídeo vertical curto, gravado no celular, com a oferta ou o problema escrito na tela no primeiro segundo, e conceitos realmente diferentes no mesmo conjunto. Nesta edição, o foco foi academias (pico de procura em janeiro, abrindo com promessa clara e prova social, sem antes e depois) e varejo/lojas (demonstração curta do produto e imagem estática com conceito forte). Do lado da Meta, fontes de terceiros reportam rótulo de IA em anúncios e a exigência de usar Partnership Ads com criadores; confira no Gerenciador antes de rodar.",
+  "updatedAt": "2027-01-01T05:45:00-03:00",
+  "edition": "1 de janeiro de 2027",
+  "summary": "O que está funcionando agora: vídeo vertical curto gravado no celular, com a oferta ou o problema escrito na tela no primeiro segundo, e conceitos realmente diferentes no mesmo conjunto (diversidade conta mais que volume). Nesta edição, o foco foi restaurantes (anúncio local com combo, raio curto e horário da fome) e automotivo (vídeo de estoque com simulação de financiamento e resposta rápida no WhatsApp), além de uma auditoria simples dos últimos 20 criativos. Estático ainda tem lugar: fadiga mais rápida que o vídeo, então renove com mais frequência. Confira no Gerenciador as regras de IA e de atributos pessoais antes de rodar.",
   "rules": [
     {
       "title": "Suba conceitos realmente diferentes, não variações da mesma foto",
-      "text": "Segundo a eMarketer (25/6/2026), o Ads Manager aceita até 10 imagens e vídeos num conjunto e a IA da Meta gera variantes de formato e proporção. O hub de mudanças da Common Thread (atualizado até 22/12/2026, com algumas datas conflitantes e sem confirmação da Meta) cita, desde 26/8, um Creative Diversity Score por conjunto (baixo, médio, alto) e diz que 10 fotos de produto quase iguais contam como 1 criativo; recomenda pelo menos 3 formatos diferentes e 4 famílias criativas (por exemplo: dono falando, cliente, bastidor, oferta). Teste pessoa, gancho e oferta diferentes, confira a prévia de cada corte e renove quando o clique cair: a Benly (blog, sem fonte para os números) trata queda de 20% no CTR em duas semanas como sinal crítico de fadiga.",
+      "text": "Segundo a eMarketer (25/6/2026), o Ads Manager aceita até 10 imagens e vídeos num conjunto e a IA da Meta gera variantes de formato e proporção. O hub de mudanças da Common Thread (atualizado até 22/12/2026, com algumas datas conflitantes e sem confirmação da Meta) cita, desde 26/8, um Creative Diversity Score por conjunto (baixo, médio, alto) e diz que 10 fotos de produto quase iguais contam como 1 criativo; recomenda pelo menos 3 formatos diferentes e 4 famílias criativas (por exemplo: dono falando, cliente, bastidor, oferta). Teste pessoa, gancho e oferta diferentes, confira a prévia de cada corte e renove quando o clique cair: a Benly (blog, sem fonte para os números) trata queda de 20% no CTR em duas semanas como sinal crítico de fadiga. A Search Engine Land (26/8/2026) reforça: subir 20 anúncios não cria diversidade sozinho; o que conta são razões de compra diferentes. A New Engen (9/12/2026, citando análise interna da Meta, sem fonte primária) fala em 32% de CPA melhor em conjuntos diversos e sugere auditar os últimos 20 criativos para contar quantas ideias distintas a conta realmente roda.",
       "source": 167
     },
     {
@@ -74,7 +74,7 @@
     {
       "name": "Imagem estática",
       "trend": "steady",
-      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas. Em pet, na base da Benly (Q1 de 2026), a foto limpa de produto foi o tipo com maior vida mediana, 74 dias, e 78% passavam de 30 dias no ar. Em imóveis, na amostra da Ryze AI (28 anúncios, 9/12/2026), a imagem com preço ou condição escrita e convite para visita aparece ao lado de carrossel e vídeo; a própria fonte avisa que tempo no ar não é resultado medido. Em restaurantes, na amostra da Ryze AI (28 anúncios de 19 anunciantes dos EUA na Biblioteca de Anúncios, coletados em 9/12/2026), restaurantes independentes rodavam foto simples do prato com horário e endereço na legenda há muito tempo (um deles há 708 dias e outro há 1.325), enquanto campanhas de redes ficavam, em geral, abaixo de 4 meses; a fonte mede tempo no ar, não resultado. A Segwise afirma que a imagem estática segue como formato de maior ROAS em resposta direta de e-commerce quando o conceito é forte; a Dropified cita o comparativo \"nós contra eles\" como bom formato estático, sem dados."
+      "note": "Dura mais do que parece: num levantamento da ShortsIntel com 546 anúncios dos EUA (1/11/2026), a mediana de vida foi de 82 dias para imagem e 68 para vídeo, diferença que a própria fonte considera pequena; 41,6% dos anúncios passavam de 90 dias no ar. Na lista dos 12 anúncios mais antigos ainda no ar da Volume, 6 eram imagem estática. Boa para oferta com preço legível, remarketing, vale-presente e cadastro. Em imobiliárias o quadro é outro: no levantamento da Benly com 1.672 anúncios do setor no 1º trimestre de 2026, o vídeo ficou no ar mediana de 16 dias, contra 10 da imagem. Por categoria, na mesma amostra da ShortsIntel, anúncios de ração ficaram no ar mediana de 115 dias e os de apps de academia, 116,5. Na amostra da Biddyco, arte gráfica estática apareceu entre os anúncios que mais receberam verba em 14 das 17 contas, tantas quanto o vídeo com mistura de cenas. Em pet, na base da Benly (Q1 de 2026), a foto limpa de produto foi o tipo com maior vida mediana, 74 dias, e 78% passavam de 30 dias no ar. Em imóveis, na amostra da Ryze AI (28 anúncios, 9/12/2026), a imagem com preço ou condição escrita e convite para visita aparece ao lado de carrossel e vídeo; a própria fonte avisa que tempo no ar não é resultado medido. Em restaurantes, na amostra da Ryze AI (28 anúncios de 19 anunciantes dos EUA na Biblioteca de Anúncios, coletados em 9/12/2026), restaurantes independentes rodavam foto simples do prato com horário e endereço na legenda há muito tempo (um deles há 708 dias e outro há 1.325), enquanto campanhas de redes ficavam, em geral, abaixo de 4 meses; a fonte mede tempo no ar, não resultado. A Segwise afirma que a imagem estática segue como formato de maior ROAS em resposta direta de e-commerce quando o conceito é forte; a Dropified cita o comparativo \"nós contra eles\" como bom formato estático, sem dados. Segundo a Segwise (15/12/2026), citando a MHI (gasto DTC nos EUA), o estático se desgasta 30% a 50% mais rápido que o vídeo e pede renovação a cada 20 a 30 dias; na análise de 67.000 anúncios de contas de alto desempenho, a mediana rodava 61% estático e 39% vídeo. Use imagem para oferta, remarketing e catálogo, e vídeo para público novo."
     }
   ],
   "niches": [
@@ -149,36 +149,6 @@
         131,
         132,
         160
-      ]
-    },
-    {
-      "id": "estetica-janeiro-avaliacao",
-      "title": "Estética em janeiro: \"o que acontece na avaliação\" em vez de promessa de resultado",
-      "format": "video",
-      "formatLabel": "Vídeo educativo (especialista)",
-      "duration": "15 a 30 s",
-      "ratio": "9:16",
-      "status": "em-alta",
-      "niches": [
-        "Estética",
-        "Saúde e odontologia"
-      ],
-      "why": "A Web Tonic reúne dados de que janeiro e fevereiro têm procura maior por procedimentos estéticos, puxada pelas metas de ano novo, e que vídeos curtos de 15 a 30 s tiveram taxa de clique 40% a 65% maior que imagens no setor. A Linear recomenda testar pelo menos três conceitos bem diferentes (explicação do tratamento, credibilidade da profissional, experiência do paciente, objeções, oferta) e escrever sobre a avaliação, nunca sobre o problema de quem assiste. Grave agora para subir no dia 2.",
-      "how": [
-        "Grave 3 vídeos com a profissional: um explicando a avaliação passo a passo, um respondendo a objeção mais comum (dor, tempo de recuperação, preço) e um mostrando a recepção e a sala.",
-        "Texto na tela no primeiro segundo com o nome do serviço e \"avaliação em [bairro]\".",
-        "Oferta de entrada simples (avaliação com valor revertido no procedimento), sem desconto agressivo: oferta muito profunda atrai cadastro de baixa qualidade, segundo a Web Tonic.",
-        "Responda os cadastros em até 5 minutos e troque os criativos a cada 3 a 4 semanas."
-      ],
-      "hooks": [
-        "\"Antes de qualquer procedimento, é isso que eu avalio com você.\"",
-        "\"Janeiro na [clínica]: avaliação com [nome], horários a partir do dia 2.\"",
-        "\"Dói? Quanto tempo leva? Respondo as 3 perguntas que eu mais escuto.\""
-      ],
-      "avoid": "\"Ano novo, rosto novo\", \"tire 10 anos\" e qualquer frase sobre a aparência de quem assiste. Antes e depois (alguns levantamentos de mercado ainda citam, mas a Linear classifica como alto risco na Meta, e os conselhos profissionais restringem). Público com menos de 18 anos e dados de saúde no pixel.",
-      "sources": [
-        123,
-        121
       ]
     },
     {
@@ -433,44 +403,13 @@
       ]
     },
     {
-      "id": "academia-promessa-clara-e-prova-social",
-      "title": "Academia: abrir com promessa clara e prova social de aluno real (aula grátis, sem antes e depois)",
-      "format": "video",
-      "formatLabel": "Vídeo curto (aluno e professor)",
-      "duration": "15 a 30 s",
-      "ratio": "9:16",
-      "status": "novo",
-      "niches": [
-        "Academias"
-      ],
-      "why": "A Magier (agência, atualizado em 21/8/2026) afirma que trocar só o gancho pode mudar o resultado em 50% a 200%, enquanto mudar o corpo do anúncio raramente passa de 20% a 30% (sem fonte primária), pede texto na tela nos primeiros 2 segundos e diz que academias costumam se dar melhor com promessa direta e prova social. A Madgicx (29/12/2026), ao analisar 8 anúncios de fitness vistos em novembro, mostra ofertas de entrada simples (primeira aula grátis, teste de 7 dias) e recomenda mostrar a atividade e o esforço, não um antes e depois de corpo. A Graphed (15/4/2026) diz que vídeo abaixo de 15 s funciona melhor e que promessa genérica tipo \"fique em forma\" deve ser evitada (afirmações dos blogs, sem dados primários).",
-      "how": [
-        "Escolha uma promessa concreta e verificável: aula experimental, horário, professor ou modalidade (e não resultado no corpo).",
-        "Segundo 0 a 2: texto grande na tela com a promessa e a data, e a imagem de um aluno de verdade treinando.",
-        "Segundos 3 a 15: um aluno (com autorização escrita) diz em uma frase o que gosta da turma ou do horário; o professor fecha com a oferta.",
-        "Grave 3 aberturas diferentes do mesmo vídeo (promessa, prova social, convite) e compare em uma semana.",
-        "Leve para o WhatsApp com a mensagem pronta \"Quero minha aula grátis\"."
-      ],
-      "hooks": [
-        "\"Primeira aula grátis na [academia], em [bairro], de segunda a sábado.\"",
-        "\"Treino de 40 minutos, turma pequena, professor do seu lado.\"",
-        "\"Eu tinha preguiça de academia. Foi isso que me fez ficar na [academia].\""
-      ],
-      "avoid": "Antes e depois de corpo, promessa de quilos ou de resultado em prazo, e frases que apontem o corpo de quem assiste (política de atributos pessoais e imagem corporal da Meta). Público de 18 anos ou mais para oferta ligada a saúde e emagrecimento. Aluno em vídeo sem autorização escrita.",
-      "sources": [
-        177,
-        178,
-        179
-      ]
-    },
-    {
       "id": "varejo-demo-15s-celular-legenda",
       "title": "Loja: demonstração do produto em 15 segundos, gravada no celular, com legenda e gancho nos 2 primeiros segundos",
       "format": "video",
       "formatLabel": "Vídeo curto de demonstração",
       "duration": "15 a 30 s",
       "ratio": "9:16",
-      "status": "novo",
+      "status": "em-alta",
       "niches": [
         "Varejo e lojas"
       ],
@@ -494,33 +433,92 @@
       ]
     },
     {
-      "id": "varejo-imagem-conceito-forte-comparativo",
-      "title": "Loja: imagem única com conceito forte (comparativo \"sem a gente x com a gente\" ou oferta com data)",
-      "format": "imagem",
-      "formatLabel": "Imagem estática com oferta",
-      "duration": "—",
-      "ratio": "4:5 e 9:16",
-      "status": "consolidado",
+      "id": "restaurante-combo-raio-curto-horario-da-fome",
+      "title": "Restaurante e delivery: combo na foto ou vídeo curto, só no raio de entrega e na hora da fome",
+      "format": "video",
+      "formatLabel": "Reels ou foto de combo com preço",
+      "duration": "6 a 15 s",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
       "niches": [
-        "Varejo e lojas"
+        "Restaurantes"
       ],
-      "why": "A Segwise (15/12/2026) afirma que a imagem estática continua sendo o formato de maior ROAS em e-commerce de resposta direta quando o conceito é forte; a Dropified (28/12/2026) cita o comparativo \"nós contra eles\" como bom formato estático, sem dados. Pela regra de diversidade de conceitos (hub da Common Thread, não confirmado pela Meta), uma imagem boa por conceito vale mais que 10 variações da mesma foto.",
+      "why": "O curso da ValorFinal (atualizado em 6/11/2026) diz que comida vende pelos olhos e que anúncio mostrado para quem está longe demais é dinheiro jogado fora. No exemplo do curso (não é média de mercado), R$ 400 no mês no Instagram, raio de 5 km e janela das 18h às 22h geraram cerca de 50 pedidos a R$ 8 cada, com ticket de R$ 45, ou seja, o anúncio respondia por cerca de 18% da venda. Use como modelo de organização, não como promessa de resultado.",
       "how": [
-        "Escolha uma ideia por imagem: comparativo, oferta com data, lista dos 3 mais vendidos ou \"antes de comprar, veja\".",
-        "Use foto real do produto, fundo limpo, preço legível e no máximo uma frase de apoio.",
-        "Deixe a chamada (WhatsApp ou \"Chame agora\") dentro da zona segura, sem cobrir o produto.",
-        "Suba junto com um vídeo curto no mesmo conjunto, com conceitos diferentes, não só cor e texto trocados."
+        "Escolha 1 combo por semana e grave o prato pronto, em close, com luz natural e o vapor ou o queijo esticando.",
+        "Escreva na tela o nome do combo, o preço e o bairro ou raio de entrega, sem muito texto.",
+        "Programe os anúncios para a janela do jantar e limite a localização ao raio de entrega.",
+        "Leve para o link do delivery ou o WhatsApp com mensagem pronta e meça custo por pedido ou por conversa, não curtidas.",
+        "Teste uma oferta por vez: combo, cupom de primeira compra, sobremesa grátis acima de um valor."
       ],
       "hooks": [
-        "\"Comprar aqui x comprar em qualquer lugar: veja a diferença.\"",
-        "\"Só até domingo: [produto] por R$ [preço].\"",
-        "\"Os 3 mais vendidos da semana na [loja].\""
+        "\"Pediu até as 20h, chega quente na [bairro].\"",
+        "\"Combo da semana: [prato] + [bebida] por R$ [preço].\"",
+        "\"Primeira vez pedindo com a gente? Sobremesa por nossa conta.\"",
+        "\"A [pizza/hambúrguer] que tá saindo mais hoje na [bairro].\""
       ],
-      "avoid": "Dez imagens quase iguais, texto demais na arte, comparativo que cite concorrente pelo nome ou faça afirmação que você não possa provar, e preço sem data de validade.",
+      "avoid": "Foto de banco de imagem ou que não seja do seu prato. Preço desatualizado ou combo que acabou. Entregar fora do raio e chegar frio. Promessa de tempo que a cozinha não cumpre.",
       "sources": [
-        180,
-        181,
-        167
+        185
+      ]
+    },
+    {
+      "id": "todos-auditoria-20-criativos-e-aposta-grande",
+      "title": "Auditoria dos 20 últimos criativos + uma 'aposta grande' por mês",
+      "format": "imagem",
+      "formatLabel": "Processo de criativos (serve para qualquer formato)",
+      "duration": "—",
+      "ratio": "9:16 e 4:5",
+      "status": "novo",
+      "niches": [
+        "Todos"
+      ],
+      "why": "A Search Engine Land (26/8/2026) diz que o erro comum é achar que diversidade é ter mais anúncios: subir 20 anúncios não cria diversidade sozinho. A New Engen (9/12/2026) recomenda auditar os últimos 20 criativos para contar quantas ideias diferentes a conta realmente roda, e cita clientes que reservam cerca de 25% do conteúdo mensal para uma aposta inédita; os números dela vêm de análises da Meta sem fonte primária linkada e da própria agência.",
+      "how": [
+        "Liste os últimos 20 criativos da conta e agrupe por ideia: dono falando, cliente, bastidor, oferta, prova, demonstração.",
+        "Se mais de metade cair no mesmo grupo, trate como 1 ou 2 ideias, não 20.",
+        "Defina 3 a 5 razões de compra do negócio (preço, rapidez, confiança, localização, resultado) e crie 1 criativo para cada.",
+        "Reserve cerca de 1 em cada 4 peças do mês para uma ideia que a conta nunca rodou.",
+        "Desligue o que tem a mesma cara e mantenha o que tem sinal de clique ou conversa."
+      ],
+      "hooks": [
+        "\"Três motivos para escolher a [nome] aqui no bairro.\"",
+        "\"O que ninguém te conta sobre [serviço].\"",
+        "\"Mostra aí: como é o [produto] por dentro?\""
+      ],
+      "avoid": "Trocar só a cor ou a frase e chamar de conceito novo. Mudar tudo de uma vez e não saber o que funcionou. Em saúde e estética, manter a regra de atributos pessoais em todas as variações.",
+      "sources": [
+        93,
+        147
+      ]
+    },
+    {
+      "id": "carro-estoque-reels-simulacao-financiamento",
+      "title": "Loja de carros: Reels curto de estoque com simulação de financiamento e resposta em minutos",
+      "format": "video",
+      "formatLabel": "Reels de estoque",
+      "duration": "15 a 30 s",
+      "ratio": "9:16",
+      "status": "novo",
+      "niches": [
+        "Automotivo e financiamento"
+      ],
+      "why": "O guia da NaPista (atualizado em 29/12/2026, de empresa que vende marketing para lojas de usados) diz que vídeo curto de estoque mostra o carro de forma rápida e concreta e que anunciar estoque mal apresentado queima orçamento. Sugere 3 a 4 Reels por semana e medir mensagens recebidas por vídeo, com meta de responder no WhatsApp em menos de 5 minutos; cita, sem link, estudo da Harvard Business Review de que responder em até 1 hora dá quase 7 vezes mais chance de qualificar o contato.",
+      "how": [
+        "Grave 3 a 4 carros por semana: interior, painel ligado com quilometragem, motor e documentação.",
+        "Feche mostrando a simulação de financiamento (entrada e parcelas de exemplo, com condições reais).",
+        "Segmente por raio da loja e leve para o WhatsApp com mensagem pronta citando o modelo.",
+        "Responda em menos de 5 minutos, inclusive à noite e no fim de semana, ou use resposta automática com horário.",
+        "Meça custo por contato e mensagens por vídeo; pause quando o contato sair muito acima do esperado."
+      ],
+      "hooks": [
+        "\"Esse [modelo] tá no estoque: olha por dentro e quanto fica a parcela.\"",
+        "\"Simule o financiamento antes de vir: chama no WhatsApp.\"",
+        "\"Chegou hoje: [carro] [ano], [km] rodados.\""
+      ],
+      "avoid": "Anunciar carro vendido. Parcela sem entrada, prazo e CET. \"Aprovação garantida\". Lead de sexta à noite sem resposta até segunda, que a NaPista calcula em cerca de 61 horas.",
+      "sources": [
+        186
       ]
     }
   ],
@@ -884,6 +882,21 @@
       "id": 183,
       "title": "Meta adds AI ad labels as synthetic creative becomes routine (ContentGrip, 10/7/2026)",
       "url": "https://www.contentgrip.com/meta-ai-ad-labels/"
+    },
+    {
+      "id": 184,
+      "title": "Static vs. Video Ratio for Meta Ads: Data From 67,000 Ads (Segwise, publicado 23/3/2026, atualizado 15/12/2026)",
+      "url": "https://segwise.ai/blog/static-video-ratio-meta-ads"
+    },
+    {
+      "id": 185,
+      "title": "Estratégia por tipo de negócio: restaurante e delivery (ValorFinal, atualizado 6/11/2026)",
+      "url": "https://valorfinal.com.br/cursos/trafego-pago/estrategia-por-tipo-de-negocio/restaurante-e-delivery"
+    },
+    {
+      "id": 186,
+      "title": "Marketing para loja de veículos usados: o guia de 2026 (NaPista, publicado 1/11/2026, atualizado 29/12/2026)",
+      "url": "https://napista.com.br/radar/marketing-loja-veiculos-usados"
     }
   ]
 }
