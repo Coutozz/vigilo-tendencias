@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "updatedAt": "2027-01-01T07:30:00-03:00",
-  "edition": "1 de janeiro de 2027",
-  "summary": "Virada de ano sem mudança relevante nova da Meta desde a edição de 31/12: as fontes abertas hoje não trazem anúncio de impacto de 25/12 em diante. Entram em vigor hoje a taxa da Turquia (2,5%) e a tabela de preços do WhatsApp (sem mudança listada para o Brasil). Próximos prazos: Graph API v21.0 sai em 21/01/2027, a v25.0 em 23/02/2027 e as contas de WhatsApp em reais valem até 30/06/2027. Confira chamadas antigas à API.",
+  "updatedAt": "2027-01-02T06:52:00-03:00",
+  "edition": "2 de janeiro de 2027",
+  "summary": "Sem mudança relevante nova da Meta desde a edição de 1/1: as buscas e as páginas abertas hoje (Common Thread, MediaPost, dev.to e o changelog da Marketing API) não trazem anúncio posterior a 29/12. A última novidade de medição segue sendo o \"Match More Events\" (22/12, janela de 90 dias, opt-in no Gerenciador de Eventos). Fique de olho nos prazos: Graph API v21.0 sai em 21/01/2027 e a regra de divulgação de gasto por agências vale em 3/02/2027. Confira chamadas antigas à API.",
   "api": {
     "latest": "v27.0",
     "latestDate": "2026-11-04",
